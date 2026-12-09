@@ -1,0 +1,1171 @@
+/* Phase 1B — Global visitor hierarchy refinement.
+   Presentation-only layer. App state, prices, product data, route handling,
+   QR payloads, barcodes and checkout boundaries remain owned by existing code. */
+
+:root {
+  --phase1b-ink: #1a2c23;
+  --phase1b-muted: #627168;
+  --phase1b-line: rgba(37, 62, 46, .12);
+  --phase1b-paper: #fffefa;
+  --phase1b-soft: #f5f8f4;
+  --phase1b-green: #174b37;
+  --phase1b-focus: #b98232;
+}
+
+/* Shared page rhythm */
+#app {
+  min-width: 0;
+}
+#touristJourneyPanel[data-page="builder"] {
+  display: none !important;
+}
+body.has-builder .tap-guidance {
+  display: none;
+}
+#app :is(button, a, summary, input, select):focus-visible {
+  outline: 3px solid var(--phase1b-focus);
+  outline-offset: 3px;
+}
+#app :is(h1, h2, h3, h4) {
+  text-wrap: pretty;
+  overflow-wrap: anywhere;
+}
+
+/* Home: the journey panel supports the main hero instead of competing with it. */
+.tourist-journey-panel[data-page="home"] {
+  grid-template-columns: minmax(0, 1.12fr) minmax(300px, .88fr);
+  gap: 12px 20px;
+  margin-bottom: 15px;
+  padding: 16px 19px;
+  border-color: rgba(23, 75, 55, .12);
+  border-radius: 20px;
+  background: linear-gradient(112deg, rgba(255,255,255,.98), rgba(247,250,246,.98));
+  box-shadow: 0 8px 25px rgba(18, 52, 39, .055);
+}
+.tourist-journey-panel[data-page="home"]::before {
+  width: 3px;
+  background: linear-gradient(180deg, #b98c3b, #246248);
+}
+.tourist-journey-panel[data-page="home"] .tourist-journey-eyebrow {
+  margin-bottom: 5px;
+  letter-spacing: .12em;
+}
+.tourist-journey-panel[data-page="home"] .tourist-journey-copy h2 {
+  font-size: clamp(18px, 2vw, 21px);
+}
+.tourist-journey-panel[data-page="home"] .tourist-journey-copy p {
+  margin-top: 6px;
+  font-size: 11px;
+  line-height: 1.5;
+}
+.tourist-journey-panel[data-page="home"] .tourist-journey-mark {
+  width: 34px;
+  height: 34px;
+  border-radius: 11px;
+  color: #8d6b31;
+}
+.tourist-journey-panel[data-page="home"] .tourist-journey-progress {
+  align-self: center;
+  padding: 10px 12px;
+  border-color: rgba(37, 62, 46, .09);
+  border-radius: 13px;
+  background: rgba(255,255,255,.78);
+}
+.tourist-journey-panel[data-page="home"] .tourist-journey-progress-track {
+  height: 4px;
+  margin-top: 7px;
+}
+.tourist-journey-panel[data-page="home"] .tourist-journey-stages {
+  gap: 6px;
+  margin-top: 9px;
+}
+.tourist-journey-panel[data-page="home"] .tourist-journey-stage-index {
+  width: 18px;
+  height: 18px;
+}
+.tourist-journey-panel[data-page="home"] .tourist-journey-stage-label {
+  font-size: 8px;
+}
+.tourist-journey-panel[data-page="home"] .tourist-journey-actions {
+  gap: 7px;
+}
+.tourist-journey-panel[data-page="home"] .tourist-journey-actions > button {
+  min-height: 40px;
+  border-radius: 10px;
+  transition: transform .16s ease, background-color .16s ease, border-color .16s ease;
+}
+.tourist-journey-panel[data-page="home"] .tourist-journey-actions > .tourist-journey-primary {
+  box-shadow: 0 3px 9px rgba(23, 75, 55, .12);
+}
+.tourist-journey-panel[data-page="home"] .tourist-journey-quicklinks button {
+  min-height: 38px;
+  padding-inline: 11px;
+}
+.tourist-journey-panel[data-page="home"] .tourist-journey-text-action {
+  padding-inline: 8px;
+}
+
+/* Main hero: keep the existing Store 3331 image collage and clear first action. */
+.home-page {
+  gap: clamp(18px, 2.1vw, 25px);
+}
+.hero,
+body[data-culture] .hero {
+  border-radius: 26px;
+  box-shadow: 0 22px 54px rgba(14, 45, 31, .16);
+}
+.hero h1 {
+  max-width: 600px;
+  line-height: 1.02;
+}
+.hero-actions {
+  gap: 8px;
+}
+.hero-primary,
+.hero-help,
+.tourist-mode-open {
+  min-height: 46px;
+  border-radius: 12px;
+}
+.hero-primary {
+  padding-inline: 16px;
+  gap: 18px;
+}
+.hero-help,
+.tourist-mode-open {
+  font-size: 11px;
+  font-weight: 800;
+}
+.hero-primary:focus-visible,
+.hero-help:focus-visible,
+.tourist-mode-open:focus-visible {
+  outline-color: #f0c878;
+}
+
+/* Promotion cards: even out the text hierarchy without changing price data. */
+.section-head {
+  gap: 14px;
+}
+.section-head h2 {
+  line-height: 1.12;
+}
+.promo-grid {
+  align-items: stretch;
+}
+.promo-card {
+  border-color: rgba(37, 62, 46, .11);
+  box-shadow: 0 10px 28px rgba(22, 46, 32, .065);
+}
+.promo-card:focus-within {
+  border-color: color-mix(in srgb, var(--theme-accent, #286348) 38%, white);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--theme-accent, #286348) 12%, transparent), 0 12px 28px rgba(22,46,32,.08);
+}
+.promo-body .primary-button {
+  min-height: 46px;
+  border-radius: 12px;
+}
+.poster-link {
+  min-height: 36px;
+}
+.promo-title-line h3 {
+  align-items: center;
+}
+.promo-brand-logo {
+  display: block;
+  width: min(132px, 72%);
+  height: 58px;
+  flex: 0 1 auto;
+  object-fit: contain;
+  object-position: left center;
+}
+.resume-combo-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-right: 4px;
+  vertical-align: middle;
+}
+.resume-combo-logo {
+  display: block;
+  width: 82px;
+  height: 42px;
+  object-fit: contain;
+}
+.builder-brand-heading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+.builder-brand-logo {
+  display: block;
+  width: min(188px, 48vw);
+  height: 76px;
+  min-width: 0;
+  object-fit: contain;
+  object-position: left center;
+}
+.builder-brand-version {
+  color: var(--muted-soft);
+  font-size: 12px;
+  flex: 0 0 auto;
+  font-weight: 750;
+  letter-spacing: .2px;
+  white-space: nowrap;
+}
+.builder-heading > div:first-child {
+  min-width: 0;
+}
+@media (max-width: 380px) {
+  .builder-brand-heading { gap: 5px; }
+  .builder-brand-logo { width: min(112px, 38vw); height: 58px; }
+  .builder-brand-version { font-size: 10px; }
+}
+
+/* Product discovery: make product names and controls readable at phone widths. */
+.product-discovery {
+  margin: 22px 0 18px;
+  padding: clamp(16px, 2.5vw, 26px);
+  border-color: rgba(37, 62, 46, .10);
+  border-radius: 23px;
+  background: rgba(255, 254, 250, .94);
+  box-shadow: 0 12px 30px rgba(25, 45, 31, .04);
+}
+.discovery-heading {
+  align-items: center;
+  margin-bottom: 14px;
+}
+.discovery-heading h2 {
+  font-size: clamp(23px, 2.8vw, 29px);
+  line-height: 1.12;
+}
+.discovery-heading p {
+  font-size: 12px;
+  line-height: 1.55;
+}
+.discovery-count {
+  min-height: 34px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 7px 11px;
+  border-color: rgba(37, 62, 46, .10);
+  background: #fff;
+  font-variant-numeric: tabular-nums;
+}
+.discovery-browser {
+  border-color: rgba(37, 62, 46, .11);
+  border-radius: 17px;
+  background: rgba(255,255,255,.86);
+}
+.discovery-browser > summary {
+  min-height: 58px;
+  padding: 13px 15px;
+  font-size: 13px;
+}
+.discovery-tools input,
+.discovery-tools select {
+  min-height: 46px;
+  border-radius: 11px;
+}
+.discovery-card {
+  border-color: rgba(37, 62, 46, .10);
+  border-radius: 15px;
+  box-shadow: 0 5px 16px rgba(27, 46, 32, .035);
+}
+.discovery-card-media {
+  aspect-ratio: 4 / 3;
+}
+.discovery-card-body {
+  gap: 2px;
+  padding: 12px;
+}
+.discovery-card h3 {
+  font-size: 13px;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+.discovery-card p {
+  margin-bottom: 10px;
+  font-size: 11px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.discovery-original {
+  font-size: 10px;
+  line-height: 1.4;
+}
+.discovery-card-meta {
+  gap: 4px;
+  padding: 9px 0;
+  font-size: 10px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.discovery-card-meta strong {
+  font-size: 11px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.discovery-detail-button {
+  min-height: 44px;
+  padding: 9px 11px;
+  border-radius: 10px;
+  font-size: 11px;
+}
+.discovery-availability {
+  margin-top: 8px;
+  font-size: 11px;
+}
+.discovery-dialog {
+  border-radius: 20px;
+}
+.discovery-dialog-shell {
+  padding: clamp(15px, 3vw, 20px);
+}
+.discovery-dialog-close {
+  width: 42px;
+  height: 42px;
+}
+.discovery-use-button {
+  min-height: 48px;
+  border-radius: 12px;
+}
+
+/* Quick-flow is a concise reference, not a second large card stack. */
+.quick-flow {
+  padding: 17px 18px 18px;
+  border-color: rgba(37, 62, 46, .10);
+  border-radius: 18px;
+  box-shadow: 0 8px 22px rgba(22, 46, 32, .035);
+}
+.quick-flow-item {
+  border-color: rgba(37, 62, 46, .09);
+  border-radius: 12px;
+  background: #fbfcfa;
+}
+.quick-flow-item > span {
+  width: 30px;
+  height: 30px;
+  border-radius: 9px;
+}
+.quick-flow-item strong {
+  font-size: 12px;
+}
+.quick-flow-item small {
+  font-size: 10px;
+  line-height: 1.45;
+}
+.home-note {
+  border-color: rgba(37, 62, 46, .09);
+  border-radius: 13px;
+  background: rgba(255,255,255,.72);
+}
+.home-note p {
+  font-size: 11px;
+  line-height: 1.55;
+}
+
+/* GuideMe: calm header, shorter intent cards and one consistent interaction language. */
+.guide-me-dialog {
+  border-color: rgba(37, 62, 46, .12);
+  border-radius: 24px;
+  box-shadow: 0 26px 76px rgba(12, 26, 21, .24);
+}
+.guide-me-shell {
+  padding: clamp(17px, 3.2vw, 27px);
+}
+.guide-me-head {
+  align-items: center;
+  gap: 14px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid rgba(37, 62, 46, .09);
+}
+.guide-me-head h2 {
+  letter-spacing: -.04em;
+}
+.guide-me-head p {
+  font-size: .84rem;
+  line-height: 1.55;
+}
+.guide-me-close {
+  width: 44px;
+  height: 44px;
+  border-radius: 13px;
+}
+.guide-me-prompt {
+  margin: 15px 0 12px;
+  color: #30473b;
+  font-size: .86rem;
+}
+.guide-me-intents {
+  gap: 9px;
+}
+.guide-me-intent {
+  min-height: 96px;
+  padding: 14px;
+  border-color: rgba(37, 62, 46, .11);
+  border-radius: 15px;
+  background: linear-gradient(145deg, #fff, #fafcf9);
+  box-shadow: 0 3px 12px rgba(20, 45, 36, .025);
+}
+.guide-me-intent-mark {
+  flex-basis: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: #edf3ee;
+}
+.guide-me-intent-copy {
+  gap: 5px;
+}
+.guide-me-intent-copy strong {
+  font-size: .88rem;
+}
+.guide-me-intent-copy small {
+  font-size: .74rem;
+  line-height: 1.45;
+}
+.guide-me-local-note {
+  margin-top: 13px;
+  border-color: rgba(37, 62, 46, .09);
+  border-radius: 12px;
+  background: #f8faf7;
+}
+.guide-me-note {
+  border-color: rgba(37, 62, 46, .09);
+  border-radius: 12px;
+  background: #fafbf9;
+}
+.guide-me-back,
+.guide-me-secondary,
+.guide-me-primary,
+.guide-me-category {
+  min-height: 46px;
+  border-radius: 12px;
+}
+.guide-me-product-card,
+.guide-me-compare-product,
+.guide-me-pairing-card {
+  border-color: rgba(37, 62, 46, .11);
+  border-radius: 15px;
+}
+
+/* Cashier handoff: summary first, then choices, scan aid and explicit boundaries. */
+body.cashier-mode .main-content {
+  width: min(100%, 780px);
+}
+.cashier-intro {
+  gap: 14px;
+  margin-bottom: 14px;
+}
+.cashier-intro h1 {
+  line-height: 1.08;
+}
+.handoff-topline {
+  margin-bottom: 12px;
+}
+.handoff-ready-mark {
+  min-height: 36px;
+  padding: 7px 12px;
+  border-color: rgba(39, 102, 68, .18);
+}
+.summary-card.handoff-ticket {
+  border-color: rgba(37, 62, 46, .12);
+  border-radius: 24px;
+  box-shadow: 0 16px 44px rgba(20, 40, 25, .075);
+}
+.handoff-ticket .summary-head {
+  padding: 17px 24px;
+  letter-spacing: .06em;
+}
+.handoff-ticket .summary-total {
+  gap: 12px;
+  padding: 22px 0 20px;
+}
+.handoff-ticket .summary-price {
+  font-size: clamp(52px, 8vw, 70px);
+  line-height: 1;
+}
+.handoff-ticket .summary-ready {
+  max-width: 180px;
+  padding: 9px 11px;
+  border-radius: 12px;
+}
+.cashier-choices-head {
+  padding: 19px 2px 10px;
+}
+.cashier-choices-head > span {
+  font-size: 13px;
+}
+.cashier-choices {
+  gap: 8px;
+}
+.handoff-ticket .cashier-choice {
+  min-height: 76px;
+  padding: 10px 11px;
+  border-color: rgba(37, 62, 46, .10);
+  border-radius: 13px;
+  background: #fff;
+}
+.handoff-ticket .cashier-choice-copy strong {
+  font-size: 14px;
+  line-height: 1.35;
+}
+.handoff-ticket .cashier-choice-copy > small {
+  font-size: 9px;
+}
+.handoff-ticket .cashier-item-current > strong {
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.cashier-product-barcode > small {
+  font-size: 9px;
+}
+.cashier-product-barcode > code {
+  font-size: 10px;
+}
+.customer-selection-qr {
+  gap: 12px 18px;
+  margin-top: 17px;
+  padding: 16px;
+  border-color: rgba(37, 62, 46, .10);
+  border-radius: 15px;
+  background: #f5f8f4;
+}
+.customer-selection-qr p {
+  font-size: 12px;
+  line-height: 1.55;
+}
+.customer-selection-qr-image {
+  width: min(100%, 200px);
+  border-radius: 12px;
+}
+.cashier-price-details {
+  border-color: rgba(37, 62, 46, .11);
+  border-radius: 13px;
+}
+.cashier-price-details summary {
+  min-height: 48px;
+}
+.cashier-callout {
+  border-radius: 14px;
+}
+.cashier-callout strong {
+  font-size: 16px;
+}
+.cashier-callout small {
+  font-size: 12px;
+  line-height: 1.5;
+}
+.handoff-not-an-order {
+  margin-top: 13px;
+  padding: 12px 14px;
+  border-color: rgba(139, 111, 54, .22);
+  border-radius: 12px;
+  background: #fbf7ed;
+  color: #6f6043;
+  font-size: 11px;
+  line-height: 1.55;
+}
+.handoff-verification {
+  border-color: rgba(37, 62, 46, .10);
+  border-radius: 17px;
+  background: rgba(255,254,250,.9);
+}
+.handoff-check-item {
+  border-color: rgba(37, 62, 46, .09);
+  border-radius: 12px;
+  background: #fff;
+}
+.handoff-actions {
+  gap: 9px;
+}
+.handoff-actions :is(.primary-button, .secondary-button, .ghost-button) {
+  min-height: 46px;
+  border-radius: 12px;
+}
+.customer-handoff-screen {
+  border-color: rgba(37, 62, 46, .11);
+  border-radius: 21px;
+  box-shadow: 0 14px 38px rgba(20, 40, 25, .065);
+}
+.customer-handoff-screen h1 {
+  font-size: clamp(27px, 5vw, 38px);
+  line-height: 1.12;
+}
+.customer-handoff-description,
+.customer-handoff-notice {
+  font-size: 13px;
+}
+.customer-handoff-items .cashier-choice {
+  border-color: rgba(37, 62, 46, .10);
+  border-radius: 13px;
+  background: #fff;
+}
+.customer-handoff-notice {
+  margin: 14px 0;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: #f4f7f3;
+}
+
+@media (max-width: 760px) {
+  .home-page {
+    gap: 12px;
+  }
+  .home-page > .experience-utilities {
+    grid-template-columns: minmax(0, 1fr) max-content;
+    margin: 0;
+  }
+  .tourist-journey-panel[data-page="home"] {
+    gap: 8px;
+    margin: 0;
+    padding: 12px 13px;
+    border-radius: 15px;
+    box-shadow: 0 4px 14px rgba(18, 52, 39, .035);
+  }
+  .tourist-journey-panel[data-page="home"]::before {
+    border-radius: 15px 0 0 15px;
+  }
+  .tourist-journey-panel[data-page="home"] .tourist-journey-copy h2 {
+    font-size: 16px;
+  }
+  .tourist-journey-panel[data-page="home"] .tourist-journey-copy p,
+  .tourist-journey-panel[data-page="home"] .tourist-journey-mark {
+    display: none;
+  }
+  .tourist-journey-panel[data-page="home"] .tourist-journey-progress {
+    padding: 8px 9px;
+  }
+  .tourist-journey-panel[data-page="home"] .tourist-journey-progress-track {
+    margin-top: 6px;
+  }
+  .tourist-journey-panel[data-page="home"] .tourist-journey-stages {
+    display: none;
+  }
+  .tourist-journey-panel[data-page="home"] .tourist-journey-actions {
+    gap: 5px;
+  }
+  .tourist-journey-panel[data-page="home"] .tourist-journey-actions > .tourist-journey-primary {
+    display: none;
+  }
+  .tourist-journey-panel[data-page="home"] .tourist-journey-quicklinks {
+    width: auto;
+  }
+  .tourist-journey-panel[data-page="home"] .tourist-journey-quicklinks button {
+    min-height: 34px;
+    padding: 6px 9px;
+    font-size: 10px;
+  }
+  .tourist-journey-panel[data-page="home"] .tourist-journey-actions .tourist-journey-text-action {
+    min-height: 34px;
+    margin-inline-start: auto;
+    padding: 5px 7px;
+    font-size: 10px;
+  }
+  .home-page > .experience-utilities .currency-toolbar {
+    width: auto;
+  }
+  .home-page > .experience-utilities .currency-toolbar summary {
+    min-height: 42px;
+    justify-content: flex-start;
+    padding: 7px 10px;
+  }
+  .home-page > .experience-utilities .currency-toolbar summary span:nth-child(2),
+  .home-page > .experience-utilities .currency-toolbar summary strong {
+    display: inline;
+  }
+  .home-page > .experience-utilities .currency-toolbar summary span:nth-child(2) {
+    white-space: nowrap;
+  }
+  .tourist-journey-panel[data-page="home"] {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 9px;
+    margin-bottom: 12px;
+    padding: 13px 14px 12px;
+    border-radius: 17px;
+  }
+  .tourist-journey-panel[data-page="home"]::before {
+    border-radius: 17px 0 0 17px;
+  }
+  .tourist-journey-panel[data-page="home"] .tourist-journey-copy h2 {
+    font-size: 18px;
+  }
+  .tourist-journey-panel[data-page="home"] .tourist-journey-copy p {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+  }
+  .tourist-journey-panel[data-page="home"] .tourist-journey-mark {
+    width: 30px;
+    height: 30px;
+    border-radius: 10px;
+  }
+  .tourist-journey-panel[data-page="home"] .tourist-journey-progress {
+    padding: 9px 10px 8px;
+    background: rgba(255,255,255,.58);
+  }
+  .tourist-journey-panel[data-page="home"] .tourist-journey-stages {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 5px;
+    margin-top: 8px;
+  }
+  .tourist-journey-panel[data-page="home"] .tourist-journey-stage {
+    gap: 4px;
+  }
+  .tourist-journey-panel[data-page="home"] .tourist-journey-stage-index {
+    width: 17px;
+    height: 17px;
+    flex-basis: 17px;
+    font-size: 8px;
+  }
+  .tourist-journey-panel[data-page="home"] .tourist-journey-stage-label {
+    font-size: 8px;
+    line-height: 1.2;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .tourist-journey-panel[data-page="home"] .tourist-journey-actions {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+    align-items: stretch;
+    gap: 6px;
+  }
+  .tourist-journey-panel[data-page="home"] .tourist-journey-actions > .tourist-journey-primary {
+    grid-column: 1 / -1;
+    min-height: 44px;
+  }
+  .tourist-journey-panel[data-page="home"] .tourist-journey-quicklinks {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+  }
+  .tourist-journey-panel[data-page="home"] .tourist-journey-quicklinks button {
+    min-width: 0;
+    min-height: 40px;
+    padding: 7px 8px;
+    font-size: 10px;
+    overflow-wrap: anywhere;
+  }
+  .tourist-journey-panel[data-page="home"] .tourist-journey-text-action {
+    grid-column: 1 / -1;
+    justify-self: start;
+    min-height: 32px;
+    padding: 5px 7px;
+  }
+  .hero,
+  body[data-culture] .hero {
+    border-radius: 20px;
+  }
+  .hero-primary,
+  .hero-help,
+  .tourist-mode-open {
+    min-height: 44px;
+  }
+  .section-head {
+    align-items: flex-start;
+  }
+  .section-aside {
+    max-width: 125px;
+  }
+  .product-discovery {
+    margin: 19px 0 15px;
+    padding: 14px;
+    border-radius: 19px;
+  }
+  .discovery-heading {
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+  .discovery-heading h2 {
+    font-size: clamp(21px, 5.5vw, 25px);
+  }
+  .discovery-heading p {
+    font-size: 11px;
+  }
+  .discovery-count {
+    min-height: 32px;
+    padding: 6px 8px;
+    font-size: 10px;
+  }
+  .discovery-tools {
+    gap: 8px;
+    padding: 0 10px 12px;
+  }
+  .discovery-tools input,
+  .discovery-tools select {
+    min-height: 44px;
+    font-size: 12px;
+  }
+  .discovery-grid {
+    gap: 9px;
+    padding: 0 10px 12px;
+  }
+  .discovery-card-body {
+    padding: 10px;
+  }
+  .discovery-card h3 {
+    font-size: 12px;
+  }
+  .discovery-card p {
+    font-size: 10px;
+    line-height: 1.45;
+  }
+  .discovery-card-meta {
+    font-size: 9px;
+  }
+  .discovery-card-meta strong {
+    font-size: 10px;
+  }
+  .discovery-detail-button {
+    min-height: 42px;
+    font-size: 10px;
+  }
+  .quick-flow {
+    padding: 14px 13px;
+  }
+  .quick-flow-grid {
+    gap: 7px;
+  }
+  .quick-flow-item {
+    display: grid;
+    grid-template-columns: 28px minmax(0, 1fr);
+    grid-template-rows: auto auto;
+    align-items: center;
+    column-gap: 9px;
+    row-gap: 3px;
+    min-height: 0;
+    padding: 9px 10px;
+  }
+  .quick-flow-item > span {
+    grid-row: 1 / 3;
+    width: 27px;
+    height: 27px;
+  }
+  .quick-flow-item strong {
+    font-size: 11px;
+  }
+  .quick-flow-item small {
+    font-size: 10px;
+  }
+  .cashier-intro {
+    grid-template-columns: 1fr;
+    align-items: start;
+    gap: 9px;
+  }
+  .handoff-ticket .summary-total {
+    align-items: start;
+  }
+  .handoff-ticket .summary-ready {
+    max-width: 145px;
+    font-size: 10px;
+  }
+  .handoff-ticket .cashier-choice {
+    grid-template-columns: 50px minmax(0, 1fr);
+    gap: 9px;
+  }
+  .handoff-ticket .cashier-choice-value {
+    grid-column: 2;
+    max-width: none;
+    text-align: start;
+  }
+  .handoff-ticket .cashier-choice-value .cashier-item-prices {
+    justify-items: start;
+  }
+  .customer-selection-qr {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: start;
+  }
+  .customer-selection-qr-image,
+  .customer-selection-qr-error {
+    grid-column: 1;
+    grid-row: auto;
+    justify-self: center;
+  }
+}
+
+@media (max-width: 400px) {
+  .topbar-inner {
+    min-height: 48px;
+    flex-wrap: nowrap;
+    gap: 6px;
+  }
+  .topbar-inner > .brand {
+    width: 40px;
+    min-width: 40px;
+    flex: 0 0 40px;
+    gap: 0;
+  }
+  .topbar-inner > .brand .brand-copy {
+    display: none;
+  }
+  .topbar-inner > .header-tools {
+    width: auto;
+    min-width: 0;
+    flex: 1 1 auto;
+    justify-content: flex-end;
+    gap: 5px;
+  }
+}
+
+@media (max-width: 380px) {
+  .topbar-inner .language-control select {
+    width: 150px;
+    min-width: 150px;
+    max-width: 150px;
+  }
+  .hero,
+  body[data-culture] .hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+    padding: 18px 16px;
+  }
+  .hero-content {
+    width: 100%;
+    min-width: 0;
+  }
+  .hero-actions {
+    width: 100%;
+    align-items: stretch;
+    flex-direction: column;
+    gap: 7px;
+    margin-top: 14px;
+  }
+  .hero-actions > button {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 44px;
+    justify-content: center;
+    margin: 0;
+  }
+  .hero-actions > .hero-primary {
+    justify-content: space-between;
+  }
+  .hero-art {
+    grid-column: 1;
+    width: 100%;
+    min-height: 112px;
+    transform: none;
+  }
+  .hero-art-orbit {
+    top: 50%;
+    right: 6px;
+    width: 138px;
+    height: 138px;
+  }
+  .hero-art-panel-main {
+    top: 4px;
+    right: 82px;
+    width: 108px;
+    height: 94px;
+  }
+  .hero-art-panel-small {
+    top: 48px;
+    right: 16px;
+    bottom: auto;
+    width: 58px;
+    height: 58px;
+  }
+  .hero-art-promo {
+    top: 0;
+    right: 105px;
+  }
+  .hero-mix-dots {
+    right: auto;
+    left: 8px;
+    bottom: 0;
+  }
+  .tourist-journey-panel[data-page="home"] .tourist-journey-stages {
+    gap: 3px;
+  }
+  .tourist-journey-panel[data-page="home"] .tourist-journey-stage {
+    gap: 3px;
+  }
+  .tourist-journey-panel[data-page="home"] .tourist-journey-stage-label {
+    font-size: 7.5px;
+  }
+  .discovery-heading {
+    align-items: flex-start;
+  }
+  .discovery-count {
+    max-width: 82px;
+    white-space: nowrap;
+  }
+  .discovery-grid {
+    grid-template-columns: 1fr;
+  }
+  .discovery-card {
+    display: grid;
+    grid-template-columns: minmax(96px, 31%) minmax(0, 1fr);
+    align-items: stretch;
+  }
+  .discovery-card-media {
+    min-height: 150px;
+    aspect-ratio: auto;
+  }
+  .discovery-card-media img {
+    padding: 8px;
+  }
+  .discovery-emoji {
+    font-size: 38px;
+  }
+  .discovery-card-body {
+    min-width: 0;
+    padding: 11px;
+  }
+  .discovery-card h3 {
+    font-size: 12px;
+  }
+  .discovery-card p {
+    font-size: 10px;
+  }
+  .discovery-category {
+    top: 6px;
+    left: 6px;
+    max-width: calc(100% - 12px);
+    padding: 4px 5px;
+    font-size: 8px;
+  }
+  [dir="rtl"] .discovery-category {
+    right: 6px;
+    left: auto;
+  }
+  .quick-flow-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .guide-me-dialog {
+    width: calc(100vw - 12px);
+    max-height: calc(100dvh - 12px);
+    margin: auto 6px;
+    border-radius: 20px;
+  }
+  .guide-me-shell {
+    max-height: calc(100dvh - 12px);
+    padding: 15px;
+  }
+  .guide-me-head {
+    gap: 10px;
+    padding-bottom: 12px;
+  }
+  .guide-me-head p {
+    font-size: .8rem;
+  }
+  .guide-me-intents {
+    gap: 8px;
+  }
+  .guide-me-intent {
+    min-height: 82px;
+    padding: 12px;
+    border-radius: 13px;
+  }
+  .guide-me-intent-mark {
+    flex-basis: 36px;
+    height: 36px;
+    border-radius: 10px;
+  }
+  .guide-me-intent-copy small {
+    font-size: .72rem;
+  }
+  .guide-me-local-note,
+  .guide-me-note {
+    font-size: .72rem;
+  }
+}
+
+@media (max-width: 340px) {
+  .tourist-journey-panel[data-page="home"] .tourist-journey-stage-index {
+    width: 15px;
+    height: 15px;
+    flex-basis: 15px;
+  }
+  .tourist-journey-panel[data-page="home"] .tourist-journey-stage-label {
+    font-size: 7px;
+  }
+  .tourist-journey-panel[data-page="home"] .tourist-journey-quicklinks button {
+    font-size: 9px;
+  }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .tourist-journey-panel[data-page="home"] .tourist-journey-actions > button:hover {
+    transform: translateY(-1px);
+  }
+  .guide-me-intent:hover {
+    transform: translateY(-1px);
+  }
+}
+
+/* Shared controls follow the active locale palette instead of the default forest green. */
+body[data-culture] .offline-companion-button {
+  border-color: var(--locale-accent);
+  background: color-mix(in srgb, var(--locale-glow) 34%, white);
+  color: var(--locale-deep);
+}
+body[data-culture] .offline-companion-button.primary,
+body[data-culture] .offline-help-close,
+body[data-culture] .translation-feedback-actions .primary,
+body[data-culture] .resume-combo-actions .primary-button {
+  border-color: var(--locale-deep);
+  background: var(--locale-deep);
+  color: #fff;
+}
+body[data-culture] .offline-companion-button.primary:hover,
+body[data-culture] .resume-combo-actions .primary-button:hover {
+  border-color: var(--locale-accent);
+  background: var(--locale-accent);
+}
+body[data-culture] .resume-combo-actions .primary-button {
+  box-shadow: none;
+}
+body[data-culture] .resume-combo-actions .secondary-button {
+  border-color: var(--locale-accent);
+  background: color-mix(in srgb, var(--locale-glow) 34%, white);
+  color: var(--locale-deep);
+}
+body[data-culture] .resume-combo-actions .secondary-button:hover {
+  background: var(--locale-glow);
+}
+body[data-culture] #translationFeedbackOpen {
+  border-color: var(--locale-accent);
+  background: color-mix(in srgb, var(--locale-glow) 34%, white);
+  color: var(--locale-deep);
+}
+body[data-culture] #translationFeedbackOpen:hover {
+  background: var(--locale-glow);
+}
+body[data-culture] .translation-feedback-actions button:not(.primary) {
+  border-color: var(--locale-accent);
+}
+body[data-culture] .translation-feedback-eyebrow,
+body[data-culture] .translation-feedback-status,
+body[data-culture] .offline-help-inner h2 {
+  color: var(--locale-deep);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tourist-journey-panel[data-page="home"] *,
+  .guide-me-dialog *,
+  .product-discovery * {
+    scroll-behavior: auto !important;
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+@media (forced-colors: active) {
+  .tourist-journey-panel[data-page="home"],
+  .discovery-card,
+  .discovery-browser,
+  .guide-me-intent,
+  .handoff-ticket,
+  .handoff-verification,
+  .customer-selection-qr,
+  .customer-handoff-screen {
+    border: 1px solid CanvasText;
+  }
+}
+

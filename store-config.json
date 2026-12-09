@@ -1,0 +1,1438 @@
+{
+  "schemaVersion": 1,
+  "configVersion": "1.6.1",
+  "catalogVersion": "1.0.0",
+  "lastUpdated": "2026-12-05",
+  "currency": "MYR",
+  "currencySymbol": "RM",
+  "customerExperience": {
+    "quickPick": {
+      "enabled": true
+    }
+  },
+  "products": [
+    {
+      "id": "sandwich",
+      "name": "Sandwich",
+      "detail": "Various sandwich selections",
+      "icon": "🥪",
+      "image": "assets/catalog/food/sandwich.webp",
+      "category": "food",
+      "status": "active",
+      "discoveryTags": [
+        "savory"
+      ],
+      "imageKind": "illustration",
+      "translations": {
+        "ms-MY": {
+          "name": "Sandwich",
+          "detail": "Pilih mana satu yang ada dalam poster.",
+          "status": "draft"
+        },
+        "zh-CN": {
+          "name": "三明治",
+          "detail": "请从原海报所列的三明治中选择一款。",
+          "status": "draft"
+        },
+        "zh-TW": {
+          "name": "三明治",
+          "detail": "請從原海報所列的三明治中選擇一款。",
+          "status": "draft"
+        },
+        "ja": {
+          "name": "サンドイッチ",
+          "detail": "元のポスターに掲載された対象商品から1つ選んでください。",
+          "status": "draft"
+        },
+        "ko": {
+          "name": "샌드위치",
+          "detail": "원본 포스터에 표시된 대상 상품 중 하나를 선택하세요.",
+          "status": "draft"
+        }
+      },
+      "usage": [
+        "7savers"
+      ],
+      "internalBarcode": "S3331-SANDWICH"
+    },
+    {
+      "id": "onigiri",
+      "name": "Onigiri",
+      "detail": "Various onigiri selections",
+      "icon": "🍙",
+      "image": "assets/catalog/food/onigiri.webp",
+      "category": "food",
+      "status": "active",
+      "imageKind": "illustration",
+      "translations": {
+        "ms-MY": {
+          "name": "Onigiri",
+          "detail": "Rice ball Jepun. Pilih ikut stok yang ada.",
+          "status": "draft"
+        },
+        "zh-CN": {
+          "name": "饭团",
+          "detail": "请从原海报所列的饭团中选择一款。",
+          "status": "draft"
+        },
+        "zh-TW": {
+          "name": "飯糰",
+          "detail": "請從原海報所列的飯糰中選擇一款。",
+          "status": "draft"
+        },
+        "ja": {
+          "name": "おにぎり",
+          "detail": "元のポスターに掲載された対象商品から1つ選んでください。",
+          "status": "draft"
+        },
+        "ko": {
+          "name": "오니기리",
+          "detail": "원본 포스터에 표시된 대상 상품 중 하나를 선택하세요.",
+          "status": "draft"
+        }
+      },
+      "usage": [
+        "7savers"
+      ],
+      "internalBarcode": "S3331-ONIGIRI"
+    },
+    {
+      "id": "slurpee",
+      "name": "Slurpee 16 oz",
+      "detail": "Various flavours",
+      "icon": "🥤",
+      "image": "assets/catalog/drinks/slurpee.webp",
+      "category": "drink",
+      "status": "active",
+      "discoveryTags": [
+        "fruity"
+      ],
+      "imageKind": "illustration",
+      "translations": {
+        "ms-MY": {
+          "name": "Slurpee 16 oz",
+          "detail": "Pelbagai perisa.",
+          "status": "draft"
+        },
+        "zh-CN": {
+          "name": "Slurpee 16 oz",
+          "detail": "多种口味",
+          "status": "draft"
+        },
+        "zh-TW": {
+          "name": "Slurpee 16 oz",
+          "detail": "多種口味",
+          "status": "draft"
+        },
+        "ja": {
+          "name": "Slurpee 16 oz",
+          "detail": "さまざまなフレーバー",
+          "status": "draft"
+        },
+        "ko": {
+          "name": "Slurpee 16 oz",
+          "detail": "다양한 맛",
+          "status": "draft"
+        }
+      },
+      "usage": [
+        "7savers",
+        "7meals"
+      ],
+      "internalBarcode": "S3331-SLURPEE"
+    },
+    {
+      "id": "oatside",
+      "name": "Oatside Milk Barista",
+      "detail": "180 ml",
+      "icon": "🥛",
+      "image": "assets/catalog/drinks/oatside.webp",
+      "category": "drink",
+      "status": "active",
+      "imageKind": "illustration",
+      "translations": {
+        "ms-MY": {
+          "name": "Oatside Milk Barista",
+          "detail": "Oat milk · 180 ml.",
+          "status": "draft"
+        },
+        "zh-CN": {
+          "name": "Oatside Milk Barista",
+          "detail": "咖啡师燕麦奶 · 180 ml",
+          "status": "draft"
+        },
+        "zh-TW": {
+          "name": "Oatside Milk Barista",
+          "detail": "咖啡師燕麥奶 · 180 ml",
+          "status": "draft"
+        },
+        "ja": {
+          "name": "Oatside Milk Barista",
+          "detail": "バリスタ用オーツミルク · 180 ml",
+          "status": "draft"
+        },
+        "ko": {
+          "name": "Oatside Milk Barista",
+          "detail": "바리스타 오트 밀크 · 180 ml",
+          "status": "draft"
+        }
+      },
+      "usage": [
+        "7savers"
+      ],
+      "internalBarcode": "S3331-OATSIDE"
+    },
+    {
+      "id": "farmfresh",
+      "name": "Farm Fresh UHT Yogurt Drink",
+      "detail": "Mix Berries / Strawberry / Mandarin Orange · 200 ml",
+      "icon": "🥛",
+      "image": "assets/catalog/drinks/farmfresh.webp",
+      "category": "drink",
+      "status": "active",
+      "imageKind": "illustration",
+      "translations": {
+        "ms-MY": {
+          "name": "Farm Fresh Yogurt Drink",
+          "detail": "Mix berries / strawberry / mandarin orange · 200 ml.",
+          "status": "draft"
+        },
+        "zh-CN": {
+          "name": "Farm Fresh UHT Yogurt Drink",
+          "detail": "混合莓果 / 草莓 / 柑橘 · 200 ml",
+          "status": "draft"
+        },
+        "zh-TW": {
+          "name": "Farm Fresh UHT Yogurt Drink",
+          "detail": "綜合莓果 / 草莓 / 橘子 · 200 ml",
+          "status": "draft"
+        },
+        "ja": {
+          "name": "Farm Fresh UHT Yogurt Drink",
+          "detail": "ミックスベリー / ストロベリー / マンダリンオレンジ · 200 ml",
+          "status": "draft"
+        },
+        "ko": {
+          "name": "Farm Fresh UHT Yogurt Drink",
+          "detail": "믹스 베리 / 딸기 / 만다린 오렌지 · 200 ml",
+          "status": "draft"
+        }
+      },
+      "usage": [
+        "7savers"
+      ],
+      "internalBarcode": "S3331-FARMFRESH"
+    },
+    {
+      "id": "magnolia",
+      "name": "Magnolia UHT Fresh Milk",
+      "detail": "Fresh Milk / Fresh Chocolate · 200 ml",
+      "icon": "🥛",
+      "image": "assets/catalog/drinks/magnolia.webp",
+      "category": "drink",
+      "status": "active",
+      "imageKind": "illustration",
+      "translations": {
+        "ms-MY": {
+          "name": "Magnolia Fresh Milk",
+          "detail": "Fresh milk / chocolate · 200 ml.",
+          "status": "draft"
+        },
+        "zh-CN": {
+          "name": "Magnolia UHT Fresh Milk",
+          "detail": "鲜奶 / 巧克力鲜奶 · 200 ml",
+          "status": "draft"
+        },
+        "zh-TW": {
+          "name": "Magnolia UHT Fresh Milk",
+          "detail": "鮮奶 / 巧克力鮮奶 · 200 ml",
+          "status": "draft"
+        },
+        "ja": {
+          "name": "Magnolia UHT Fresh Milk",
+          "detail": "フレッシュミルク / チョコレート · 200 ml",
+          "status": "draft"
+        },
+        "ko": {
+          "name": "Magnolia UHT Fresh Milk",
+          "detail": "생우유 / 초콜릿 우유 · 200 ml",
+          "status": "draft"
+        }
+      },
+      "usage": [
+        "7savers"
+      ],
+      "internalBarcode": "S3331-MAGNOLIA"
+    },
+    {
+      "id": "anda",
+      "name": "ANDA Mineral Water",
+      "detail": "600 ml",
+      "icon": "💧",
+      "image": "assets/catalog/drinks/anda.webp",
+      "category": "drink",
+      "status": "active",
+      "imageKind": "illustration",
+      "translations": {
+        "ms-MY": {
+          "name": "ANDA Mineral Water",
+          "detail": "600 ml.",
+          "status": "draft"
+        },
+        "zh-CN": {
+          "name": "ANDA Mineral Water",
+          "detail": "矿泉水 · 600 ml",
+          "status": "draft"
+        },
+        "zh-TW": {
+          "name": "ANDA Mineral Water",
+          "detail": "礦泉水 · 600 ml",
+          "status": "draft"
+        },
+        "ja": {
+          "name": "ANDA Mineral Water",
+          "detail": "ミネラルウォーター · 600 ml",
+          "status": "draft"
+        },
+        "ko": {
+          "name": "ANDA Mineral Water",
+          "detail": "미네랄 워터 · 600 ml",
+          "status": "draft"
+        }
+      },
+      "usage": [
+        "7savers",
+        "7meals"
+      ],
+      "internalBarcode": "S3331-ANDA"
+    },
+    {
+      "id": "fuzetea",
+      "name": "Fuze Tea",
+      "detail": "Lemon / Passionfruit / Mango / Jasmine · 370 ml",
+      "icon": "🍵",
+      "image": "assets/catalog/drinks/fuzetea.webp",
+      "category": "drink",
+      "status": "active",
+      "imageKind": "illustration",
+      "translations": {
+        "ms-MY": {
+          "name": "Fuze Tea",
+          "detail": "Lemon / passionfruit / mango / jasmine · 370 ml.",
+          "status": "draft"
+        },
+        "zh-CN": {
+          "name": "Fuze Tea",
+          "detail": "柠檬 / 百香果 / 芒果 / 茉莉 · 370 ml",
+          "status": "draft"
+        },
+        "zh-TW": {
+          "name": "Fuze Tea",
+          "detail": "檸檬 / 百香果 / 芒果 / 茉莉 · 370 ml",
+          "status": "draft"
+        },
+        "ja": {
+          "name": "Fuze Tea",
+          "detail": "レモン / パッションフルーツ / マンゴー / ジャスミン · 370 ml",
+          "status": "draft"
+        },
+        "ko": {
+          "name": "Fuze Tea",
+          "detail": "레몬 / 패션프루트 / 망고 / 자스민 · 370 ml",
+          "status": "draft"
+        }
+      },
+      "usage": [
+        "7savers",
+        "7meals"
+      ],
+      "internalBarcode": "S3331-FUZETEA"
+    },
+    {
+      "id": "milo",
+      "name": "Milo UHT",
+      "detail": "200 ml",
+      "icon": "🥤",
+      "image": "assets/catalog/drinks/milo.webp",
+      "category": "drink",
+      "status": "active",
+      "discoveryTags": [
+        "sweet"
+      ],
+      "imageKind": "illustration",
+      "translations": {
+        "ms-MY": {
+          "name": "Milo UHT",
+          "detail": "200 ml.",
+          "status": "draft"
+        },
+        "zh-CN": {
+          "name": "Milo UHT",
+          "detail": "200 ml",
+          "status": "draft"
+        },
+        "zh-TW": {
+          "name": "Milo UHT",
+          "detail": "200 ml",
+          "status": "draft"
+        },
+        "ja": {
+          "name": "Milo UHT",
+          "detail": "200 ml",
+          "status": "draft"
+        },
+        "ko": {
+          "name": "Milo UHT",
+          "detail": "200 ml",
+          "status": "draft"
+        }
+      },
+      "usage": [
+        "7savers"
+      ],
+      "internalBarcode": "S3331-MILO"
+    },
+    {
+      "id": "marigold",
+      "name": "Marigold Low Fat Yogurt Cup",
+      "detail": "Strawberry / Mixed Fruits / Peach / Natural · 130 g",
+      "icon": "🥣",
+      "image": "assets/catalog/drinks/marigold.webp",
+      "category": "drink",
+      "status": "active",
+      "imageKind": "illustration",
+      "translations": {
+        "ms-MY": {
+          "name": "Marigold Yogurt Cup",
+          "detail": "Strawberry / mixed fruits / peach / natural · 130 g.",
+          "status": "draft"
+        },
+        "zh-CN": {
+          "name": "Marigold Low Fat Yogurt Cup",
+          "detail": "草莓 / 混合水果 / 桃子 / 原味 · 130 g",
+          "status": "draft"
+        },
+        "zh-TW": {
+          "name": "Marigold Low Fat Yogurt Cup",
+          "detail": "草莓 / 綜合水果 / 桃子 / 原味 · 130 g",
+          "status": "draft"
+        },
+        "ja": {
+          "name": "Marigold Low Fat Yogurt Cup",
+          "detail": "ストロベリー / ミックスフルーツ / ピーチ / ナチュラル · 130 g",
+          "status": "draft"
+        },
+        "ko": {
+          "name": "Marigold Low Fat Yogurt Cup",
+          "detail": "딸기 / 믹스 후르츠 / 복숭아 / 플레인 · 130 g",
+          "status": "draft"
+        }
+      },
+      "usage": [
+        "7savers"
+      ],
+      "internalBarcode": "S3331-MARIGOLD"
+    },
+    {
+      "id": "livita",
+      "name": "Livita Honey Can",
+      "detail": "250 ml",
+      "icon": "🍯",
+      "image": "assets/catalog/drinks/livita.webp",
+      "category": "drink",
+      "status": "active",
+      "imageKind": "illustration",
+      "translations": {
+        "ms-MY": {
+          "name": "Livita Honey Can",
+          "detail": "250 ml.",
+          "status": "draft"
+        },
+        "zh-CN": {
+          "name": "Livita Honey Can",
+          "detail": "蜂蜜饮料 · 250 ml",
+          "status": "draft"
+        },
+        "zh-TW": {
+          "name": "Livita Honey Can",
+          "detail": "蜂蜜飲料 · 250 ml",
+          "status": "draft"
+        },
+        "ja": {
+          "name": "Livita Honey Can",
+          "detail": "ハニードリンク · 250 ml",
+          "status": "draft"
+        },
+        "ko": {
+          "name": "Livita Honey Can",
+          "detail": "허니 음료 · 250 ml",
+          "status": "draft"
+        }
+      },
+      "usage": [
+        "7savers"
+      ],
+      "internalBarcode": "S3331-LIVITA"
+    },
+    {
+      "id": "cocacola",
+      "name": "Coca-Cola",
+      "detail": "Classic / Zero / Vanilla · 320 ml",
+      "icon": "🥤",
+      "image": "assets/catalog/drinks/cocacola.webp",
+      "category": "drink",
+      "status": "active",
+      "imageKind": "illustration",
+      "translations": {
+        "ms-MY": {
+          "name": "Coca-Cola",
+          "detail": "Classic / zero / vanilla · 320 ml.",
+          "status": "draft"
+        },
+        "zh-CN": {
+          "name": "Coca-Cola",
+          "detail": "经典 / 无糖 / 香草 · 320 ml",
+          "status": "draft"
+        },
+        "zh-TW": {
+          "name": "Coca-Cola",
+          "detail": "經典 / 無糖 / 香草 · 320 ml",
+          "status": "draft"
+        },
+        "ja": {
+          "name": "Coca-Cola",
+          "detail": "クラシック / ゼロ / バニラ · 320 ml",
+          "status": "draft"
+        },
+        "ko": {
+          "name": "Coca-Cola",
+          "detail": "클래식 / 제로 / 바닐라 · 320 ml",
+          "status": "draft"
+        }
+      },
+      "usage": [
+        "7savers",
+        "7meals"
+      ],
+      "internalBarcode": "S3331-COCACOLA"
+    },
+    {
+      "id": "sprite",
+      "name": "Sprite",
+      "detail": "320 ml",
+      "icon": "🥤",
+      "image": "assets/catalog/drinks/sprite.webp",
+      "category": "drink",
+      "status": "active",
+      "imageKind": "illustration",
+      "translations": {
+        "ms-MY": {
+          "name": "Sprite",
+          "detail": "320 ml.",
+          "status": "draft"
+        },
+        "zh-CN": {
+          "name": "Sprite",
+          "detail": "320 ml",
+          "status": "draft"
+        },
+        "zh-TW": {
+          "name": "Sprite",
+          "detail": "320 ml",
+          "status": "draft"
+        },
+        "ja": {
+          "name": "Sprite",
+          "detail": "320 ml",
+          "status": "draft"
+        },
+        "ko": {
+          "name": "Sprite",
+          "detail": "320 ml",
+          "status": "draft"
+        }
+      },
+      "usage": [
+        "7savers",
+        "7meals"
+      ],
+      "internalBarcode": "S3331-SPRITE"
+    },
+    {
+      "id": "nescafe",
+      "name": "Nescafé",
+      "detail": "Original / Mocha / Latte / Ice / Tarik · 240 ml",
+      "icon": "☕",
+      "image": "assets/catalog/drinks/nescafe.webp",
+      "category": "drink",
+      "status": "active",
+      "imageKind": "illustration",
+      "translations": {
+        "ms-MY": {
+          "name": "Nescafé",
+          "detail": "Original / mocha / latte / ice / tarik · 240 ml.",
+          "status": "draft"
+        },
+        "zh-CN": {
+          "name": "Nescafé",
+          "detail": "原味 / 摩卡 / 拿铁 / 冰咖啡 / 拉茶 · 240 ml",
+          "status": "draft"
+        },
+        "zh-TW": {
+          "name": "Nescafé",
+          "detail": "原味 / 摩卡 / 拿鐵 / 冰咖啡 / 拉茶 · 240 ml",
+          "status": "draft"
+        },
+        "ja": {
+          "name": "Nescafé",
+          "detail": "オリジナル / モカ / ラテ / アイス / テータリック · 240 ml",
+          "status": "draft"
+        },
+        "ko": {
+          "name": "Nescafé",
+          "detail": "오리지널 / 모카 / 라테 / 아이스 / 테 타릭 · 240 ml",
+          "status": "draft"
+        }
+      },
+      "usage": [
+        "7savers"
+      ],
+      "internalBarcode": "S3331-NESCAFE"
+    },
+    {
+      "id": "minutemaid",
+      "name": "Minute Maid",
+      "detail": "Pulpy Orange / Tropical · 300 ml",
+      "icon": "🍊",
+      "image": "assets/catalog/drinks/minutemaid.webp",
+      "category": "drink",
+      "status": "active",
+      "imageKind": "illustration",
+      "translations": {
+        "ms-MY": {
+          "name": "Minute Maid",
+          "detail": "Pulpy orange / tropical · 300 ml.",
+          "status": "draft"
+        },
+        "zh-CN": {
+          "name": "Minute Maid",
+          "detail": "多汁橙 / 热带水果 · 300 ml",
+          "status": "draft"
+        },
+        "zh-TW": {
+          "name": "Minute Maid",
+          "detail": "多汁橙 / 熱帶水果 · 300 ml",
+          "status": "draft"
+        },
+        "ja": {
+          "name": "Minute Maid",
+          "detail": "プルピ―オレンジ / トロピカル · 300 ml",
+          "status": "draft"
+        },
+        "ko": {
+          "name": "Minute Maid",
+          "detail": "펄피 오렌지 / 트로피컬 · 300 ml",
+          "status": "draft"
+        }
+      },
+      "usage": [
+        "7savers",
+        "7meals"
+      ],
+      "internalBarcode": "S3331-MINUTEMAID"
+    },
+    {
+      "id": "nuts",
+      "name": "7-Eleven Nuts",
+      "detail": "Sesame Coated Peanut / Shantung Peanut / Mixed Nuts · 40 g",
+      "icon": "🥜",
+      "image": "assets/catalog/sides/nuts.webp",
+      "category": "side",
+      "status": "active",
+      "imageKind": "illustration",
+      "translations": {
+        "ms-MY": {
+          "name": "7-Eleven Nuts",
+          "detail": "Kacang bersalut bijan / Shantung peanut / mixed nuts · 40 g.",
+          "status": "draft"
+        },
+        "zh-CN": {
+          "name": "7-Eleven Nuts",
+          "detail": "芝麻花生 / 山东花生 / 混合坚果 · 40 g",
+          "status": "draft"
+        },
+        "zh-TW": {
+          "name": "7-Eleven Nuts",
+          "detail": "芝麻花生 / 山東花生 / 綜合堅果 · 40 g",
+          "status": "draft"
+        },
+        "ja": {
+          "name": "7-Eleven Nuts",
+          "detail": "ごま付きピーナッツ / Shantung Peanut / ミックスナッツ · 40 g",
+          "status": "draft"
+        },
+        "ko": {
+          "name": "7-Eleven Nuts",
+          "detail": "참깨 코팅 땅콩 / Shantung Peanut / 믹스넛 · 40 g",
+          "status": "draft"
+        }
+      },
+      "usage": [
+        "7savers",
+        "7meals"
+      ],
+      "internalBarcode": "S3331-NUTS"
+    },
+    {
+      "id": "noodles",
+      "name": "7-Eleven Instant Noodle",
+      "detail": "Curry · 64 g / Vegetable · 62 g",
+      "icon": "🍜",
+      "image": "assets/catalog/sides/noodles.webp",
+      "category": "side",
+      "status": "active",
+      "imageKind": "illustration",
+      "translations": {
+        "ms-MY": {
+          "name": "7-Eleven Instant Noodle",
+          "detail": "Curry · 64 g / vegetable · 62 g.",
+          "status": "draft"
+        },
+        "zh-CN": {
+          "name": "7-Eleven Instant Noodle",
+          "detail": "咖喱味 · 64 g / 蔬菜味 · 62 g",
+          "status": "draft"
+        },
+        "zh-TW": {
+          "name": "7-Eleven Instant Noodle",
+          "detail": "咖哩口味 · 64 g / 蔬菜口味 · 62 g",
+          "status": "draft"
+        },
+        "ja": {
+          "name": "7-Eleven Instant Noodle",
+          "detail": "カレー味 · 64 g / 野菜味 · 62 g",
+          "status": "draft"
+        },
+        "ko": {
+          "name": "7-Eleven Instant Noodle",
+          "detail": "커리 맛 · 64 g / 야채 맛 · 62 g",
+          "status": "draft"
+        }
+      },
+      "usage": [
+        "7savers",
+        "7meals"
+      ],
+      "internalBarcode": "S3331-NOODLES"
+    },
+    {
+      "id": "cookies",
+      "name": "7-Eleven Cookie",
+      "detail": "Chocolate Chip · 40 g / Double Chocolate Chip · 40 g / Macadamia · 45 g",
+      "icon": "🍪",
+      "image": "assets/catalog/sides/cookies.webp",
+      "category": "side",
+      "status": "active",
+      "imageKind": "illustration",
+      "translations": {
+        "ms-MY": {
+          "name": "7-Eleven Cookies",
+          "detail": "Chocolate chip / double chocolate / macadamia.",
+          "status": "draft"
+        },
+        "zh-CN": {
+          "name": "7-Eleven Cookie",
+          "detail": "巧克力豆 · 40 g / 双重巧克力 · 40 g / 夏威夷果 · 45 g",
+          "status": "draft"
+        },
+        "zh-TW": {
+          "name": "7-Eleven Cookie",
+          "detail": "巧克力豆 · 40 g / 雙重巧克力 · 40 g / 夏威夷豆 · 45 g",
+          "status": "draft"
+        },
+        "ja": {
+          "name": "7-Eleven Cookie",
+          "detail": "チョコチップ · 40 g / ダブルチョコ · 40 g / マカダミア · 45 g",
+          "status": "draft"
+        },
+        "ko": {
+          "name": "7-Eleven Cookie",
+          "detail": "초콜릿 칩 · 40 g / 더블 초콜릿 · 40 g / 마카다미아 · 45 g",
+          "status": "draft"
+        }
+      },
+      "usage": [
+        "7savers",
+        "7meals"
+      ],
+      "internalBarcode": "S3331-COOKIES"
+    },
+    {
+      "id": "crackers",
+      "name": "7-Eleven Crackers",
+      "detail": "Cuttlefish / Prawn",
+      "icon": "🦐",
+      "image": "assets/catalog/sides/crackers.webp",
+      "category": "side",
+      "status": "active",
+      "imageKind": "illustration",
+      "translations": {
+        "ms-MY": {
+          "name": "7-Eleven Crackers",
+          "detail": "Cuttlefish / prawn.",
+          "status": "draft"
+        },
+        "zh-CN": {
+          "name": "7-Eleven Crackers",
+          "detail": "墨鱼 / 虾味",
+          "status": "draft"
+        },
+        "zh-TW": {
+          "name": "7-Eleven Crackers",
+          "detail": "花枝 / 蝦味",
+          "status": "draft"
+        },
+        "ja": {
+          "name": "7-Eleven Crackers",
+          "detail": "イカ / エビ",
+          "status": "draft"
+        },
+        "ko": {
+          "name": "7-Eleven Crackers",
+          "detail": "오징어 / 새우",
+          "status": "draft"
+        }
+      },
+      "usage": [
+        "7savers",
+        "7meals"
+      ],
+      "internalBarcode": "S3331-CRACKERS"
+    },
+    {
+      "id": "yogurt",
+      "name": "7-Eleven Yogurt Drink",
+      "detail": "Grape / Strawberry / Original · 75 ml",
+      "icon": "🥤",
+      "image": "assets/catalog/sides/yogurt.webp",
+      "category": "side",
+      "status": "active",
+      "imageKind": "illustration",
+      "translations": {
+        "ms-MY": {
+          "name": "7-Eleven Yogurt Drink",
+          "detail": "Grape / strawberry / original · 75 ml.",
+          "status": "draft"
+        },
+        "zh-CN": {
+          "name": "7-Eleven Yogurt Drink",
+          "detail": "葡萄 / 草莓 / 原味 · 75 ml",
+          "status": "draft"
+        },
+        "zh-TW": {
+          "name": "7-Eleven Yogurt Drink",
+          "detail": "葡萄 / 草莓 / 原味 · 75 ml",
+          "status": "draft"
+        },
+        "ja": {
+          "name": "7-Eleven Yogurt Drink",
+          "detail": "グレープ / ストロベリー / オリジナル · 75 ml",
+          "status": "draft"
+        },
+        "ko": {
+          "name": "7-Eleven Yogurt Drink",
+          "detail": "포도 / 딸기 / 오리지널 · 75 ml",
+          "status": "draft"
+        }
+      },
+      "usage": [
+        "7savers",
+        "7meals"
+      ],
+      "internalBarcode": "S3331-YOGURT"
+    },
+    {
+      "id": "fruits",
+      "name": "7-Eleven Preserved Fruits",
+      "detail": "Xiang Si Prune · 50 g / White Papaya · 35 g / Salted Apricot · 45 g / Orange Peel · 38 g / Black Plum · 45 g / Betel Prune · 35 g",
+      "icon": "🍑",
+      "image": "assets/catalog/sides/fruits.webp",
+      "category": "side",
+      "status": "active",
+      "imageKind": "illustration",
+      "translations": {
+        "ms-MY": {
+          "name": "7-Eleven Preserved Fruits",
+          "detail": "Pilihan buah jeruk seperti dalam poster.",
+          "status": "draft"
+        },
+        "zh-CN": {
+          "name": "7-Eleven Preserved Fruits",
+          "detail": "Xiang Si 西梅 · 50 g / 白木瓜 · 35 g / 盐渍杏子 · 45 g / 橙皮 · 38 g / Black Plum · 45 g / Betel Prune · 35 g",
+          "status": "draft"
+        },
+        "zh-TW": {
+          "name": "7-Eleven Preserved Fruits",
+          "detail": "Xiang Si 西梅 · 50 g / 白木瓜 · 35 g / 鹽漬杏子 · 45 g / 橙皮 · 38 g / Black Plum · 45 g / Betel Prune · 35 g",
+          "status": "draft"
+        },
+        "ja": {
+          "name": "7-Eleven Preserved Fruits",
+          "detail": "Xiang Si Prune · 50 g / ホワイトパパイヤ · 35 g / 塩漬けアプリコット · 45 g / オレンジピール · 38 g / Black Plum · 45 g / Betel Prune · 35 g",
+          "status": "draft"
+        },
+        "ko": {
+          "name": "7-Eleven Preserved Fruits",
+          "detail": "Xiang Si Prune · 50 g / 화이트 파파야 · 35 g / 소금 절임 살구 · 45 g / 오렌지 껍질 · 38 g / Black Plum · 45 g / Betel Prune · 35 g",
+          "status": "draft"
+        }
+      },
+      "usage": [
+        "7savers",
+        "7meals"
+      ],
+      "internalBarcode": "S3331-FRUITS"
+    },
+    {
+      "id": "nasi-telur",
+      "name": "Nasi Goreng - Telur",
+      "detail": "Fried rice · Egg",
+      "icon": "🍚",
+      "image": "assets/catalog/food/nasi-telur.webp",
+      "category": "food",
+      "status": "active",
+      "discoveryTags": [
+        "savory"
+      ],
+      "imageKind": "illustration",
+      "translations": {
+        "ms-MY": {
+          "name": "Nasi Goreng Telur",
+          "detail": "Nasi goreng + telur.",
+          "status": "draft"
+        },
+        "zh-CN": {
+          "name": "炒饭 · 鸡蛋",
+          "detail": "Nasi Goreng · Egg",
+          "status": "draft"
+        },
+        "zh-TW": {
+          "name": "炒飯 · 雞蛋",
+          "detail": "Nasi Goreng · Egg",
+          "status": "draft"
+        },
+        "ja": {
+          "name": "ナシゴレン · 卵",
+          "detail": "Nasi Goreng · Egg",
+          "status": "draft"
+        },
+        "ko": {
+          "name": "나시고렝 · 계란",
+          "detail": "Nasi Goreng · Egg",
+          "status": "draft"
+        }
+      },
+      "usage": [
+        "7meals"
+      ],
+      "internalBarcode": "S3331-NASI-TELUR"
+    },
+    {
+      "id": "nasi-belado",
+      "name": "Nasi Goreng - Belado",
+      "detail": "Fried rice · Belado",
+      "icon": "🍚",
+      "image": "assets/catalog/food/nasi-belado.webp",
+      "category": "food",
+      "status": "active",
+      "imageKind": "illustration",
+      "translations": {
+        "ms-MY": {
+          "name": "Nasi Goreng Belado",
+          "detail": "Nasi goreng belado.",
+          "status": "draft"
+        },
+        "zh-CN": {
+          "name": "炒饭 · Belado",
+          "detail": "Nasi Goreng · Belado",
+          "status": "draft"
+        },
+        "zh-TW": {
+          "name": "炒飯 · Belado",
+          "detail": "Nasi Goreng · Belado",
+          "status": "draft"
+        },
+        "ja": {
+          "name": "ナシゴレン · Belado",
+          "detail": "Nasi Goreng · Belado",
+          "status": "draft"
+        },
+        "ko": {
+          "name": "나시고렝 · Belado",
+          "detail": "Nasi Goreng · Belado",
+          "status": "draft"
+        }
+      },
+      "usage": [
+        "7meals"
+      ],
+      "internalBarcode": "S3331-NASI-BELADO"
+    },
+    {
+      "id": "wrap",
+      "name": "Wrap - Black Pepper Chicken",
+      "detail": "Black Pepper Chicken",
+      "icon": "🌯",
+      "image": "assets/catalog/food/wrap.webp",
+      "category": "food",
+      "status": "active",
+      "imageKind": "illustration",
+      "translations": {
+        "ms-MY": {
+          "name": "Wrap Black Pepper Chicken",
+          "detail": "Wrap ayam black pepper.",
+          "status": "draft"
+        },
+        "zh-CN": {
+          "name": "卷饼 · 黑胡椒鸡肉",
+          "detail": "Black Pepper Chicken",
+          "status": "draft"
+        },
+        "zh-TW": {
+          "name": "捲餅 · 黑胡椒雞肉",
+          "detail": "Black Pepper Chicken",
+          "status": "draft"
+        },
+        "ja": {
+          "name": "ラップ · ブラックペッパーチキン",
+          "detail": "Black Pepper Chicken",
+          "status": "draft"
+        },
+        "ko": {
+          "name": "랩 · 블랙페퍼 치킨",
+          "detail": "Black Pepper Chicken",
+          "status": "draft"
+        }
+      },
+      "usage": [
+        "7meals"
+      ],
+      "internalBarcode": "S3331-WRAP"
+    },
+    {
+      "id": "burger-spicy",
+      "name": "CP Burger - Spicy Chicken",
+      "detail": "Spicy Chicken",
+      "icon": "🍔",
+      "image": "assets/catalog/food/burger-spicy.webp",
+      "category": "food",
+      "status": "active",
+      "imageKind": "illustration",
+      "translations": {
+        "ms-MY": {
+          "name": "CP Burger · Spicy Chicken",
+          "detail": "Ayam spicy.",
+          "status": "draft"
+        },
+        "zh-CN": {
+          "name": "CP 汉堡 · 香辣鸡肉",
+          "detail": "Spicy Chicken",
+          "status": "draft"
+        },
+        "zh-TW": {
+          "name": "CP 漢堡 · 香辣雞肉",
+          "detail": "Spicy Chicken",
+          "status": "draft"
+        },
+        "ja": {
+          "name": "CP バーガー · スパイシーチキン",
+          "detail": "Spicy Chicken",
+          "status": "draft"
+        },
+        "ko": {
+          "name": "CP 버거 · 스파이시 치킨",
+          "detail": "Spicy Chicken",
+          "status": "draft"
+        }
+      },
+      "usage": [
+        "7meals"
+      ],
+      "internalBarcode": "S3331-BURGER-SPICY"
+    },
+    {
+      "id": "burger-cheese",
+      "name": "CP Burger - Cheese Chicken",
+      "detail": "Cheese Chicken",
+      "icon": "🍔",
+      "image": "assets/catalog/food/burger-cheese.webp",
+      "category": "food",
+      "status": "active",
+      "imageKind": "illustration",
+      "translations": {
+        "ms-MY": {
+          "name": "CP Burger · Cheese Chicken",
+          "detail": "Ayam cheese.",
+          "status": "draft"
+        },
+        "zh-CN": {
+          "name": "CP 汉堡 · 芝士鸡肉",
+          "detail": "Cheese Chicken",
+          "status": "draft"
+        },
+        "zh-TW": {
+          "name": "CP 漢堡 · 起司雞肉",
+          "detail": "Cheese Chicken",
+          "status": "draft"
+        },
+        "ja": {
+          "name": "CP バーガー · チーズチキン",
+          "detail": "Cheese Chicken",
+          "status": "draft"
+        },
+        "ko": {
+          "name": "CP 버거 · 치즈 치킨",
+          "detail": "Cheese Chicken",
+          "status": "draft"
+        }
+      },
+      "usage": [
+        "7meals"
+      ],
+      "internalBarcode": "S3331-BURGER-CHEESE"
+    },
+    {
+      "id": "burger-buttermilk",
+      "name": "CP Burger - Buttermilk Chicken Steak",
+      "detail": "Buttermilk Chicken Steak",
+      "icon": "🍔",
+      "image": "assets/catalog/food/burger-buttermilk.webp",
+      "category": "food",
+      "status": "active",
+      "imageKind": "illustration",
+      "translations": {
+        "ms-MY": {
+          "name": "CP Burger · Buttermilk",
+          "detail": "Buttermilk chicken steak.",
+          "status": "draft"
+        },
+        "zh-CN": {
+          "name": "CP 汉堡 · 酪乳鸡排",
+          "detail": "Buttermilk Chicken Steak",
+          "status": "draft"
+        },
+        "zh-TW": {
+          "name": "CP 漢堡 · 酪奶雞排",
+          "detail": "Buttermilk Chicken Steak",
+          "status": "draft"
+        },
+        "ja": {
+          "name": "CP バーガー · バターミルクチキンステーキ",
+          "detail": "Buttermilk Chicken Steak",
+          "status": "draft"
+        },
+        "ko": {
+          "name": "CP 버거 · 버터밀크 치킨 스테이크",
+          "detail": "Buttermilk Chicken Steak",
+          "status": "draft"
+        }
+      },
+      "usage": [
+        "7meals"
+      ],
+      "internalBarcode": "S3331-BURGER-BUTTERMILK"
+    },
+    {
+      "id": "burger-blackpepper",
+      "name": "CP Burger - Black Pepper Chicken Steak",
+      "detail": "Black Pepper Chicken Steak",
+      "icon": "🍔",
+      "image": "assets/catalog/food/burger-blackpepper.webp",
+      "category": "food",
+      "status": "active",
+      "imageKind": "illustration",
+      "translations": {
+        "ms-MY": {
+          "name": "CP Burger · Black Pepper",
+          "detail": "Black pepper chicken steak.",
+          "status": "draft"
+        },
+        "zh-CN": {
+          "name": "CP 汉堡 · 黑胡椒鸡排",
+          "detail": "Black Pepper Chicken Steak",
+          "status": "draft"
+        },
+        "zh-TW": {
+          "name": "CP 漢堡 · 黑胡椒雞排",
+          "detail": "Black Pepper Chicken Steak",
+          "status": "draft"
+        },
+        "ja": {
+          "name": "CP バーガー · ブラックペッパーチキンステーキ",
+          "detail": "Black Pepper Chicken Steak",
+          "status": "draft"
+        },
+        "ko": {
+          "name": "CP 버거 · 블랙페퍼 치킨 스테이크",
+          "detail": "Black Pepper Chicken Steak",
+          "status": "draft"
+        }
+      },
+      "usage": [
+        "7meals"
+      ],
+      "internalBarcode": "S3331-BURGER-BLACKPEPPER"
+    },
+    {
+      "id": "burger-shrimpfish",
+      "name": "CP Burger - Shrimp & Fish Steak",
+      "detail": "Shrimp & Fish Steak",
+      "icon": "🍔",
+      "image": "assets/catalog/food/burger-shrimpfish.webp",
+      "category": "food",
+      "status": "active",
+      "imageKind": "illustration",
+      "translations": {
+        "ms-MY": {
+          "name": "CP Burger · Shrimp & Fish",
+          "detail": "Shrimp & fish steak.",
+          "status": "draft"
+        },
+        "zh-CN": {
+          "name": "CP 汉堡 · 虾鱼排",
+          "detail": "Shrimp & Fish Steak",
+          "status": "draft"
+        },
+        "zh-TW": {
+          "name": "CP 漢堡 · 蝦魚排",
+          "detail": "Shrimp & Fish Steak",
+          "status": "draft"
+        },
+        "ja": {
+          "name": "CP バーガー · エビ＆フィッシュステーキ",
+          "detail": "Shrimp & Fish Steak",
+          "status": "draft"
+        },
+        "ko": {
+          "name": "CP 버거 · 새우 & 피시 스테이크",
+          "detail": "Shrimp & Fish Steak",
+          "status": "draft"
+        }
+      },
+      "usage": [
+        "7meals"
+      ],
+      "internalBarcode": "S3331-BURGER-SHRIMPFISH"
+    },
+    {
+      "id": "sausage-cheese",
+      "name": "CP Sausage Roll - Cheese Sausage",
+      "detail": "Cheese Sausage",
+      "icon": "🌭",
+      "image": "assets/catalog/food/sausage-cheese.webp",
+      "category": "food",
+      "status": "active",
+      "imageKind": "illustration",
+      "translations": {
+        "ms-MY": {
+          "name": "CP Sausage Roll · Cheese",
+          "detail": "Cheese sausage.",
+          "status": "draft"
+        },
+        "zh-CN": {
+          "name": "CP 香肠卷 · 芝士香肠",
+          "detail": "Cheese Sausage",
+          "status": "draft"
+        },
+        "zh-TW": {
+          "name": "CP 香腸捲 · 起司香腸",
+          "detail": "Cheese Sausage",
+          "status": "draft"
+        },
+        "ja": {
+          "name": "CP ソーセージロール · チーズソーセージ",
+          "detail": "Cheese Sausage",
+          "status": "draft"
+        },
+        "ko": {
+          "name": "CP 소시지 롤 · 치즈 소시지",
+          "detail": "Cheese Sausage",
+          "status": "draft"
+        }
+      },
+      "usage": [
+        "7meals"
+      ],
+      "internalBarcode": "S3331-SAUSAGE-CHEESE"
+    },
+    {
+      "id": "sausage-chili",
+      "name": "CP Sausage Roll - Chili Sausage",
+      "detail": "Chili Sausage",
+      "icon": "🌭",
+      "image": "assets/catalog/food/sausage-chili.webp",
+      "category": "food",
+      "status": "active",
+      "imageKind": "illustration",
+      "translations": {
+        "ms-MY": {
+          "name": "CP Sausage Roll · Chili",
+          "detail": "Chili sausage.",
+          "status": "draft"
+        },
+        "zh-CN": {
+          "name": "CP 香肠卷 · 辣味香肠",
+          "detail": "Chili Sausage",
+          "status": "draft"
+        },
+        "zh-TW": {
+          "name": "CP 香腸捲 · 辣味香腸",
+          "detail": "Chili Sausage",
+          "status": "draft"
+        },
+        "ja": {
+          "name": "CP ソーセージロール · チリソーセージ",
+          "detail": "Chili Sausage",
+          "status": "draft"
+        },
+        "ko": {
+          "name": "CP 소시지 롤 · 칠리 소시지",
+          "detail": "Chili Sausage",
+          "status": "draft"
+        }
+      },
+      "usage": [
+        "7meals"
+      ],
+      "internalBarcode": "S3331-SAUSAGE-CHILI"
+    }
+  ],
+  "promotions": {
+    "7savers": {
+      "id": "7savers",
+      "name": "7Savers",
+      "version": "5.0",
+      "tagline": "Choose your combo",
+      "offer": "One food + one drink",
+      "promotionBadge": null,
+      "poster": "assets/7Savers-5.0-original.pdf",
+      "preview": "assets/poster-7savers.webp",
+      "roles": {
+        "food": [
+          "sandwich",
+          "onigiri"
+        ],
+        "includedDrink": [
+          "slurpee",
+          "oatside",
+          "farmfresh",
+          "magnolia",
+          "anda",
+          "fuzetea"
+        ],
+        "premiumReplacement": [
+          "milo",
+          "marigold",
+          "livita",
+          "cocacola",
+          "sprite",
+          "nescafe",
+          "minutemaid"
+        ],
+        "optionalSide": [
+          "nuts",
+          "noodles",
+          "cookies",
+          "crackers",
+          "yogurt",
+          "fruits"
+        ]
+      },
+      "pricing": {
+        "model": "fixed_combo",
+        "comboPriceSen": 599,
+        "premiumReplacementChargeSen": 100,
+        "optionalSideChargeSen": 200,
+        "regularComboPriceSen": null,
+        "approvalStatus": "unverified"
+      }
+    },
+    "7meals": {
+      "id": "7meals",
+      "name": "7Meals",
+      "version": "5.0",
+      "tagline": "Choose your combo",
+      "offer": "One food + one drink",
+      "promotionBadge": "Discount up to 30%",
+      "poster": "assets/7Meals-5.0-original.pdf",
+      "preview": "assets/poster-7meals.webp",
+      "roles": {
+        "food": [
+          "nasi-telur",
+          "nasi-belado",
+          "wrap",
+          "burger-spicy",
+          "burger-cheese",
+          "burger-buttermilk",
+          "burger-blackpepper",
+          "burger-shrimpfish",
+          "sausage-cheese",
+          "sausage-chili"
+        ],
+        "includedDrink": [
+          "slurpee",
+          "cocacola",
+          "sprite",
+          "minutemaid",
+          "fuzetea",
+          "anda"
+        ],
+        "premiumReplacement": [],
+        "optionalSide": [
+          "nuts",
+          "noodles",
+          "cookies",
+          "crackers",
+          "yogurt",
+          "fruits"
+        ]
+      },
+      "pricing": {
+        "model": "fixed_combo",
+        "comboPriceSen": 799,
+        "premiumReplacementChargeSen": 0,
+        "optionalSideChargeSen": 200,
+        "regularComboPriceSen": null,
+        "approvalStatus": "unverified"
+      }
+    }
+  },
+  "media": {},
+  "translationReview": {
+    "en": "draft",
+    "ms-MY": "draft",
+    "zh-CN": "draft",
+    "zh-TW": "draft",
+    "ja": "draft",
+    "ko": "draft",
+    "bn-BD": "draft",
+    "id-ID": "draft",
+    "ne-NP": "draft",
+    "my-MM": "draft",
+    "ta-IN": "draft",
+    "hi-IN": "draft",
+    "ur-PK": "draft",
+    "fil-PH": "draft",
+    "th-TH": "draft",
+    "vi-VN": "draft",
+    "si-LK": "draft",
+    "km-KH": "draft",
+    "ar": "draft",
+    "fr": "draft"
+  },
+  "notes": [
+    "Initial V1.6 migration from the V1.5 prototype.",
+    "Existing prototype prices are preserved for regression only; current commercial validity requires authorized confirmation.",
+    "All translations are drafts until fluent human review."
+  ]
+}

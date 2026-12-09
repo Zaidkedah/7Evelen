@@ -1,0 +1,394 @@
+/* V1.8.1 — Smart Cashier Handoff */
+.handoff-topline {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0 0 10px;
+  padding: 0 2px;
+}
+.handoff-ready-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 11px;
+  border: 1px solid color-mix(in srgb, var(--locale-accent, #397044) 24%, white);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--locale-glow, #e7efe4) 68%, white);
+  color: var(--locale-deep, #164633);
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: .055em;
+}
+.handoff-ready-mark > span {
+  width: 18px;
+  height: 18px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--locale-deep, #164633);
+  color: #fff;
+  font-size: 10px;
+}
+.handoff-store-label { color: var(--premium-muted, #627168); font-size: 10px; font-weight: 850; letter-spacing: .08em; }
+.handoff-ticket { position: relative; }
+.handoff-ticket .summary-total { border-bottom: 1px solid var(--premium-line, rgba(50,65,54,.14)); }
+.handoff-ticket .summary-total > div > small { color: var(--premium-muted, #627168); font-weight: 850; }
+.handoff-ticket .summary-price { font-variant-numeric: tabular-nums; }
+.handoff-present-action { width: 100%; min-height: 52px; margin: 12px 0 16px; }
+.handoff-ticket .cashier-choices { gap: 11px; }
+.handoff-ticket .cashier-choice { min-height: 80px; }
+.handoff-not-an-order {
+  margin: 14px 0 0;
+  padding: 11px 13px;
+  border: 1px dashed rgba(85, 99, 88, .25);
+  border-radius: 12px;
+  color: var(--premium-muted, #627168);
+  background: rgba(255,255,255,.58);
+  font-size: 10px;
+  line-height: 1.55;
+}
+.cashier-choice-copy { min-width: 0; }
+.cashier-product-barcode {
+  display: grid;
+  justify-items: start;
+  gap: 2px;
+  max-width: 100%;
+  margin-top: 5px;
+}
+.cashier-product-barcode > small {
+  color: var(--premium-muted, #627168);
+  font-size: 8px;
+  font-weight: 700;
+}
+.cashier-product-barcode svg {
+  display: block;
+  width: min(100%, 230px);
+  height: auto;
+  padding: 2px;
+  border-radius: 4px;
+  background: #fff;
+}
+.cashier-product-barcode > code {
+  max-width: 100%;
+  color: var(--premium-green, #164633);
+  font-size: 9px;
+  overflow-wrap: anywhere;
+}
+.cashier-barcode-error > small,
+.customer-selection-qr-error { color: #a32920; }
+.customer-selection-qr {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(150px, 220px);
+  align-items: center;
+  gap: 10px 18px;
+  margin: 16px 0 4px;
+  padding: 16px;
+  border: 1px solid var(--premium-line, rgba(50,65,54,.14));
+  border-radius: 16px;
+  background: color-mix(in srgb, var(--locale-glow, #e7efe4) 36%, white);
+}
+.customer-selection-qr h3 { margin: 0 0 5px; color: var(--locale-deep, #164633); font-size: 14px; }
+.customer-selection-qr p { margin: 0; color: var(--premium-muted, #627168); font-size: 11px; line-height: 1.5; }
+.customer-selection-qr-image {
+  display: block;
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  justify-self: center;
+  width: min(100%, 210px);
+  padding: 8px;
+  border: 1px solid var(--premium-line, rgba(50,65,54,.14));
+  border-radius: 10px;
+  background: #fff;
+}
+.customer-selection-qr-image svg { display: block; width: 100%; height: auto; }
+.customer-selection-qr-error { grid-column: 2; grid-row: 1 / span 2; font-size: 11px; }
+.customer-selection-link { color: var(--locale-deep, #164633); font-size: 11px; font-weight: 800; text-underline-offset: 3px; }
+.customer-handoff-screen {
+  width: min(100%, 680px);
+  margin: 20px auto;
+  padding: clamp(22px, 5vw, 42px);
+  border: 1px solid var(--premium-line, rgba(50,65,54,.14));
+  border-radius: 24px;
+  background: var(--premium-paper, #fffdf8);
+  box-shadow: 0 18px 50px rgba(20,40,25,.08);
+}
+.customer-handoff-kicker { color: var(--locale-accent, #397044); font-size: 10px; font-weight: 900; letter-spacing: .12em; }
+.customer-handoff-screen h1 { margin: 10px 0; color: var(--locale-deep, #164633); font-size: clamp(28px, 6vw, 42px); line-height: 1.08; }
+.customer-handoff-description,
+.customer-handoff-notice { color: var(--premium-muted, #627168); font-size: 13px; line-height: 1.6; }
+.customer-handoff-items { margin: 22px 0; padding: 0; list-style: none; }
+.customer-handoff-items .cashier-choice { align-items: start; }
+.customer-handoff-items .cashier-choice-copy { align-self: center; }
+.customer-handoff-price-unavailable { color: var(--premium-muted, #627168); font-size: 10px; font-weight: 700; }
+.customer-handoff-stale { padding: 10px 12px; border-radius: 10px; background: #fff4d8; color: #6a4b0d; font-size: 12px; }
+.customer-handoff-error { border-color: #e7b6ac; }
+.customer-handoff-error [role="alert"] { color: #a32920; }
+body[data-page="handoff"] .experience-utilities { display: none; }
+.cashier-choice-value .cashier-item-prices {
+  display: grid;
+  justify-items: end;
+  gap: 2px;
+}
+.cashier-item-original,
+.cashier-item-current {
+  display: grid;
+  gap: 1px;
+}
+.cashier-item-original {
+  color: var(--premium-muted, #627168);
+  font-size: 9px;
+  font-weight: 650;
+}
+.cashier-item-original s { color: #7c7469; }
+.cashier-item-current { color: var(--premium-green, #164633); }
+.cashier-item-current > small {
+  color: var(--premium-muted, #627168);
+  font-size: 8px;
+  font-weight: 700;
+}
+.cashier-item-current > strong { font-size: 12px; }
+.cashier-choice-value .cashier-item-prices .currency-estimate:not([hidden]) {
+  color: var(--premium-muted, #627168);
+  font-size: 9px;
+  font-weight: 650;
+}
+.handoff-verification {
+  width: 100%;
+  margin: 14px 0 0;
+  padding: 17px 18px;
+  border: 1px solid var(--premium-line, rgba(50,65,54,.14));
+  border-radius: 20px;
+  background: color-mix(in srgb, var(--premium-paper, #fffdf8) 84%, var(--locale-glow, #e7efe4));
+}
+.handoff-verification h2 { margin: 0 0 12px; color: var(--locale-deep, #164633); font-size: 14px; letter-spacing: -.02em; }
+.handoff-check-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 9px; }
+.handoff-check-item {
+  min-width: 0;
+  display: grid;
+  align-content: start;
+  gap: 8px;
+  padding: 12px;
+  border: 1px solid rgba(50,65,54,.1);
+  border-radius: 13px;
+  background: rgba(255,255,255,.8);
+}
+.handoff-check-item > span { color: var(--locale-accent, #397044); font-size: 10px; font-weight: 950; letter-spacing: .08em; }
+.handoff-check-item p { margin: 0; color: var(--premium-ink, #172a22); font-size: 11px; font-weight: 700; line-height: 1.48; overflow-wrap: anywhere; }
+.handoff-actions { grid-template-columns: repeat(2, minmax(0,1fr)); }
+.handoff-actions .primary-button { grid-column: 1 / -1; min-height: 52px; }
+.handoff-actions .secondary-button { min-height: 46px; }
+.handoff-actions .ghost-button { grid-column: auto; }
+.handoff-action-status { grid-column: 1 / -1; min-height: 18px; margin: 0; color: var(--premium-muted, #627168); font-size: 10px; text-align: center; }
+.handoff-focus-exit {
+  display: none;
+  position: fixed;
+  top: max(12px, env(safe-area-inset-top));
+  right: max(12px, env(safe-area-inset-right));
+  z-index: 120;
+  min-height: 44px;
+  padding: 9px 13px;
+  border: 1px solid rgba(255,255,255,.38);
+  border-radius: 999px;
+  background: #103e30;
+  color: #fff;
+  box-shadow: 0 8px 24px rgba(15,42,29,.2);
+  font: inherit;
+  font-size: 11px;
+  font-weight: 850;
+  cursor: pointer;
+}
+body.handoff-focus { min-height: 100vh; background: #f8f8f4; }
+body.handoff-focus .topbar,
+body.handoff-focus .site-footer,
+body.handoff-focus .cashier-intro,
+body.handoff-focus .cashier-actions,
+body.handoff-focus .price-disclaimer,
+body.handoff-focus .experience-utilities { display: none !important; }
+body.handoff-focus .app-shell { width: min(100%, 900px); background: transparent; }
+body.handoff-focus .main-content { width: min(100%, 760px); padding: 28px 18px 40px; }
+body.handoff-focus .handoff-topline { margin-bottom: 15px; }
+body.handoff-focus .handoff-ticket { border-width: 2px; box-shadow: 0 20px 55px rgba(20,40,25,.1); }
+body.handoff-focus .summary-total { padding-top: 28px; padding-bottom: 26px; }
+body.handoff-focus .summary-price { font-size: clamp(64px, 12vw, 88px); }
+body.handoff-focus .cashier-choice-copy strong { font-size: 18px; }
+body.handoff-focus .handoff-check-item p { font-size: 12px; }
+body.handoff-focus .handoff-focus-exit { display: inline-flex; align-items: center; justify-content: center; }
+body.handoff-focus .cashier-callout { margin-top: 20px; padding: 20px; }
+body.handoff-focus .cashier-callout strong { font-size: 21px; }
+body.handoff-focus .handoff-not-an-order { font-size: 11px; }
+[dir="rtl"] .handoff-topline { direction: rtl; }
+[dir="rtl"] .handoff-check-item { text-align: right; }
+[dir="rtl"] .handoff-focus-exit { right: auto; left: max(12px, env(safe-area-inset-left)); }
+
+@media (max-width: 560px) {
+  .handoff-topline { align-items: flex-start; flex-direction: column; gap: 6px; }
+  .handoff-store-label { font-size: 9px; }
+  .handoff-check-grid { grid-template-columns: 1fr; }
+  .handoff-check-item { grid-template-columns: 28px minmax(0,1fr); align-items: center; gap: 9px; padding: 10px 12px; }
+  .handoff-actions { grid-template-columns: 1fr 1fr; }
+  .handoff-actions .primary-button { grid-column: 1 / -1; }
+  .handoff-actions .secondary-button { grid-column: span 1; min-width: 0; padding-inline: 8px; font-size: 11px; }
+  .handoff-actions .ghost-button { grid-column: span 1; }
+  body.handoff-focus .main-content { padding: 64px 12px 24px; }
+  body.handoff-focus .summary-card { padding-inline: 15px; }
+  body.handoff-focus .summary-head { margin-inline: -15px; padding-inline: 15px; }
+  body.handoff-focus .summary-price { font-size: clamp(54px, 15vw, 72px); }
+  body.handoff-focus .cashier-choice { grid-template-columns: 48px minmax(0,1fr); }
+  body.handoff-focus .cashier-choice-value { grid-column: 2; text-align: left; }
+  .cashier-choice-value .cashier-item-prices { justify-items: start; }
+  .customer-selection-qr { grid-template-columns: minmax(0, 1fr); justify-items: start; }
+  .customer-selection-qr-image,
+  .customer-selection-qr-error { grid-column: 1; grid-row: auto; justify-self: center; }
+  .customer-handoff-screen { margin: 10px auto; border-radius: 18px; }
+}
+@media (max-width: 760px) {
+  .cashier-choice-value .cashier-item-prices { justify-items: start; }
+}
+@media (max-width: 340px) {
+  .handoff-actions { grid-template-columns: 1fr; }
+  .handoff-actions .primary-button,
+  .handoff-actions .secondary-button,
+  .handoff-actions .ghost-button,
+  .handoff-actions .cashier-poster-link { grid-column: 1; }
+  .handoff-verification { padding: 13px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .handoff-focus-exit { transition: none; }
+}
+@media print {
+  @page { size: auto; margin: 10mm; }
+  html, body { min-width: 0 !important; background: #fff !important; color: #172a22 !important; }
+  body, body.cashier-mode, body.handoff-focus { background: #fff !important; }
+  .handoff-present-action { display: none !important; }
+  .topbar, .site-footer, .ambient-player, .experience-utilities, .cashier-intro,
+  .offline-companion-bar, .handoff-topline, .cashier-actions, .handoff-focus-exit,
+  .handoff-present-action, .price-disclaimer, .skip-link { display: none !important; }
+  .app-shell, body.cashier-mode .app-shell { width: 100% !important; max-width: none !important; box-shadow: none !important; }
+  .main-content, body.cashier-mode .main-content, body.handoff-focus .main-content { width: 100% !important; max-width: none !important; padding: 0 !important; }
+  .handoff-ticket, body.handoff-focus .handoff-ticket {
+    width: 100% !important;
+    padding: 0 6mm 5mm !important;
+    border: 1px solid #cbd5cc !important;
+    border-top: 1.5mm solid #c7352b !important;
+    border-radius: 4mm !important;
+    box-shadow: none !important;
+    overflow: visible !important;
+    break-inside: auto;
+  }
+  .summary-head {
+    margin: 0 -6mm !important;
+    padding: 3.5mm 6mm !important;
+    border-radius: 3mm 3mm 0 0;
+    border-bottom: 1px solid #d5ded6 !important;
+    background: #f0f3ef !important;
+    color: #172a22 !important;
+    font-size: 8pt;
+    font-weight: 850;
+    letter-spacing: .08em;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .summary-total { gap: 8mm; padding: 8mm 1mm 7mm !important; }
+  .summary-total > div > small { font-size: 7pt !important; letter-spacing: .1em; }
+  .summary-price { margin: 1mm 0 !important; color: #bd3028 !important; font-size: 37pt !important; line-height: 1 !important; }
+  .summary-ready { padding: 2.5mm 3mm; border-radius: 99px; font-size: 8pt; }
+  .summary-ready > span { width: 5mm; height: 5mm; flex-basis: 5mm; }
+  .cashier-choices-head { padding: 4.5mm 1mm 3mm; }
+  .cashier-choices-head > span { color: #173d32; font-size: 10pt; }
+  .cashier-choices-head small { color: #65736c; font-size: 7.5pt; }
+  .cashier-choices { gap: 3mm !important; }
+  .cashier-choice {
+    min-height: 24mm !important;
+    grid-template-columns: 18mm minmax(0, 1fr) minmax(24mm, auto);
+    gap: 3mm;
+    padding: 3mm;
+    border-color: #e0e6df;
+    border-radius: 3mm;
+    background: #fff;
+  }
+  .cashier-choice img, .cashier-choice .selection-thumb {
+    width: 17mm !important;
+    height: 17mm !important;
+    border: 1px solid #e8e2d4;
+    border-radius: 2.5mm;
+    background: #f7f3e9;
+  }
+  .cashier-choice-copy { gap: 1mm; }
+  .cashier-choice-copy > small { font-size: 6.8pt; letter-spacing: .09em; }
+  .cashier-choice-copy strong { font-size: 10pt; line-height: 1.25; }
+  .cashier-image-note {
+    padding: .5mm 1.5mm;
+    background: #f6f0e2;
+    color: #765322;
+    font-size: 7pt;
+  }
+  .cashier-choice-value {
+    grid-column: 3;
+    grid-row: 1;
+    max-width: 35mm;
+    color: #24593a;
+    font-size: 8pt;
+  }
+  .cashier-choice-value strong { font-size: 10pt; }
+  .handoff-included-value { padding: 1mm 2mm; font-size: 7pt; }
+  .summary-card .pricing-status-note {
+    margin-top: 3mm;
+    padding: 2mm 3mm;
+    border-radius: 3mm;
+    font-size: 7.5pt;
+    line-height: 1.35;
+  }
+  .cashier-price-details { display: none !important; }
+  .cashier-choice, .cashier-callout, .handoff-verification,
+  .handoff-not-an-order, .handoff-check-item { break-inside: avoid; }
+  .cashier-callout {
+    margin-top: 3mm;
+    padding: 5.5mm 5mm;
+    border-radius: 3mm;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .cashier-callout strong { font-size: 15pt; }
+  .cashier-callout small { font-size: 9pt; }
+  .handoff-not-an-order { margin-top: 3mm; padding: 2.5mm 3mm; font-size: 7.5pt; }
+  .handoff-verification {
+    margin-top: 4mm;
+    padding: 4mm 5mm;
+    border-radius: 3mm;
+    background: #faf9f4;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .handoff-verification h2 { margin-bottom: 3.5mm; font-size: 10pt; }
+  .handoff-check-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 3mm; }
+  .handoff-check-item {
+    grid-template-columns: 6mm minmax(0, 1fr);
+    align-items: start;
+    gap: 2mm;
+    min-height: 20mm;
+    padding: 3.5mm;
+    border-color: #e2e5dc;
+    border-radius: 2.5mm;
+    background: #fff;
+  }
+  .handoff-check-item > span {
+    width: 6mm;
+    height: 6mm;
+    display: grid;
+    place-items: center;
+    border: 1px solid #c8d8ca;
+    border-radius: 50%;
+    color: #24593a;
+    font-size: 7pt;
+    letter-spacing: 0;
+  }
+  .handoff-check-item p { font-size: 8.5pt; line-height: 1.35; }
+  .cashier-callout, .handoff-verification, .handoff-not-an-order {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .currency-estimate { display: none !important; }
+}
+.handoff-included-value { display:inline-flex; padding:4px 7px; border-radius:999px; background:var(--locale-glow,#e7efe4); color:var(--locale-deep,#164633); font-size:9px; font-weight:850; }

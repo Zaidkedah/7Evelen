@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en" data-font-profile="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#103e30">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="3331 Global Guide">
+  <link rel="manifest" href="manifest.webmanifest">
+  <script>
+    (() => {
+      const supported = ['en','ms-MY','zh-CN','zh-TW','ja','ko','bn-BD','id-ID','ne-NP','my-MM','ta-IN','hi-IN','ur-PK','fil-PH','th-TH','vi-VN','si-LK','km-KH','ar','fr'];
+      const requested = new URLSearchParams(location.search).get('locale');
+      let locale = supported.includes(requested) ? requested : null;
+      if (!locale) { try { const saved = localStorage.getItem('store3331-tourist-language'); if (supported.includes(saved)) locale = saved; } catch { /* Private browsing: choose from browser language below. */ } }
+      if (!locale) {
+        const candidates = (navigator.languages || [navigator.language || 'en']).map((value) => String(value).toLowerCase());
+        const mappings = [[/^ms(?:-|$)/,'ms-MY'],[/^zh-tw|^zh-hant/,'zh-TW'],[/^zh/,'zh-CN'],[/^ja/,'ja'],[/^ko/,'ko'],[/^bn/,'bn-BD'],[/^id/,'id-ID'],[/^ne/,'ne-NP'],[/^my/,'my-MM'],[/^ta/,'ta-IN'],[/^hi/,'hi-IN'],[/^ur/,'ur-PK'],[/^ar/,'ar'],[/^fr/,'fr'],[/^fil|^tl/,'fil-PH'],[/^th/,'th-TH'],[/^vi/,'vi-VN'],[/^si/,'si-LK'],[/^km/,'km-KH']];
+        for (const candidate of candidates) { const match = mappings.find(([pattern]) => pattern.test(candidate)); if (match) { locale = match[1]; break; } }
+      }
+      locale ||= 'en';
+      // Full-screen language entry is required on every fresh app launch; this
+      // class hides the customer app shell until an explicit Continue action.
+      document.documentElement.classList.add('language-entry-pending');
+      document.documentElement.dataset.fontProfile = locale;
+      document.documentElement.lang = locale;
+      document.documentElement.dir = ['ur-PK','ar'].includes(locale) ? 'rtl' : 'ltr';
+    })();
+  </script>
+
+  <link rel="apple-touch-icon" href="icons/companion-192.png">
+  <meta name="description" content="A multilingual Global Tourist Companion for Store 3331 with guided discovery, first-visit help, offline access, product discovery and cashier handoff.">
+  <title>7-Eleven Global Tourist Companion · Store 3331</title>
+  <link rel="stylesheet" href="font-loader.css?v=v187-global-typography-1">
+  <link rel="stylesheet" href="styles.css?v=v260-home-flow-1">
+  <link rel="stylesheet" href="hybrid-theme.css">
+  <link rel="stylesheet" href="mobile-experience.css?v=v200-mobile-layout-1">
+  <link rel="stylesheet" href="immersive-theme.css?v=city-worlds-1">
+  <link rel="stylesheet" href="cinematic-design-tokens.css?v=cinematic-foundation-c0-c2-1">
+  <link rel="stylesheet" href="premium-customer.css">
+  <link rel="stylesheet" href="multilingual-art-direction.css?v=v170-local-soul-4">
+  <link rel="stylesheet" href="product-discovery.css?v=v210-quick-pick-1">
+  <link rel="stylesheet" href="cashier-handoff.css?v=v260-customer-handoff-4">
+  <link rel="stylesheet" href="offline-companion.css?v=v200-mobile-polish-1">
+  <link rel="stylesheet" href="accessibility.css?v=v184-accessibility-pass-1">
+  <link rel="stylesheet" href="translation-feedback.css?v=v185-translation-feedback-1">
+  <link rel="stylesheet" href="tourist-mode.css?v=v186-tourist-mode-1">
+  <link rel="stylesheet" href="tourist-journey.css?v=v200-mobile-polish-1">
+  <link rel="stylesheet" href="global-companion.css?v=v240-visual-shopping-1">
+  <link rel="stylesheet" href="global-typography.css?v=v187-global-typography-3">
+  <link rel="stylesheet" href="language-entry-v4.css?v=v260-compact-entry-4">
+  <link rel="stylesheet" href="guide-me.css?v=v240-visual-shopping-1">
+  <link rel="stylesheet" href="phase1b-global-hierarchy.css?v=v260-phase1b-hierarchy-5">
+  <link rel="stylesheet" href="cinematic-language-entry.css?v=c3-language-gateway-1">
+  <script>try{const p=JSON.parse(localStorage.getItem("store3331-accessibility.v1")||"{}");const r=p.reduceMotion===null||p.reduceMotion===undefined?matchMedia("(prefers-reduced-motion: reduce)").matches:!!p.reduceMotion;document.documentElement.dataset.a11yText=p.textSize||"normal";document.documentElement.dataset.a11yContrast=p.highContrast?"high":"normal";document.documentElement.dataset.a11ySimple=p.simpleMode?"true":"false";document.documentElement.dataset.a11yReduceMotion=r?"true":"false";}catch(e){}</script>
+  <script defer src="assets/vendor/gsap.min.js"></script>
+  <script defer src="assets/vendor/bwip-js/bwip-js-min.js"></script>
+  <script defer src="immersive-motion.js?v=city-worlds-2"></script>
+</head>
+<body data-font-profile="en">
+  <dialog class="language-entry-dialog" id="languageEntryDialog" aria-modal="true" aria-labelledby="languageEntryTitle" aria-describedby="languageEntryIntro">
+    <section class="language-entry-shell">
+      <aside class="language-entry-showcase" aria-label="Store 3331 welcome">
+        <div class="language-entry-brand" aria-label="7-Eleven Store 3331">
+          <span class="language-entry-brand-mark" aria-hidden="true">7</span>
+          <span class="language-entry-brand-copy"><strong dir="ltr">7-Eleven</strong><small>STORE 3331 · TOURIST COMPANION</small></span>
+        </div>
+        <div class="language-entry-welcome">
+          <span class="language-entry-eyebrow" id="languageEntryEyebrow">GLOBAL TOURIST COMPANION</span>
+          <h1 class="language-entry-title" id="languageEntryWelcome">Welcome to Store 3331</h1>
+          <p id="languageEntryIntro">Choose the language you feel most comfortable with.</p>
+          <span class="language-entry-native-pill" id="languageEntryThemeCaption" lang="en">English</span>
+        </div>
+        <div class="language-entry-art-wrap" aria-hidden="true"><img id="languageEntryArtwork" src="assets/themes/forest-editorial.svg" alt="" fetchpriority="high"></div>
+        <div class="language-entry-showcase-foot"><span id="languageEntryShowcaseNote">YOUR VISIT · MADE EASY</span><span>STORE 3331</span></div>
+      </aside>
+      <section class="language-entry-picker" aria-label="Language selection">
+        <header class="language-entry-picker-head">
+          <div class="language-entry-picker-heading">
+            <p class="language-entry-picker-kicker" id="languageEntryPickerKicker">STORE 3331 · LANGUAGE FIRST</p>
+            <h2 id="languageEntryTitle">Choose your language</h2>
+          </div>
+          <span class="language-entry-count" id="languageEntryCount">20 languages available</span>
+          <button class="language-entry-close" id="languageEntryClose" type="button" aria-label="Close language picker" hidden><span aria-hidden="true">×</span></button>
+        </header>
+        <label class="language-entry-search-wrap" for="languageEntrySearch">
+          <span class="language-entry-search-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="10.8" cy="10.8" r="6.7" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4.2 4.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+          <input class="language-entry-search" id="languageEntrySearch" type="search" autocomplete="off" spellcheck="false" placeholder="Search languages" aria-label="Search the 20 available languages">
+        </label>
+        <p class="language-entry-selected" id="languageEntrySelected" aria-hidden="true">Selected: English</p>
+        <div class="language-entry-grid" id="languageEntryGrid" role="group" aria-label="Available languages"></div>
+        <p class="language-entry-no-results" id="languageEntryNoResults" role="status" hidden>No languages found. Try another search.</p>
+        <footer class="language-entry-footer">
+          <button class="language-entry-continue" id="languageEntryContinue" type="button">
+            <span id="languageEntryContinueLabel">Continue in English</span><span class="language-entry-continue-arrow" aria-hidden="true">→</span>
+          </button>
+          <p class="language-entry-change-note" id="languageEntryChangeNote">You can change your language anytime.</p>
+        </footer>
+      </section>
+    </section>
+    <span class="language-entry-live" id="languageEntryLive" role="status" aria-live="polite" aria-atomic="true"></span>
+  </dialog>
+  <a class="skip-link" href="#app">Skip to main content</a>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="#home" aria-label="Tourist Companion home" id="brandHome">
+          <span class="brand-mark" aria-hidden="true"><span>7</span></span>
+          <span class="brand-copy"><strong dir="ltr">7-Eleven</strong><small id="brandTagline">QUICK COMBO GUIDE</small></span>
+        </a>
+        <div class="header-tools">
+          <span class="store-indicator"><span class="store-indicator-dot" aria-hidden="true"></span>STORE 3331</span>
+          <div class="language-control">
+            <button class="language-picker-trigger" id="languageEntryOpen" type="button" aria-haspopup="dialog" aria-controls="languageEntryDialog">
+              <svg class="language-picker-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7"/><path d="M3.5 12h17M12 3c2.4 2.45 3.6 5.45 3.6 9s-1.2 6.55-3.6 9c-2.4-2.45-3.6-5.45-3.6-9S9.6 5.45 12 3Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <span class="language-picker-label" id="languageLabel">Language</span>
+              <span class="language-picker-current" id="languageCurrentLabel">English</span>
+            </button>
+            <select id="languageSelect" autocomplete="off" aria-hidden="true" tabindex="-1" hidden></select>
+          </div>
+          <button class="global-companion-open" id="globalCompanionOpen" type="button" aria-haspopup="dialog" aria-controls="globalCompanionDialog" aria-label="Open Global Companion" aria-expanded="false" title="Global Tourist Companion">Guide</button>
+          <button class="accessibility-open" id="accessibilityOpen" type="button" aria-label="Accessibility options" aria-haspopup="dialog" aria-controls="accessibilityDialog" title="Accessibility options"><span aria-hidden="true">Aa</span></button>
+          <aside class="ambient-player" id="ambientPlayer" aria-label="Ambient playlist">
+            <button class="ambient-dock is-compact" id="ambientDock" type="button" aria-expanded="false" aria-controls="ambientPanel">
+              <span class="ambient-note" aria-hidden="true">♫</span><span class="ambient-dock-label" id="ambientDockLabel">Ambient</span>
+            </button>
+            <section class="ambient-panel" id="ambientPanel" hidden aria-labelledby="ambientTitle">
+              <div class="ambient-panel-head"><div><small id="ambientEyebrow">A LITTLE BACKGROUND VIBE</small><strong id="ambientTitle">Ambient playlist</strong></div><button class="ambient-close" id="ambientClose" type="button" aria-label="Close playlist">×</button></div>
+              <p id="ambientStatus" role="status" aria-live="polite">Your store ambience playlist will appear here.</p>
+              <div id="ambientTracks" class="ambient-tracks"></div>
+              <div class="ambient-controls" id="ambientControls" hidden><button id="ambientPrev" type="button" aria-label="Previous track">⏮</button><button id="ambientPlayPause" type="button">Play</button><button id="ambientNext" type="button" aria-label="Next track">⏭</button></div>
+              <small class="ambient-footnote" id="ambientFootnote">Starts automatically when allowed; tap play if blocked.</small>
+              <audio id="ambientAudio" preload="none"></audio>
+            </section>
+            <div id="ambientOgvHost" hidden aria-hidden="true"></div>
+          </aside>
+          <a class="staff-studio-link" id="staffStudioLink" href="studio.html" target="_blank" rel="noopener" aria-label="Open Studio in a new tab" hidden>Studio</a>
+        </div>
+      </div>
+    </header>
+
+    <section class="offline-companion-bar" id="offlineCompanionBar" data-state="checking" data-saved="false" aria-label="Offline app status">
+      <div class="offline-companion-copy">
+        <div class="offline-companion-status-line"><span class="offline-companion-dot" aria-hidden="true"></span><span id="offlineCompanionStatus" role="status" aria-live="polite" aria-atomic="true">Preparing offline guide…</span></div>
+        <div class="offline-companion-meta" id="offlineCompanionMeta">Preparing the saved guide for this device</div>
+        <div class="offline-companion-hint" id="offlineCompanionHint">Currency estimates may be outdated offline. Cashier confirms current RM price and stock.</div>
+      </div>
+      <div class="offline-companion-actions">
+        <button type="button" class="offline-companion-button" id="offlineSaveButton">Save for offline</button>
+        <button type="button" class="offline-companion-button primary" id="offlineInstallButton">Install app</button>
+        <button type="button" class="offline-companion-button" id="offlineUpdateButton" hidden>Update app</button>
+      </div>
+    </section>
+    <dialog class="offline-help-dialog" id="offlineHelpDialog" aria-labelledby="offlineHelpTitle">
+      <div class="offline-help-inner">
+        <div class="offline-help-eyebrow">STORE 3331 · OFFLINE COMPANION</div>
+        <h2 id="offlineHelpTitle">Add to Home Screen</h2>
+        <p id="offlineHelpIntro">Install this guide for a faster, app-like experience. The saved guide can open when your connection is unavailable.</p>
+        <p class="offline-help-platform" id="offlineHelpIOS">On iPhone or iPad: open this page in Safari, tap Share, then choose Add to Home Screen.</p>
+        <p class="offline-help-platform" id="offlineHelpAndroid">On Android: open your browser menu and choose Install app or Add to Home Screen.</p>
+        <button type="button" class="offline-help-close" id="offlineHelpClose">Close</button>
+      </div>
+    </dialog>
+    <dialog class="accessibility-dialog" id="accessibilityDialog" aria-labelledby="accessibilityTitle" aria-describedby="accessibilityIntro">
+      <div class="accessibility-dialog-inner">
+        <div class="accessibility-dialog-head">
+          <div><span class="accessibility-eyebrow">STORE 3331</span><h2 id="accessibilityTitle">Accessibility</h2></div>
+          <button class="accessibility-close" id="accessibilityClose" type="button" aria-label="Close accessibility settings">×</button>
+        </div>
+        <p class="accessibility-intro" id="accessibilityIntro">Make the guide easier to read and use. Your settings stay on this device.</p>
+        <div class="accessibility-settings">
+          <label class="accessibility-field" for="a11yTextSize"><span id="a11yTextSizeLabel">Text size</span><select id="a11yTextSize"><option value="normal">Standard</option><option value="large">Large</option><option value="larger">Extra large</option></select></label>
+          <label class="accessibility-toggle" for="a11yHighContrast"><span class="accessibility-toggle-copy"><strong id="a11yHighContrastLabel">High contrast</strong><small id="a11yHighContrastHint">Increase text and control contrast.</small></span><input id="a11yHighContrast" type="checkbox"><span class="accessibility-switch" aria-hidden="true"></span></label>
+          <label class="accessibility-toggle" for="a11ySimpleMode"><span class="accessibility-toggle-copy"><strong id="a11ySimpleModeLabel">Simple layout</strong><small id="a11ySimpleModeHint">Reduce decoration and keep the main choices clear.</small></span><input id="a11ySimpleMode" type="checkbox"><span class="accessibility-switch" aria-hidden="true"></span></label>
+          <label class="accessibility-toggle" for="a11yReduceMotion"><span class="accessibility-toggle-copy"><strong id="a11yReduceMotionLabel">Reduce motion</strong><small id="a11yReduceMotionHint">Stop automatic movement and animations.</small></span><input id="a11yReduceMotion" type="checkbox"><span class="accessibility-switch" aria-hidden="true"></span></label>
+        </div>
+        <div class="accessibility-dialog-foot"><span id="accessibilityStatus" role="status" aria-live="polite" aria-atomic="true"></span><button class="accessibility-reset" id="accessibilityReset" type="button">Reset settings</button></div>
+      </div>
+    </dialog>
+    <main id="app" class="main-content" tabindex="-1"></main>
+    <dialog class="tourist-mode-dialog" id="touristModeDialog" aria-labelledby="touristModeTitle" aria-describedby="touristModeIntro">
+      <div class="tourist-mode-shell">
+        <header class="tourist-mode-head">
+          <div class="tourist-mode-head-copy"><small id="touristModeEyebrow">STORE 3331 · FIRST VISIT GUIDE</small><h2 id="touristModeTitle">First time at 7-Eleven Malaysia?</h2><p id="touristModeIntro">A simple guide to combos, Malaysian prices and the cashier.</p></div>
+          <button type="button" class="tourist-mode-close" id="touristModeClose" aria-label="Close guide">×</button>
+        </header>
+        <div class="tourist-mode-progress-wrap"><div class="tourist-mode-progress-copy"><span id="touristModeProgress" role="status" aria-live="polite">Step 1 of 6</span><span aria-hidden="true">STORE 3331</span></div><div class="tourist-mode-progress-track" aria-hidden="true"><span id="touristModeProgressBar"></span></div></div>
+        <div class="tourist-mode-stage" id="touristModeStage" tabindex="-1"></div>
+        <div class="tourist-mode-disclaimer" id="touristModeDisclaimer">A guide only · No order or payment is made here.</div>
+        <footer class="tourist-mode-footer"><div class="tourist-mode-footer-left"><button type="button" class="textual" id="touristModeRestart" hidden>Start again</button><button type="button" id="touristModeSkip">Skip guide</button></div><div class="tourist-mode-footer-right"><button type="button" id="touristModeBack" disabled>Back</button><button type="button" class="primary" id="touristModeNext">Next step</button></div></footer>
+      </div>
+    </dialog>
+    <audio id="companionAudio" preload="none" hidden aria-hidden="true"></audio>
+    <div class="sr-only" id="globalLiveRegion" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <footer class="site-footer">
+      <span id="footerLeft">STORE 3331 · TOURIST COMPANION</span>
+      <span id="footerRight">Original poster remains unchanged</span>
+      <button class="translation-feedback-open" id="translationFeedbackOpen" type="button">Report translation</button>
+    </footer>
+    <dialog class="translation-feedback-dialog" id="translationFeedbackDialog" aria-labelledby="translationFeedbackTitle" aria-describedby="translationFeedbackIntro">
+      <div class="translation-feedback-inner">
+        <div class="translation-feedback-head">
+          <div><span class="translation-feedback-eyebrow">STORE 3331 · TRANSLATION FEEDBACK</span><h2 id="translationFeedbackTitle">Help us improve this translation</h2></div>
+          <button class="translation-feedback-close" id="translationFeedbackCancelTop" type="button" aria-label="Close feedback dialog">×</button>
+        </div>
+        <p class="translation-feedback-intro" id="translationFeedbackIntro">Select the exact words that need a review, choose what feels wrong, and send a short report to the store team.</p>
+        <div class="translation-feedback-context">
+          <div><span id="translationFeedbackLanguageLabel">Language</span><strong id="translationFeedbackLanguage">English</strong></div>
+          <div><span id="translationFeedbackSectionLabel">Screen</span><strong id="translationFeedbackSection">Home</strong></div>
+        </div>
+        <form id="translationFeedbackForm">
+          <label class="translation-feedback-field"><span id="translationFeedbackTextLabel">Text to review</span><textarea id="translationFeedbackText" maxlength="240" required></textarea><small id="translationFeedbackTextHint">Highlight the words before opening this form, or paste them here.</small></label>
+          <label class="translation-feedback-field"><span id="translationFeedbackReasonLabel">What seems wrong?</span><select id="translationFeedbackReason"><option value="unclear">Hard to understand</option></select></label>
+          <label class="translation-feedback-field"><span id="translationFeedbackNoteLabel">Extra context (optional)</span><textarea id="translationFeedbackNote" maxlength="500"></textarea><small id="translationFeedbackNoteHint">Do not include your name, phone number or other personal information.</small></label>
+          <p class="translation-feedback-privacy" id="translationFeedbackPrivacy">This report contains only language, screen, selected text and your note. It does not identify you.</p>
+          <p class="translation-feedback-status" id="translationFeedbackStatus" role="status" aria-live="polite"></p>
+          <div class="translation-feedback-actions"><button type="button" id="translationFeedbackCancel">Cancel</button><button class="primary" id="translationFeedbackSubmit" type="submit">Create report file</button></div>
+        </form>
+      </div>
+    </dialog>
+    <dialog class="global-companion-dialog" id="globalCompanionDialog" aria-label="Global Tourist Companion"></dialog>
+    <dialog class="guide-me-dialog" id="guideMeDialog" aria-labelledby="guideMeTitle"><div class="guide-me-shell" id="guideMeRoot"></div></dialog>
+  </div>
+  <script type="module" src="offline-companion.js?v=v260-ar-fr-translation-2"></script>
+  <script type="module" src="ambient-player.js?v=v260-ambient-opus-6"></script>
+  <script type="module" src="app.js?v=v260-ar-fr-translation-2"></script>
+  <script type="module" src="translation-feedback.js?v=v185-translation-feedback-3"></script>
+  <script type="module" src="tourist-mode.js?v=v200-global-companion-3"></script>
+  <script type="module" src="tourist-journey.js?v=v260-customer-journey-1"></script>
+  <script type="module" src="global-companion.js?v=v242-locale-accessibility-4"></script>
+  <script type="module" src="guide-me.js?v=v240-visual-shopping-2"></script>
+  <script>
+    window.addEventListener('load', () => {
+      if (!('serviceWorker' in navigator) || !window.isSecureContext) return;
+      navigator.serviceWorker.getRegistration().then((registration) => {
+        if (registration?.active?.scriptURL.includes('v2.6.0-phase1b-global-hierarchy-46')) return;
+        return navigator.serviceWorker.register('./service-worker.js?v=v2.6.0-phase1b-global-hierarchy-46', { scope: './', updateViaCache: 'none' });
+      }).catch((error) => console.error('Unable to update the offline cache for language entry.', error));
+    });
+  </script>
+</body>
+</html>

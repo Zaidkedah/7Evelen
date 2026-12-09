@@ -1,0 +1,73 @@
+/* Tourist Journey 2.0 · contextual, inline progress companion */
+.tourist-journey-panel {
+  position:relative; isolation:isolate; display:grid; grid-template-columns:minmax(0,1.12fr) minmax(260px,.88fr); gap:18px 24px;
+  margin:0 0 22px; padding:20px 22px; border:1px solid rgba(20,64,48,.13); border-radius:22px;
+  background:linear-gradient(112deg,rgba(247,250,245,.98),rgba(255,255,255,.98));
+  box-shadow:0 12px 34px rgba(18,52,39,.065); color:#183b2e;
+}
+.tourist-journey-panel::before { content:""; position:absolute; inset:0 auto 0 0; width:4px; border-radius:22px 0 0 22px; background:linear-gradient(180deg,#bd913f,#1d6047); }
+.tourist-journey-head { display:flex; align-items:flex-start; justify-content:space-between; gap:14px; min-width:0; }
+.tourist-journey-copy { min-width:0; }
+.tourist-journey-eyebrow { display:block; margin-bottom:7px; color:#8b6c36; font-size:9px; font-weight:900; letter-spacing:.15em; text-transform:uppercase; }
+.tourist-journey-copy h2 { margin:0; color:#163d30; font-size:clamp(17px,2vw,21px); font-weight:900; line-height:1.2; letter-spacing:-.035em; }
+.tourist-journey-copy p { max-width:650px; margin:8px 0 0; color:#596a60; font-size:12px; line-height:1.65; }
+.tourist-journey-mark { width:38px; height:38px; flex:0 0 auto; display:grid; place-items:center; border:1px solid #dbe5d9; border-radius:13px; background:#fff; color:#9c762e; font-size:20px; font-weight:900; }
+.tourist-journey-progress { min-width:0; padding:13px 14px 12px; border:1px solid #e2e9df; border-radius:15px; background:rgba(255,255,255,.82); }
+.tourist-journey-progress-top { display:flex; justify-content:space-between; align-items:center; gap:10px; }
+.tourist-journey-progress-top strong { color:#324c3e; font-size:10px; font-weight:900; letter-spacing:.02em; }
+.tourist-journey-progress-top span { color:#68786e; font-size:10px; font-weight:750; font-variant-numeric:tabular-nums; }
+.tourist-journey-progress-track { height:5px; overflow:hidden; margin-top:9px; border-radius:99px; background:#e9eee7; }
+.tourist-journey-progress-track span { display:block; height:100%; border-radius:inherit; background:linear-gradient(90deg,#b98c3b,#246248); transition:width .25s ease; }
+.tourist-journey-stages { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:8px; margin:12px 0 0; padding:0; list-style:none; }
+.tourist-journey-stage { display:flex; align-items:center; gap:6px; min-width:0; color:#8a968d; }
+.tourist-journey-stage-index { width:20px; height:20px; flex:0 0 auto; display:grid; place-items:center; border:1px solid #dce4dc; border-radius:50%; background:#fff; color:#77847b; font-size:9px; font-weight:900; }
+.tourist-journey-stage-label { min-width:0; overflow:hidden; color:inherit; font-size:9px; font-weight:800; line-height:1.2; text-overflow:ellipsis; white-space:nowrap; }
+.tourist-journey-stage.is-current { color:#174b37; }
+.tourist-journey-stage.is-current .tourist-journey-stage-index { border-color:#1e6548; background:#1e6548; color:#fff; box-shadow:0 0 0 3px rgba(30,101,72,.1); }
+.tourist-journey-stage.is-complete { color:#386b50; }
+.tourist-journey-stage.is-complete .tourist-journey-stage-index { border-color:#b8d2bf; background:#eaf4ec; color:#286142; }
+.tourist-journey-progress.is-finished .tourist-journey-progress-track span { background:#286142; }
+.tourist-journey-actions { grid-column:1 / -1; display:flex; align-items:center; flex-wrap:wrap; gap:9px; }
+.tourist-journey-actions button { min-height:38px; padding:9px 13px; border:1px solid #d7e2d8; border-radius:11px; background:#fff; color:#244d3a; font:inherit; font-size:11px; font-weight:850; cursor:pointer; touch-action:manipulation; }
+.tourist-journey-actions button:focus-visible { outline:3px solid #d4a34a; outline-offset:3px; }
+.tourist-journey-actions .tourist-journey-primary { border-color:#174b37; background:#174b37; color:#fff; box-shadow:0 5px 14px rgba(23,75,55,.15); }
+.tourist-journey-actions .tourist-journey-secondary { background:#f7faf6; }
+.tourist-journey-quicklinks { display:flex; flex-wrap:wrap; gap:7px; }
+.tourist-journey-quicklinks button { min-height:36px; padding:8px 11px; }
+.tourist-journey-quicklinks button span { margin-inline-start:5px; color:#a17a36; }
+.tourist-journey-actions .tourist-journey-text-action { min-height:34px; border-color:transparent; background:transparent; color:#64756a; text-decoration:underline; text-underline-offset:3px; }
+.tourist-journey-note { color:#77847a; font-size:10px; line-height:1.5; }
+.tourist-journey-panel[dir="rtl"]::before { inset:0 0 0 auto; border-radius:0 22px 22px 0; }
+.tourist-journey-panel[dir="rtl"] .tourist-journey-head,
+.tourist-journey-panel[dir="rtl"] .tourist-journey-progress-top,
+.tourist-journey-panel[dir="rtl"] .tourist-journey-stage { direction:rtl; }
+@media(max-width:760px) {
+  .tourist-journey-panel { grid-template-columns:1fr; gap:12px; margin-bottom:17px; padding:16px 16px 15px; border-radius:18px; }
+  .tourist-journey-panel::before { border-radius:18px 0 0 18px; }
+  .tourist-journey-copy h2 { font-size:18px; }
+  .tourist-journey-copy p { margin-top:6px; font-size:11px; }
+  .tourist-journey-progress { padding:11px 11px 10px; }
+  .tourist-journey-stages { gap:5px; }
+  .tourist-journey-stage { gap:4px; }
+  .tourist-journey-stage-index { width:18px; height:18px; font-size:8px; }
+  .tourist-journey-stage-label { font-size:8px; }
+  .tourist-journey-actions { gap:7px; }
+  .tourist-journey-actions button { min-height:44px; }
+  .tourist-journey-actions .tourist-journey-text-action { min-height:44px; }
+  .tourist-journey-quicklinks { width:100%; }
+  .tourist-journey-quicklinks button { flex:1 1 auto; }
+}
+@media(max-width:520px) {
+  .tourist-journey-stages { grid-template-columns:repeat(2,minmax(0,1fr)); row-gap:9px; }
+}
+@media(max-width:360px) {
+  .tourist-journey-actions .tourist-journey-primary { flex:1 1 100%; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .tourist-journey-panel *, .tourist-journey-panel *::before, .tourist-journey-panel *::after { scroll-behavior:auto !important; animation:none !important; transition:none !important; }
+}
+@media(forced-colors:active) {
+  .tourist-journey-panel, .tourist-journey-progress, .tourist-journey-actions button { border:1px solid CanvasText; }
+  .tourist-journey-stage-index { border:1px solid ButtonText; }
+}
+@media print { .tourist-journey-panel { display:none !important; } }

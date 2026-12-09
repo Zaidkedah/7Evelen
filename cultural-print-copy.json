@@ -1,0 +1,236 @@
+{
+  "en": {
+    "hero": "Pick a combo you like!",
+    "sub": "Choose 1 food + 1 drink. Then show your picks at the cashier.",
+    "food": "STEP 1 · PICK 1 FOOD",
+    "drink": "STEP 2 · PICK 1 DRINK",
+    "included": "INCLUDED IN THE COMBO",
+    "upgrade": "WANT A PREMIUM DRINK?  +RM1",
+    "side": "ADD 1 SIDE SNACK  +RM2",
+    "cashier": "All set? Show this guide or your phone screen at the cashier.",
+    "footer": "Guide only. The cashier confirms eligible items, stock and final price.",
+    "choose": "PICK ONE",
+    "foodnames": [
+      "Sandwich",
+      "Onigiri",
+      "Nasi Goreng · Egg / Belado",
+      "Wrap · Black Pepper Chicken",
+      "CP Burger · 5 choices",
+      "CP Sausage Roll · Cheese / Chili"
+    ],
+    "drinknames": [
+      "Slurpee 16 oz",
+      "Oatside Milk Barista · 180 ml",
+      "Farm Fresh Yogurt Drink · 200 ml",
+      "Magnolia Fresh Milk · 200 ml",
+      "ANDA Mineral Water · 600 ml",
+      "Fuze Tea · 370 ml"
+    ],
+    "mealsdrinks": [
+      "Slurpee 16 oz",
+      "Coca-Cola · Classic / Zero / Vanilla",
+      "Sprite · 320 ml",
+      "Minute Maid · 300 ml",
+      "Fuze Tea · 370 ml",
+      "ANDA Mineral Water · 600 ml"
+    ],
+    "premium": "Milo · Marigold Yogurt Cup · Livita Honey · Coca-Cola · Sprite · Nescafé · Minute Maid",
+    "snacks": "7-Eleven Nuts · Instant Noodle · Cookie · Crackers · Yogurt Drink · Preserved Fruits",
+    "review": "V1.4 CONVERSATIONAL LANGUAGE DRAFT · REVIEW BEFORE PUBLIC DISPLAY"
+  },
+  "ms-MY": {
+    "hero": "Jom, pilih combo yang ngam!",
+    "sub": "Pick 1 makanan + 1 air. Dah pilih, tunjuk je kat cashier.",
+    "food": "STEP 1 · PICK 1 MAKANAN",
+    "drink": "STEP 2 · PICK 1 AIR",
+    "included": "DAH INCLUDE DALAM COMBO",
+    "upgrade": "NAK UPGRADE AIR PREMIUM?  +RM1",
+    "side": "TAMBAH 1 SNEK TEPI  +RM2",
+    "cashier": "Dah settle? Tunjuk guide ni atau screen phone kat cashier.",
+    "footer": "Guide je ya. Cashier akan confirm item yang layak, stok dan harga final.",
+    "choose": "PICK SATU",
+    "foodnames": [
+      "Sandwich",
+      "Onigiri · rice ball Jepun",
+      "Nasi Goreng · Telur / Belado",
+      "Wrap · Black Pepper Chicken",
+      "CP Burger · 5 pilihan",
+      "CP Sausage Roll · Cheese / Chili"
+    ],
+    "drinknames": [
+      "Slurpee 16 oz · pelbagai perisa",
+      "Oatside Milk Barista · 180 ml",
+      "Farm Fresh Yogurt Drink · 200 ml",
+      "Magnolia Fresh Milk · 200 ml",
+      "ANDA Mineral Water · 600 ml",
+      "Fuze Tea · 370 ml"
+    ],
+    "mealsdrinks": [
+      "Slurpee 16 oz",
+      "Coca-Cola · Classic / Zero / Vanilla",
+      "Sprite · 320 ml",
+      "Minute Maid · 300 ml",
+      "Fuze Tea · 370 ml",
+      "ANDA Mineral Water · 600 ml"
+    ],
+    "premium": "Milo · Marigold Yogurt Cup · Livita Honey · Coca-Cola · Sprite · Nescafé · Minute Maid",
+    "snacks": "7-Eleven Nuts · Instant Noodle · Cookie · Crackers · Yogurt Drink · Preserved Fruits",
+    "review": "DRAF BAHASA SANTAI · SEMAK DULU SEBELUM PAMER"
+  },
+  "zh-CN": {
+    "hero": "来挑个喜欢的组合吧！",
+    "sub": "选一样吃的，再选一杯喝的。选好后给收银员看就行。",
+    "food": "第 1 步 · 选 1 份吃的",
+    "drink": "第 2 步 · 选 1 款喝的",
+    "included": "套餐里已经包含",
+    "upgrade": "想换高级饮料？  +RM1",
+    "side": "加 1 份小食  +RM2",
+    "cashier": "选好啦？把这张指南或手机画面给收银员看就好。",
+    "footer": "这里只是选择指南。适用商品、库存和最后价格由收银员确认。",
+    "choose": "选一个",
+    "foodnames": [
+      "三明治",
+      "饭团（Onigiri）",
+      "炒饭 · 鸡蛋 / Belado",
+      "黑胡椒鸡肉卷",
+      "CP 汉堡 · 5 种选择",
+      "CP 香肠卷 · 芝士 / 辣味"
+    ],
+    "drinknames": [
+      "Slurpee 16 oz",
+      "Oatside 燕麦奶 · 180 ml",
+      "Farm Fresh 酸奶饮料 · 200 ml",
+      "Magnolia 鲜奶 · 200 ml",
+      "ANDA 矿泉水 · 600 ml",
+      "Fuze Tea · 370 ml"
+    ],
+    "mealsdrinks": [
+      "Slurpee 16 oz",
+      "Coca-Cola · 经典 / 无糖 / 香草",
+      "Sprite · 320 ml",
+      "Minute Maid · 300 ml",
+      "Fuze Tea · 370 ml",
+      "ANDA 矿泉水 · 600 ml"
+    ],
+    "premium": "Milo · Marigold 酸奶杯 · Livita 蜂蜜饮 · Coca-Cola · Sprite · Nescafé · Minute Maid",
+    "snacks": "7-Eleven 坚果 · 方便面 · 曲奇 · 脆饼 · 酸奶饮料 · 果脯",
+    "review": "口语化翻译草稿 · 正式展示前请先校对"
+  },
+  "zh-TW": {
+    "hero": "來挑一組喜歡的組合吧！",
+    "sub": "先選一樣吃的，再選一杯喝的。選好後給收銀員看就可以囉。",
+    "food": "第 1 步 · 選 1 份吃的",
+    "drink": "第 2 步 · 選 1 款喝的",
+    "included": "組合裡已經包含",
+    "upgrade": "想換高級飲料？  +RM1",
+    "side": "加 1 份小點心  +RM2",
+    "cashier": "選好囉？把這張指南或手機畫面給收銀員看就可以。",
+    "footer": "這裡只是選擇指南。適用商品、庫存和最後價格由收銀員確認。",
+    "choose": "選一個",
+    "foodnames": [
+      "三明治",
+      "飯糰（Onigiri）",
+      "炒飯 · 雞蛋 / Belado",
+      "黑胡椒雞肉捲",
+      "CP 漢堡 · 5 種選擇",
+      "CP 香腸捲 · 起司 / 辣味"
+    ],
+    "drinknames": [
+      "Slurpee 16 oz",
+      "Oatside 燕麥奶 · 180 ml",
+      "Farm Fresh 優格飲 · 200 ml",
+      "Magnolia 鮮奶 · 200 ml",
+      "ANDA 礦泉水 · 600 ml",
+      "Fuze Tea · 370 ml"
+    ],
+    "mealsdrinks": [
+      "Slurpee 16 oz",
+      "Coca-Cola · 經典 / 無糖 / 香草",
+      "Sprite · 320 ml",
+      "Minute Maid · 300 ml",
+      "Fuze Tea · 370 ml",
+      "ANDA 礦泉水 · 600 ml"
+    ],
+    "premium": "Milo · Marigold 優格杯 · Livita 蜂蜜飲 · Coca-Cola · Sprite · Nescafé · Minute Maid",
+    "snacks": "7-Eleven 堅果 · 泡麵 · 餅乾 · 脆餅 · 優格飲 · 蜜餞水果",
+    "review": "口語化翻譯草稿 · 正式展示前請先校對"
+  },
+  "ja": {
+    "hero": "好きなセットを選んでね！",
+    "sub": "フードを1つ、ドリンクを1つ選んだら、レジで見せてね。",
+    "food": "STEP 1 · フードを1つ選ぶ",
+    "drink": "STEP 2 · ドリンクを1つ選ぶ",
+    "included": "セットに含まれているよ",
+    "upgrade": "プレミアムドリンクに変更？  +RM1",
+    "side": "サイドスナックを1つ追加  +RM2",
+    "cashier": "選んだら、このガイドかスマホの画面をレジで見せてね。",
+    "footer": "このガイドは選択用です。対象商品・在庫・最終価格はレジで確認します。",
+    "choose": "1つ選んでね",
+    "foodnames": [
+      "サンドイッチ",
+      "おにぎり",
+      "ナシゴレン · 卵 / Belado",
+      "ラップ · ブラックペッパーチキン",
+      "CP バーガー · 5 種類",
+      "CP ソーセージロール · チーズ / チリ"
+    ],
+    "drinknames": [
+      "Slurpee 16 oz",
+      "Oatside オーツミルク · 180 ml",
+      "Farm Fresh ヨーグルトドリンク · 200 ml",
+      "Magnolia ミルク · 200 ml",
+      "ANDA ミネラルウォーター · 600 ml",
+      "Fuze Tea · 370 ml"
+    ],
+    "mealsdrinks": [
+      "Slurpee 16 oz",
+      "Coca-Cola · クラシック / ゼロ / バニラ",
+      "Sprite · 320 ml",
+      "Minute Maid · 300 ml",
+      "Fuze Tea · 370 ml",
+      "ANDA ミネラルウォーター · 600 ml"
+    ],
+    "premium": "Milo · Marigold ヨーグルトカップ · Livita ハニー · Coca-Cola · Sprite · Nescafé · Minute Maid",
+    "snacks": "7-Eleven ナッツ · インスタント麺 · クッキー · クラッカー · ヨーグルトドリンク · フルーツ",
+    "review": "会話調の翻訳ドラフト · 店頭掲示前に確認してください"
+  },
+  "ko": {
+    "hero": "마음에 드는 콤보 골라봐요!",
+    "sub": "먹을 것 하나, 마실 것 하나 고르면 끝! 고른 다음 계산대에서 보여주세요.",
+    "food": "1단계 · 먹을 것 1개 고르기",
+    "drink": "2단계 · 마실 것 1개 고르기",
+    "included": "콤보에 포함돼요",
+    "upgrade": "프리미엄 음료로 바꿀까요?  +RM1",
+    "side": "사이드 스낵 1개 추가  +RM2",
+    "cashier": "다 골랐나요? 이 안내지나 휴대폰 화면을 직원에게 보여주세요.",
+    "footer": "이 안내는 선택을 돕는 자료예요. 적용 상품, 재고와 최종 가격은 직원이 확인해 드려요.",
+    "choose": "하나 골라요",
+    "foodnames": [
+      "샌드위치",
+      "오니기리",
+      "나시고렝 · 계란 / Belado",
+      "랩 · 블랙페퍼 치킨",
+      "CP 버거 · 5가지 선택",
+      "CP 소시지 롤 · 치즈 / 칠리"
+    ],
+    "drinknames": [
+      "Slurpee 16 oz",
+      "Oatside 오트 밀크 · 180 ml",
+      "Farm Fresh 요거트 음료 · 200 ml",
+      "Magnolia 생우유 · 200 ml",
+      "ANDA 생수 · 600 ml",
+      "Fuze Tea · 370 ml"
+    ],
+    "mealsdrinks": [
+      "Slurpee 16 oz",
+      "Coca-Cola · 클래식 / 제로 / 바닐라",
+      "Sprite · 320 ml",
+      "Minute Maid · 300 ml",
+      "Fuze Tea · 370 ml",
+      "ANDA 생수 · 600 ml"
+    ],
+    "premium": "Milo · Marigold 요거트 컵 · Livita 허니 · Coca-Cola · Sprite · Nescafé · Minute Maid",
+    "snacks": "7-Eleven 견과류 · 컵라면 · 쿠키 · 크래커 · 요거트 음료 · 절임 과일",
+    "review": "대화체 번역 초안 · 매장 게시 전 검토 필요"
+  }
+}

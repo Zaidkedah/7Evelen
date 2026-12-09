@@ -1,0 +1,224 @@
+/* GLOBAL TYPOGRAPHY SYSTEM v1.8.7 — loaded last on customer app and Studio. */
+
+/* Per-locale first-paint tokens — selected from saved language before app.js hydrates. */
+html[data-font-profile="en"] {
+  --font-ui-family: Inter, "Segoe UI", Arial, sans-serif;
+  --font-display-family: Inter, "Segoe UI", Arial, sans-serif;
+  --font-numeric-family: Inter, "Segoe UI", Arial, sans-serif;
+  --font-body-line-height: 1.52;
+  --font-heading-line-height: 1.12;
+  --font-heading-tracking: -0.025em;
+}
+
+html[data-font-profile="ms-MY"] {
+  --font-ui-family: "Plus Jakarta Sans Variable", Inter, "Segoe UI", sans-serif;
+  --font-display-family: "Plus Jakarta Sans Variable", Inter, sans-serif;
+  --font-numeric-family: "Plus Jakarta Sans Variable", Inter, sans-serif;
+  --font-body-line-height: 1.55;
+  --font-heading-line-height: 1.12;
+  --font-heading-tracking: -0.02em;
+}
+
+html[data-font-profile="zh-CN"] {
+  --font-ui-family: "Noto Sans SC Variable", Inter, "Microsoft YaHei", sans-serif;
+  --font-display-family: "Noto Sans SC Variable", Inter, sans-serif;
+  --font-numeric-family: "Noto Sans SC Variable", Inter, sans-serif;
+  --font-body-line-height: 1.72;
+  --font-heading-line-height: 1.42;
+  --font-heading-tracking: 0;
+}
+
+html[data-font-profile="zh-TW"] {
+  --font-ui-family: "Noto Sans TC Variable", Inter, "Microsoft JhengHei", sans-serif;
+  --font-display-family: "Noto Sans TC Variable", Inter, sans-serif;
+  --font-numeric-family: "Noto Sans TC Variable", Inter, sans-serif;
+  --font-body-line-height: 1.72;
+  --font-heading-line-height: 1.42;
+  --font-heading-tracking: 0;
+}
+
+html[data-font-profile="ja"] {
+  --font-ui-family: "Noto Sans JP Variable", Inter, "Yu Gothic", sans-serif;
+  --font-display-family: "Noto Sans JP Variable", Inter, sans-serif;
+  --font-numeric-family: "Noto Sans JP Variable", Inter, sans-serif;
+  --font-body-line-height: 1.72;
+  --font-heading-line-height: 1.42;
+  --font-heading-tracking: 0;
+}
+
+html[data-font-profile="ko"] {
+  --font-ui-family: "Noto Sans KR Variable", Inter, "Malgun Gothic", sans-serif;
+  --font-display-family: "Noto Sans KR Variable", Inter, sans-serif;
+  --font-numeric-family: "Noto Sans KR Variable", Inter, sans-serif;
+  --font-body-line-height: 1.68;
+  --font-heading-line-height: 1.38;
+  --font-heading-tracking: 0;
+}
+
+html[data-font-profile="bn-BD"] {
+  --font-ui-family: "Noto Sans Bengali UI", Inter, "Nirmala UI", sans-serif;
+  --font-display-family: "Noto Sans Bengali UI", Inter, sans-serif;
+  --font-numeric-family: "Noto Sans Bengali UI", Inter, sans-serif;
+  --font-body-line-height: 1.86;
+  --font-heading-line-height: 1.52;
+  --font-heading-tracking: 0;
+}
+
+html[data-font-profile="id-ID"] {
+  --font-ui-family: "Noto Sans ID", Inter, "Segoe UI", sans-serif;
+  --font-display-family: "Noto Sans ID", Inter, sans-serif;
+  --font-numeric-family: "Noto Sans ID", Inter, sans-serif;
+  --font-body-line-height: 1.56;
+  --font-heading-line-height: 1.14;
+  --font-heading-tracking: -0.012em;
+}
+
+html[data-font-profile="ne-NP"] {
+  --font-ui-family: "Noto Sans Devanagari", Inter, "Nirmala UI", sans-serif;
+  --font-display-family: "Noto Sans Devanagari", Inter, sans-serif;
+  --font-numeric-family: "Noto Sans Devanagari", Inter, sans-serif;
+  --font-body-line-height: 1.88;
+  --font-heading-line-height: 1.55;
+  --font-heading-tracking: 0;
+}
+
+html[data-font-profile="my-MM"] {
+  --font-ui-family: "Noto Sans Myanmar UI", Inter, "Myanmar Text", sans-serif;
+  --font-display-family: "Noto Sans Myanmar UI", Inter, sans-serif;
+  --font-numeric-family: "Noto Sans Myanmar UI", Inter, sans-serif;
+  --font-body-line-height: 1.95;
+  --font-heading-line-height: 1.6;
+  --font-heading-tracking: 0;
+}
+
+html[data-font-profile="ta-IN"] {
+  --font-ui-family: "Noto Sans Tamil UI", Inter, "Latha", sans-serif;
+  --font-display-family: "Noto Sans Tamil UI", Inter, sans-serif;
+  --font-numeric-family: "Noto Sans Tamil UI", Inter, sans-serif;
+  --font-body-line-height: 1.88;
+  --font-heading-line-height: 1.55;
+  --font-heading-tracking: 0;
+}
+
+html[data-font-profile="hi-IN"] {
+  --font-ui-family: "Noto Sans Devanagari UI", Inter, "Nirmala UI", sans-serif;
+  --font-display-family: "Noto Sans Devanagari UI", Inter, sans-serif;
+  --font-numeric-family: "Noto Sans Devanagari UI", Inter, sans-serif;
+  --font-body-line-height: 1.88;
+  --font-heading-line-height: 1.55;
+  --font-heading-tracking: 0;
+}
+
+html[data-font-profile="ur-PK"] {
+  --font-ui-family: Inter, "Segoe UI", Tahoma, "Noto Naskh Arabic", sans-serif;
+  --font-display-family: "Noto Nastaliq Urdu", "Noto Naskh Arabic", serif;
+  --font-numeric-family: Inter, "Segoe UI", Tahoma, Arial, sans-serif;
+  --font-body-line-height: 1.7;
+  --font-heading-line-height: 1.75;
+  --font-heading-tracking: 0;
+}
+
+html[data-font-profile="fil-PH"] {
+  --font-ui-family: Lato, Inter, "Segoe UI", sans-serif;
+  --font-display-family: Lato, Inter, sans-serif;
+  --font-numeric-family: Lato, Inter, sans-serif;
+  --font-body-line-height: 1.56;
+  --font-heading-line-height: 1.14;
+  --font-heading-tracking: -0.012em;
+}
+
+html[data-font-profile="th-TH"] {
+  --font-ui-family: "Noto Sans Thai UI", Inter, "Leelawadee UI", sans-serif;
+  --font-display-family: "Noto Sans Thai UI", Inter, sans-serif;
+  --font-numeric-family: "Noto Sans Thai UI", Inter, sans-serif;
+  --font-body-line-height: 1.92;
+  --font-heading-line-height: 1.6;
+  --font-heading-tracking: 0;
+}
+
+html[data-font-profile="vi-VN"] {
+  --font-ui-family: Roboto, Inter, "Segoe UI", Arial, sans-serif;
+  --font-display-family: Roboto, Inter, sans-serif;
+  --font-numeric-family: Roboto, Inter, sans-serif;
+  --font-body-line-height: 1.62;
+  --font-heading-line-height: 1.18;
+  --font-heading-tracking: -0.012em;
+}
+
+html[data-font-profile="si-LK"] {
+  --font-ui-family: "Noto Sans Sinhala UI", Inter, "Iskoola Pota", sans-serif;
+  --font-display-family: "Noto Sans Sinhala UI", Inter, sans-serif;
+  --font-numeric-family: "Noto Sans Sinhala UI", Inter, sans-serif;
+  --font-body-line-height: 1.9;
+  --font-heading-line-height: 1.58;
+  --font-heading-tracking: 0;
+}
+
+html[data-font-profile="km-KH"] {
+  --font-ui-family: "Noto Sans Khmer UI", Inter, "Khmer OS System", sans-serif;
+  --font-display-family: "Noto Sans Khmer UI", Inter, sans-serif;
+  --font-numeric-family: "Noto Sans Khmer UI", Inter, sans-serif;
+  --font-body-line-height: 1.95;
+  --font-heading-line-height: 1.62;
+  --font-heading-tracking: 0;
+}
+html[data-font-profile="ar"] {
+  --font-ui-family: "Noto Naskh Arabic", "Noto Sans Arabic", Tahoma, sans-serif;
+  --font-display-family: "Noto Naskh Arabic", "Noto Sans Arabic", serif;
+  --font-numeric-family: Inter, "Segoe UI", Arial, sans-serif;
+  --font-body-line-height: 1.82;
+  --font-heading-line-height: 1.8;
+  --font-heading-tracking: 0;
+}
+html[data-font-profile="fr"] {
+  --font-ui-family: "Segoe UI", Arial, sans-serif;
+  --font-display-family: Georgia, "Times New Roman", serif;
+  --font-numeric-family: Inter, "Segoe UI", Arial, sans-serif;
+  --font-body-line-height: 1.58;
+  --font-heading-line-height: 1.2;
+  --font-heading-tracking: -0.012em;
+}
+:root {
+  --font-ui-family: Inter, "Segoe UI", Arial, sans-serif;
+  --font-display-family: Inter, "Segoe UI", Arial, sans-serif;
+  --font-numeric-family: Inter, "Segoe UI", Arial, sans-serif;
+  --font-body-line-height: 1.52;
+  --font-heading-line-height: 1.12;
+  --font-heading-tracking: -0.02em;
+}
+html, body { font-family: var(--font-ui-family) !important; font-synthesis: none; font-kerning: normal; text-rendering: optimizeLegibility; }
+body :where(*, *::before, *::after) { font-family: var(--font-ui-family) !important; }
+body :where(h1,h2,h3,h4,h5,h6,.hero-title,.page-title,.section-title) {
+  font-family: var(--font-display-family) !important;
+  line-height: var(--font-heading-line-height);
+  letter-spacing: var(--font-heading-tracking);
+}
+body :where(.price,.money,.currency,.currency-value,.promo-price,.summary-price,.sticky-total strong,.price-pill strong,.price-preview .big,.metric[data-number],.tabular-nums) {
+  font-family: var(--font-numeric-family) !important;
+  font-variant-numeric: tabular-nums lining-nums;
+  font-feature-settings: "tnum" 1, "lnum" 1;
+}
+body :where(button,input,select,textarea) { font-family: var(--font-ui-family) !important; }
+body :where(code,pre,kbd,samp,.monospace) { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace !important; }
+body { line-height: var(--font-body-line-height); }
+/* Keep script-specific line metrics and natural word wrapping. */
+body[data-font-profile="ar"], body[data-font-profile="bn-BD"], body[data-font-profile="ne-NP"], body[data-font-profile="hi-IN"],
+body[data-font-profile="my-MM"], body[data-font-profile="ta-IN"], body[data-font-profile="ur-PK"],
+body[data-font-profile="th-TH"], body[data-font-profile="si-LK"], body[data-font-profile="km-KH"] { overflow-wrap: anywhere; }
+html[dir="rtl"] body, body[data-font-profile="ur-PK"] { text-rendering: optimizeLegibility; font-kerning: normal; font-feature-settings: "kern" 1, "liga" 1, "calt" 1; }
+html[dir="rtl"] :is(.cashier-item-current > strong, .cashier-item-original > s, .currency-estimate, .cashier-product-barcode > code) {
+  direction: ltr;
+  unicode-bidi: isolate;
+  text-align: left;
+  font-family: var(--font-numeric-family) !important;
+}
+html[dir="rtl"] .cashier-choice-copy > strong { unicode-bidi: plaintext; }
+body[data-font-profile="ne-NP"], body[data-font-profile="hi-IN"] { font-kerning: normal; font-feature-settings: "kern" 1, "liga" 1, "clig" 1, "calt" 1; }
+body[data-font-profile="bn-BD"], body[data-font-profile="my-MM"], body[data-font-profile="ta-IN"], body[data-font-profile="th-TH"], body[data-font-profile="si-LK"], body[data-font-profile="km-KH"] { font-kerning: normal; font-feature-settings: "kern" 1, "liga" 1, "clig" 1, "calt" 1; }
+@media print {
+  html, body, body :where(*, *::before, *::after) { font-family: var(--font-ui-family) !important; }
+  body :where(h1,h2,h3,h4,h5,h6) { font-family: var(--font-display-family) !important; }
+  body :where(.price,.money,.currency,.currency-value,.promo-price,.summary-price) { font-family: var(--font-numeric-family) !important; font-variant-numeric: tabular-nums lining-nums; }
+}
+/* Language review specimens inside Studio use the same exact profile as customer preview. */
+.studio-body [data-font-profile] { --font-preview-scope: 1; }

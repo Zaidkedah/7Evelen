@@ -1,0 +1,42 @@
+{
+  "id": "./",
+  "name": "Store 3331 Global Tourist Companion",
+  "short_name": "3331 Global Guide",
+  "description": "Explore Store 3331 in your language with guided discovery, first-visit help, offline access and cashier handoff.",
+  "lang": "en-MY",
+  "start_url": "./index.html?source=installed-app",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "any",
+  "background_color": "#f7f7f3",
+  "theme_color": "#103e30",
+  "categories": [
+    "shopping",
+    "food",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "./icons/companion-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/companion-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/companion-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+/* Self-hosted font faces. Script CSS uses unicode-range so only required CJK subsets load. */
+@import url("assets/vendor/fonts/plus-jakarta-sans/index.css");
+@import url("assets/vendor/fonts/noto-sans-sc/index.css");
+@import url("assets/vendor/fonts/noto-sans-tc/index.css");
+@import url("assets/vendor/fonts/noto-sans-jp/index.css");
+@import url("assets/vendor/fonts/noto-sans-kr/index.css");
+
+@font-face { font-family: "Inter"; src: url("assets/vendor/fonts/locale-profiles/inter/inter-400.woff2") format("woff2"); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("assets/vendor/fonts/locale-profiles/inter/inter-500.woff2") format("woff2"); font-style: normal; font-weight: 500; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("assets/vendor/fonts/locale-profiles/inter/inter-600.woff2") format("woff2"); font-style: normal; font-weight: 600; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("assets/vendor/fonts/locale-profiles/inter/inter-700.woff2") format("woff2"); font-style: normal; font-weight: 700; font-display: swap; }
+
+@font-face { font-family: "Noto Sans ID"; src: url("assets/vendor/fonts/locale-profiles/noto-sans-id/noto-sans-id-400.woff2") format("woff2"); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: "Noto Sans ID"; src: url("assets/vendor/fonts/locale-profiles/noto-sans-id/noto-sans-id-500.woff2") format("woff2"); font-style: normal; font-weight: 500; font-display: swap; }
+@font-face { font-family: "Noto Sans ID"; src: url("assets/vendor/fonts/locale-profiles/noto-sans-id/noto-sans-id-600.woff2") format("woff2"); font-style: normal; font-weight: 600; font-display: swap; }
+@font-face { font-family: "Noto Sans ID"; src: url("assets/vendor/fonts/locale-profiles/noto-sans-id/noto-sans-id-700.woff2") format("woff2"); font-style: normal; font-weight: 700; font-display: swap; }
+
+@font-face { font-family: "Lato"; src: url("assets/vendor/fonts/locale-profiles/lato/lato-400.woff2") format("woff2"); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: "Lato"; src: url("assets/vendor/fonts/locale-profiles/lato/lato-500.woff2") format("woff2"); font-style: normal; font-weight: 500; font-display: swap; }
+@font-face { font-family: "Lato"; src: url("assets/vendor/fonts/locale-profiles/lato/lato-600.woff2") format("woff2"); font-style: normal; font-weight: 600; font-display: swap; }
+@font-face { font-family: "Lato"; src: url("assets/vendor/fonts/locale-profiles/lato/lato-700.woff2") format("woff2"); font-style: normal; font-weight: 700; font-display: swap; }
+
+@font-face { font-family: "Noto Sans Bengali UI"; src: url("assets/vendor/fonts/locale-profiles/noto-sans-bengali/noto-sans-bengali-400.woff2") format("woff2"); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: "Noto Sans Bengali UI"; src: url("assets/vendor/fonts/locale-profiles/noto-sans-bengali/noto-sans-bengali-700.woff2") format("woff2"); font-style: normal; font-weight: 700; font-display: swap; }
+@font-face { font-family: "Noto Sans Devanagari UI"; src: url("assets/vendor/fonts/locale-profiles/noto-sans-devanagari/noto-sans-devanagari-400.woff2") format("woff2"); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: "Noto Sans Devanagari UI"; src: url("assets/vendor/fonts/locale-profiles/noto-sans-devanagari/noto-sans-devanagari-700.woff2") format("woff2"); font-style: normal; font-weight: 700; font-display: swap; }
+@font-face { font-family: "Noto Sans Myanmar UI"; src: url("assets/vendor/fonts/locale-profiles/noto-sans-myanmar/noto-sans-myanmar-400.woff2") format("woff2"); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: "Noto Sans Myanmar UI"; src: url("assets/vendor/fonts/locale-profiles/noto-sans-myanmar/noto-sans-myanmar-700.woff2") format("woff2"); font-style: normal; font-weight: 700; font-display: swap; }
+@font-face { font-family: "Noto Sans Tamil UI"; src: url("assets/vendor/fonts/locale-profiles/noto-sans-tamil/noto-sans-tamil-400.woff2") format("woff2"); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: "Noto Sans Tamil UI"; src: url("assets/vendor/fonts/locale-profiles/noto-sans-tamil/noto-sans-tamil-700.woff2") format("woff2"); font-style: normal; font-weight: 700; font-display: swap; }
+@font-face { font-family: "Noto Sans Thai UI"; src: url("assets/vendor/fonts/locale-profiles/noto-sans-thai/noto-sans-thai-400.woff2") format("woff2"); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: "Noto Sans Thai UI"; src: url("assets/vendor/fonts/locale-profiles/noto-sans-thai/noto-sans-thai-700.woff2") format("woff2"); font-style: normal; font-weight: 700; font-display: swap; }
+@font-face { font-family: "Noto Sans Sinhala UI"; src: url("assets/vendor/fonts/locale-profiles/noto-sans-sinhala/noto-sans-sinhala-400.woff2") format("woff2"); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: "Noto Sans Sinhala UI"; src: url("assets/vendor/fonts/locale-profiles/noto-sans-sinhala/noto-sans-sinhala-700.woff2") format("woff2"); font-style: normal; font-weight: 700; font-display: swap; }
+@font-face { font-family: "Noto Sans Khmer UI"; src: url("assets/vendor/fonts/locale-profiles/noto-sans-khmer/noto-sans-khmer-400.woff2") format("woff2"); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: "Noto Sans Khmer UI"; src: url("assets/vendor/fonts/locale-profiles/noto-sans-khmer/noto-sans-khmer-700.woff2") format("woff2"); font-style: normal; font-weight: 700; font-display: swap; }
+@font-face { font-family: "Noto Nastaliq Urdu"; src: url("assets/vendor/fonts/locale-profiles/noto-nastaliq-urdu/noto-nastaliq-urdu-400.woff2") format("woff2"); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: "Noto Nastaliq Urdu"; src: url("assets/vendor/fonts/locale-profiles/noto-nastaliq-urdu/noto-nastaliq-urdu-700.woff2") format("woff2"); font-style: normal; font-weight: 700; font-display: swap; }
+
+@font-face { font-family: "Roboto"; src: url("assets/vendor/fonts/locale-profiles/roboto/roboto-400.woff2") format("woff2"); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: "Roboto"; src: url("assets/vendor/fonts/locale-profiles/roboto/roboto-500.woff2") format("woff2"); font-style: normal; font-weight: 500; font-display: swap; }
+@font-face { font-family: "Roboto"; src: url("assets/vendor/fonts/locale-profiles/roboto/roboto-700.woff2") format("woff2"); font-style: normal; font-weight: 700; font-display: swap; }
+@font-face { font-family: "Noto Sans Devanagari"; src: url("assets/vendor/fonts/locale-profiles/noto-sans-devanagari-nepali/noto-sans-devanagari-nepali-400.woff2") format("woff2"); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: "Noto Sans Devanagari"; src: url("assets/vendor/fonts/locale-profiles/noto-sans-devanagari-nepali/noto-sans-devanagari-nepali-500.woff2") format("woff2"); font-style: normal; font-weight: 500; font-display: swap; }
+@font-face { font-family: "Noto Sans Devanagari"; src: url("assets/vendor/fonts/locale-profiles/noto-sans-devanagari-nepali/noto-sans-devanagari-nepali-600.woff2") format("woff2"); font-style: normal; font-weight: 600; font-display: swap; }
+@font-face { font-family: "Noto Sans Devanagari"; src: url("assets/vendor/fonts/locale-profiles/noto-sans-devanagari-nepali/noto-sans-devanagari-nepali-700.woff2") format("woff2"); font-style: normal; font-weight: 700; font-display: swap; }

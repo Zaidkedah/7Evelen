@@ -1,0 +1,504 @@
+/* =====================================================================
+   STORE 3331 — LOCAL VOICE · LOCAL SOUL v1.7.0
+   One product system, six locally expressive visual atmospheres.
+   Decorative layers are non-interactive and intentionally low contrast.
+   ===================================================================== */
+
+:root {
+  --art-warm: #C5AA71;
+  --art-hero-start: #164633;
+  --art-hero-end: #28654A;
+  --art-surface: rgba(255, 254, 250, .92);
+  --art-edge: rgba(92, 119, 94, .17);
+  --art-page-glow: rgba(194, 213, 183, .34);
+  --art-secondary-glow: rgba(217, 201, 157, .16);
+  --art-shadow: 0 18px 52px rgba(36, 55, 41, .055);
+}
+
+/* Shared language-aware canvas. Layout, product data and prices remain shared. */
+body[data-culture="en"] {
+  --locale-canvas: #F4F3EB;
+  --locale-glow: #D8E4D4;
+  --locale-accent: #2D6A4A;
+  --locale-deep: #164633;
+  --locale-pattern: repeating-linear-gradient(130deg, transparent 0 42px, rgba(255,255,255,.035) 43px 44px, transparent 45px 85px);
+  --art-warm: #C5AA71;
+  --art-hero-start: #164633;
+  --art-hero-end: #28654A;
+  --art-page-glow: rgba(190, 211, 185, .36);
+  --art-secondary-glow: rgba(202, 184, 132, .13);
+  --locale-font: "Plus Jakarta Sans Variable", system-ui, sans-serif;
+}
+body[data-culture="ms-MY"] {
+  --locale-canvas: #F5F0E4;
+  --locale-glow: #E2E9D2;
+  --locale-accent: #397044;
+  --locale-deep: #265A3A;
+  --locale-pattern: repeating-linear-gradient(45deg, transparent 0 38px, rgba(255,255,255,.045) 39px 40px, transparent 41px 76px);
+  --art-warm: #D5A568;
+  --art-hero-start: #285B3C;
+  --art-hero-end: #47794D;
+  --art-page-glow: rgba(190, 207, 146, .26);
+  --art-secondary-glow: rgba(218, 171, 112, .20);
+}
+body[data-culture="zh-CN"] {
+  --locale-canvas: #F6F0E6;
+  --locale-glow: #EADCC8;
+  --locale-accent: #A84639;
+  --locale-deep: #733F32;
+  --locale-pattern: repeating-linear-gradient(0deg, transparent 0 38px, rgba(255,255,255,.04) 39px 40px, transparent 41px 80px);
+  --art-warm: #C8A66D;
+  --art-hero-start: #85382F;
+  --art-hero-end: #A94A3C;
+  --art-page-glow: rgba(221, 184, 154, .25);
+  --art-secondary-glow: rgba(190, 139, 91, .14);
+  --locale-font: "Noto Sans SC Variable", "Microsoft YaHei", sans-serif;
+}
+body[data-culture="zh-TW"] {
+  --locale-canvas: #F3F1E8;
+  --locale-glow: #D7E6DD;
+  --locale-accent: #286C61;
+  --locale-deep: #234D4A;
+  --locale-pattern: repeating-linear-gradient(90deg, transparent 0 48px, rgba(255,255,255,.035) 49px 50px, transparent 51px 98px);
+  --art-warm: #C66B53;
+  --art-hero-start: #245A54;
+  --art-hero-end: #36786C;
+  --art-page-glow: rgba(174, 211, 196, .29);
+  --art-secondary-glow: rgba(210, 151, 125, .14);
+  --locale-font: "Noto Sans TC Variable", "Microsoft JhengHei", sans-serif;
+}
+body[data-culture="ja"] {
+  --locale-canvas: #F5F3EE;
+  --locale-glow: #E1E6EB;
+  --locale-accent: #49627F;
+  --locale-deep: #263E59;
+  --locale-pattern: repeating-linear-gradient(0deg, transparent 0 57px, rgba(255,255,255,.04) 58px 59px, transparent 60px 116px);
+  --art-warm: #BF5748;
+  --art-hero-start: #263E59;
+  --art-hero-end: #49627F;
+  --art-page-glow: rgba(183, 201, 219, .28);
+  --art-secondary-glow: rgba(196, 89, 77, .11);
+  --locale-font: "Noto Sans JP Variable", "Yu Gothic", sans-serif;
+}
+body[data-culture="ko"] {
+  --locale-canvas: #F2F3F5;
+  --locale-glow: #E0E5F0;
+  --locale-accent: #536E9B;
+  --locale-deep: #344D79;
+  --locale-pattern: repeating-linear-gradient(135deg, transparent 0 55px, rgba(255,255,255,.035) 56px 57px, transparent 58px 110px);
+  --art-warm: #D9A18B;
+  --art-hero-start: #344D79;
+  --art-hero-end: #647EAA;
+  --art-page-glow: rgba(182, 198, 224, .30);
+  --art-secondary-glow: rgba(216, 165, 153, .16);
+  --locale-font: "Noto Sans KR Variable", "Malgun Gothic", sans-serif;
+}
+
+html { background: var(--locale-canvas, #F4F3EB); }
+body {
+  min-height: 100vh;
+  background-color: var(--locale-canvas);
+  background-image:
+    radial-gradient(ellipse at 10% 0%, var(--art-page-glow), transparent 38rem),
+    radial-gradient(ellipse at 94% 82%, var(--art-secondary-glow), transparent 34rem);
+  background-attachment: fixed;
+  transition: background-color .35s ease;
+}
+.app-shell { background: transparent; }
+.main-content { background: transparent; }
+
+/* Ambient art layer fills the viewport behind content. It never captures taps. */
+#lang-theme-stage {
+  z-index: 0;
+  pointer-events: none !important;
+  opacity: 1 !important;
+  overflow: hidden;
+  isolation: isolate;
+}
+#lang-theme-stage::before,
+#lang-theme-stage::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  display: block;
+  pointer-events: none;
+}
+#lang-theme-stage::before {
+  z-index: 0;
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: cover;
+  opacity: .66;
+  transition: opacity .45s ease, filter .45s ease;
+}
+#lang-theme-stage::after {
+  z-index: 1;
+  background:
+    radial-gradient(ellipse at 8% 20%, var(--art-page-glow), transparent 34%),
+    radial-gradient(ellipse at 92% 78%, var(--art-secondary-glow), transparent 31%);
+  opacity: .82;
+}
+#lang-theme-stage .lang-prop { z-index: 2; opacity: .055 !important; filter: saturate(.65); }
+
+#lang-theme-stage[data-locale="en"]::before { background-image: url("assets/themes/forest-editorial.svg"); }
+#lang-theme-stage[data-locale="ms-MY"]::before { background-image: url("assets/themes/tropical-modern.svg"); }
+#lang-theme-stage[data-locale="zh-CN"]::before { background-image: url("assets/themes/contemporary-heritage.svg"); }
+#lang-theme-stage[data-locale="zh-TW"]::before { background-image: url("assets/themes/taipei-island-modern.svg"); }
+#lang-theme-stage[data-locale="ja"]::before { background-image: url("assets/themes/tokyo-minimal.svg"); }
+#lang-theme-stage[data-locale="ko"]::before { background-image: url("assets/themes/seoul-contemporary.svg"); }
+#lang-theme-stage[data-locale="ar"]::before { background-image: url("assets/themes/arabesque-modern.svg"); }
+#lang-theme-stage[data-locale="fr"]::before { background-image: url("assets/themes/parisian-cafe-editorial.svg"); }
+
+/* A quieter, art-directed masthead and shared card system. */
+.topbar {
+  background: color-mix(in srgb, #FFFEFA 88%, var(--locale-glow)) !important;
+  border-bottom-color: color-mix(in srgb, var(--locale-accent) 13%, #fff) !important;
+  box-shadow: 0 5px 24px rgba(37, 53, 43, .025);
+}
+.brand-mark { background: var(--locale-deep) !important; }
+.language-control select {
+  border-color: color-mix(in srgb, var(--locale-accent) 22%, #fff) !important;
+  box-shadow: 0 2px 8px rgba(32, 49, 39, .035);
+}
+.site-footer {
+  background: color-mix(in srgb, #FFFEFA 83%, var(--locale-glow)) !important;
+  border-top-color: color-mix(in srgb, var(--locale-accent) 13%, #fff) !important;
+}
+
+/* Signature hero hues change by locale, while the hero structure stays shared. */
+.hero,
+body[data-culture] .hero {
+  background: linear-gradient(118deg, var(--art-hero-start) 0%, var(--art-hero-end) 100%) !important;
+  box-shadow: 0 22px 48px color-mix(in srgb, var(--locale-deep) 14%, transparent);
+}
+.hero::before,
+body[data-culture] .hero::before {
+  background:
+    radial-gradient(circle at 82% 20%, color-mix(in srgb, var(--art-warm) 24%, transparent), transparent 29%),
+    var(--locale-pattern) !important;
+  opacity: .9;
+}
+.hero::after { border-color: rgba(255,255,255,.16) !important; }
+.hero-art-orbit { border-color: rgba(255,255,255,.14) !important; }
+.hero-art-panel { box-shadow: 0 14px 34px rgba(0,0,0,.13) !important; }
+.hero .hero-primary { box-shadow: 0 8px 18px rgba(0,0,0,.12); }
+
+/* Reuse a single product UI; shift only its accent, tint and atmospheric trim. */
+.promo-card {
+  border-color: color-mix(in srgb, var(--locale-accent) 14%, #fff) !important;
+  box-shadow: var(--art-shadow) !important;
+}
+.promo-card::before { background: var(--locale-accent) !important; }
+.promo-card-7meals::before { background: var(--art-warm) !important; }
+.promo-card-7savers .primary-button,
+.promo-card-7meals .primary-button {
+  background: var(--locale-deep) !important;
+  color: #fff !important;
+}
+.promo-card-7meals .primary-button { background: var(--locale-accent) !important; }
+.promo-card .promo-media { background-image: linear-gradient(145deg, color-mix(in srgb, var(--locale-glow) 68%, #fff), #fffdf8) !important; }
+.promo-card-7meals .promo-media { background-image: linear-gradient(145deg, color-mix(in srgb, var(--art-warm) 18%, #fff), #fffdf8) !important; }
+.section-kicker, .mini-eyebrow { color: var(--locale-accent) !important; }
+.section-head h2, .quick-flow-head h2 { color: var(--locale-deep); }
+.quick-flow, .home-note {
+  border-color: color-mix(in srgb, var(--locale-accent) 12%, #fff) !important;
+  box-shadow: 0 10px 30px rgba(35, 50, 39, .035);
+}
+.quick-flow-item > span { background: var(--locale-glow) !important; color: var(--locale-deep) !important; }
+.home-note { background: color-mix(in srgb, #fffefa 62%, var(--locale-glow)) !important; }
+
+/* Selected states inherit the locale accent without recolouring product imagery. */
+body.has-builder .product-card.selected,
+body.has-builder .list-card.selected {
+  border-color: var(--locale-accent) !important;
+  background: color-mix(in srgb, var(--locale-glow) 28%, #fff) !important;
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--locale-accent) 10%, transparent) !important;
+}
+body.has-builder .product-card.selected::after,
+body.has-builder .selected .radio-dot { background: var(--locale-accent) !important; }
+.step-chip.active { background: var(--locale-deep) !important; border-color: var(--locale-deep) !important; }
+.step-chip.done { color: var(--locale-accent) !important; }
+.sticky-action { border-color: color-mix(in srgb, var(--locale-accent) 18%, #fff) !important; }
+
+/* Cultural form details are deliberately restrained, never literal flag themes. */
+body[data-culture="zh-CN"] .section-kicker::before,
+body[data-culture="zh-CN"] .mini-eyebrow::before {
+  content: ""; display: inline-block; width: 15px; height: 2px; margin: 0 7px 3px 0; background: var(--art-warm);
+}
+body[data-culture="zh-TW"] .promo-card { border-radius: 22px !important; }
+body[data-culture="ja"] .promo-card,
+body[data-culture="ja"] .product-card { border-radius: 12px !important; }
+body[data-culture="ja"] .section-head h2 { letter-spacing: -.035em; }
+body[data-culture="ko"] .promo-card,
+body[data-culture="ko"] .product-card { border-radius: 20px !important; }
+body[data-culture="ko"] .hero { border-radius: 28px 28px 38px 28px !important; }
+
+/* Mobile: the sticky footer previously covered the lower touch area of product cards.
+   Place the action row in normal flow on phones so every card remains tappable. */
+@media (max-width: 760px) {
+  body { background-attachment: scroll; }
+  #lang-theme-stage::before { background-position: center top; background-size: auto 100%; opacity: .48; }
+  #lang-theme-stage::after { opacity: .68; }
+  .hero { box-shadow: 0 14px 30px color-mix(in srgb, var(--locale-deep) 12%, transparent) !important; }
+  .sticky-action {
+    position: static !important;
+    inset: auto !important;
+    z-index: 1 !important;
+    margin: 18px -16px 0 !important;
+    padding: 10px 16px calc(12px + env(safe-area-inset-bottom)) !important;
+    border-radius: 18px 18px 0 0;
+    background: color-mix(in srgb, #fffefa 94%, var(--locale-glow)) !important;
+    box-shadow: 0 -4px 18px rgba(35, 50, 39, .035) !important;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+  .sticky-inner { grid-template-columns: minmax(0,1fr) auto !important; }
+  .sticky-selection { max-width: 100%; }
+  .sticky-total strong { color: var(--locale-deep); }
+}
+
+@media (max-width: 430px) {
+  #lang-theme-stage::before { background-size: auto 100%; opacity: .40; }
+  .hero { border-radius: 22px !important; }
+  .promo-card { box-shadow: 0 8px 24px rgba(30, 47, 37, .045) !important; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body { transition: none; }
+  #lang-theme-stage { display: block !important; }
+  #lang-theme-stage::before,
+  #lang-theme-stage::after { transition: none !important; }
+  #lang-theme-stage .lang-prop { animation: none !important; }
+}
+@media (forced-colors: active) {
+  #lang-theme-stage { display: none !important; }
+  body { background-image: none !important; }
+}
+
+@media print {
+  #lang-theme-stage { display: none !important; }
+  body { background: #fff !important; }
+}
+
+/* =====================================================================
+   v1.7.0 — 18 locale personalities
+   New art layers are restrained, original SVGs; no flag-colour shortcuts.
+   ===================================================================== */
+body { font-family: var(--locale-font-family, Inter, ui-sans-serif, system-ui, sans-serif); }
+
+body[data-culture="ms-MY"] {
+  --locale-canvas:#F5F0E4; --locale-glow:#E4E8D1; --locale-accent:#397044; --locale-deep:#265A3A;
+  --art-warm:#D5A568; --art-hero-start:#285B3C; --art-hero-end:#47794D;
+  --art-page-glow:rgba(190,207,146,.28); --art-secondary-glow:rgba(218,171,112,.20);
+  --locale-pattern:repeating-linear-gradient(45deg,transparent 0 38px,rgba(255,255,255,.045) 39px 40px,transparent 41px 76px);
+}
+#lang-theme-stage[data-locale="ms-MY"]::before { background-image:url("assets/themes/kampung-contemporary.svg"); }
+
+body[data-culture="bn-BD"] { --locale-canvas:#F5EEE7; --locale-glow:#E8D6D0; --locale-accent:#9A4057; --locale-deep:#713346; --art-warm:#D68A42; --art-hero-start:#713346; --art-hero-end:#A45451; --art-page-glow:rgba(202,135,128,.22); --art-secondary-glow:rgba(220,163,87,.17); --locale-pattern:repeating-linear-gradient(45deg,transparent 0 28px,rgba(124,51,69,.045) 29px 30px,transparent 31px 58px); }
+body[data-culture="id-ID"] { --locale-canvas:#F5F0E4; --locale-glow:#DCE8DB; --locale-accent:#337466; --locale-deep:#246657; --art-warm:#CDA768; --art-hero-start:#205B50; --art-hero-end:#36796B; --art-page-glow:rgba(140,188,160,.24); --art-secondary-glow:rgba(185,95,69,.15); --locale-pattern:repeating-linear-gradient(135deg,transparent 0 34px,rgba(36,102,87,.045) 35px 36px,transparent 37px 70px); }
+body[data-culture="ne-NP"] { --locale-canvas:#F3F0E8; --locale-glow:#E3E6D9; --locale-accent:#647C6F; --locale-deep:#526A62; --art-warm:#C9B99A; --art-hero-start:#465E58; --art-hero-end:#718578; --art-page-glow:rgba(176,193,168,.24); --art-secondary-glow:rgba(166,92,69,.12); --locale-pattern:repeating-linear-gradient(0deg,transparent 0 42px,rgba(82,106,98,.05) 43px 44px,transparent 45px 88px); }
+body[data-culture="my-MM"] { --locale-canvas:#F3EEE8; --locale-glow:#E9DCD3; --locale-accent:#9B4035; --locale-deep:#352B2A; --art-warm:#C9A45F; --art-hero-start:#352B2A; --art-hero-end:#75413A; --art-page-glow:rgba(174,98,72,.19); --art-secondary-glow:rgba(201,164,95,.18); --locale-pattern:repeating-radial-gradient(circle at 50% 50%,transparent 0 14px,rgba(201,164,95,.08) 15px 16px,transparent 17px 32px); }
+body[data-culture="ta-IN"] { --locale-canvas:#F6F0E8; --locale-glow:#E8D8D8; --locale-accent:#8A4A55; --locale-deep:#733B45; --art-warm:#C09347; --art-hero-start:#733B45; --art-hero-end:#96565D; --art-page-glow:rgba(196,143,137,.20); --art-secondary-glow:rgba(192,147,71,.17); --locale-pattern:repeating-linear-gradient(45deg,transparent 0 30px,rgba(115,59,69,.045) 31px 32px,transparent 33px 62px); }
+body[data-culture="hi-IN"] { --locale-canvas:#F5EFE3; --locale-glow:#E8DCC7; --locale-accent:#6A668F; --locale-deep:#4A4F78; --art-warm:#D58B30; --art-hero-start:#44446C; --art-hero-end:#6C6381; --art-page-glow:rgba(204,179,132,.22); --art-secondary-glow:rgba(213,139,48,.16); --locale-pattern:repeating-linear-gradient(90deg,transparent 0 36px,rgba(74,79,120,.045) 37px 38px,transparent 39px 76px); }
+body[data-culture="ur-PK"] { --locale-canvas:#F1F0E7; --locale-glow:#D7E4DB; --locale-accent:#236E59; --locale-deep:#185C4B; --art-warm:#C69D64; --art-hero-start:#174F45; --art-hero-end:#2F6A64; --art-page-glow:rgba(154,194,170,.24); --art-secondary-glow:rgba(198,157,100,.14); --locale-pattern:repeating-linear-gradient(0deg,transparent 0 44px,rgba(24,92,75,.04) 45px 46px,transparent 47px 90px); }
+body[data-culture="fil-PH"] { --locale-canvas:#F4F1E7; --locale-glow:#DCE6EF; --locale-accent:#416D9A; --locale-deep:#315F8C; --art-warm:#D8A33B; --art-hero-start:#294F79; --art-hero-end:#477CA0; --art-page-glow:rgba(151,184,207,.24); --art-secondary-glow:rgba(208,106,80,.15); --locale-pattern:repeating-linear-gradient(135deg,transparent 0 24px,rgba(49,95,140,.045) 25px 28px,transparent 29px 52px); }
+body[data-culture="th-TH"] { --locale-canvas:#F5F0E7; --locale-glow:#E3E9DB; --locale-accent:#397467; --locale-deep:#2D655A; --art-warm:#C19A54; --art-hero-start:#2A5B51; --art-hero-end:#4D8170; --art-page-glow:rgba(162,194,168,.24); --art-secondary-glow:rgba(193,154,84,.18); --locale-pattern:repeating-linear-gradient(45deg,transparent 0 32px,rgba(45,101,90,.045) 33px 34px,transparent 35px 68px); }
+body[data-culture="vi-VN"] { --locale-canvas:#F4F0E8; --locale-glow:#DCE8E2; --locale-accent:#32766E; --locale-deep:#2A6A63; --art-warm:#D3AA70; --art-hero-start:#285F59; --art-hero-end:#4A8479; --art-page-glow:rgba(153,199,184,.24); --art-secondary-glow:rgba(196,108,77,.14); --locale-pattern:repeating-linear-gradient(0deg,transparent 0 40px,rgba(42,106,99,.045) 41px 42px,transparent 43px 82px); }
+body[data-culture="si-LK"] { --locale-canvas:#F4EFE4; --locale-glow:#DCE9E2; --locale-accent:#4A807A; --locale-deep:#3C716D; --art-warm:#C9A55F; --art-hero-start:#315E5C; --art-hero-end:#4B8178; --art-page-glow:rgba(150,196,178,.24); --art-secondary-glow:rgba(167,92,63,.14); --locale-pattern:repeating-linear-gradient(135deg,transparent 0 38px,rgba(60,113,109,.045) 39px 40px,transparent 41px 78px); }
+body[data-culture="km-KH"] { --locale-canvas:#F3EDE1; --locale-glow:#E8DDC9; --locale-accent:#548171; --locale-deep:#477064; --art-warm:#C3A36C; --art-hero-start:#3F655B; --art-hero-end:#638878; --art-page-glow:rgba(176,198,173,.22); --art-secondary-glow:rgba(183,123,84,.15); --locale-pattern:repeating-linear-gradient(90deg,transparent 0 42px,rgba(71,112,100,.045) 43px 44px,transparent 45px 88px); }
+body[data-culture="ar"] { --locale-canvas:#F7F2E8; --locale-glow:#EAD9BE; --locale-accent:#8D5736; --locale-deep:#5E3928; --art-warm:#C99B5E; --art-hero-start:#5E3928; --art-hero-end:#946548; --art-page-glow:rgba(201,155,94,.22); --art-secondary-glow:rgba(106,139,125,.16); --locale-pattern:repeating-linear-gradient(45deg,transparent 0 34px,rgba(94,57,40,.045) 35px 36px,transparent 37px 70px); }
+body[data-culture="fr"] { --locale-canvas:#F4F1E9; --locale-glow:#DCE5EB; --locale-accent:#526B83; --locale-deep:#354A60; --art-warm:#C59B5A; --art-hero-start:#354A60; --art-hero-end:#607B91; --art-page-glow:rgba(137,168,190,.20); --art-secondary-glow:rgba(197,155,90,.16); --locale-pattern:repeating-linear-gradient(90deg,transparent 0 38px,rgba(53,74,96,.04) 39px 40px,transparent 41px 78px); }
+
+#lang-theme-stage[data-locale="bn-BD"]::before { background-image:url("assets/themes/dhaka-art-modern.svg"); }
+#lang-theme-stage[data-locale="id-ID"]::before { background-image:url("assets/themes/nusantara-modern.svg"); }
+#lang-theme-stage[data-locale="ne-NP"]::before { background-image:url("assets/themes/himalayan-everyday.svg"); }
+#lang-theme-stage[data-locale="my-MM"]::before { background-image:url("assets/themes/yangon-lacquer-modern.svg"); }
+#lang-theme-stage[data-locale="ta-IN"]::before { background-image:url("assets/themes/tamil-kolam-modern.svg"); }
+#lang-theme-stage[data-locale="hi-IN"]::before { background-image:url("assets/themes/indian-urban-bazaar.svg"); }
+#lang-theme-stage[data-locale="ur-PK"]::before { background-image:url("assets/themes/lahore-literary-modern.svg"); }
+#lang-theme-stage[data-locale="fil-PH"]::before { background-image:url("assets/themes/manila-street-everyday.svg"); }
+#lang-theme-stage[data-locale="th-TH"]::before { background-image:url("assets/themes/bangkok-modern-market.svg"); }
+#lang-theme-stage[data-locale="vi-VN"]::before { background-image:url("assets/themes/saigon-urban-everyday.svg"); }
+#lang-theme-stage[data-locale="si-LK"]::before { background-image:url("assets/themes/sri-lankan-island-modern.svg"); }
+#lang-theme-stage[data-locale="km-KH"]::before { background-image:url("assets/themes/khmer-contemporary.svg"); }
+#lang-theme-stage[data-locale="ar"]::before { background-image:url("assets/themes/arabesque-modern.svg"); }
+#lang-theme-stage[data-locale="fr"]::before { background-image:url("assets/themes/parisian-cafe-editorial.svg"); }
+
+/* Script-aware typography: use local system Noto families where available. */
+body[data-culture="bn-BD"] { --locale-font-family:"Noto Sans Bengali", "Vrinda", "Nirmala UI", sans-serif; }
+body[data-culture="ne-NP"], body[data-culture="hi-IN"] { --locale-font-family:"Noto Sans Devanagari", "Mangal", "Nirmala UI", sans-serif; }
+body[data-culture="my-MM"] { --locale-font-family:"Noto Sans Myanmar", "Myanmar Text", sans-serif; }
+body[data-culture="ta-IN"] { --locale-font-family:"Noto Sans Tamil", "Latha", "Nirmala UI", sans-serif; }
+body[data-culture="ur-PK"] { --locale-font-family:"Noto Naskh Arabic", "Noto Sans Arabic", "Noto Kufi Arabic", "Segoe UI", sans-serif; }
+body[data-culture="th-TH"] { --locale-font-family:"Noto Sans Thai", "Leelawadee UI", Tahoma, sans-serif; }
+body[data-culture="si-LK"] { --locale-font-family:"Noto Sans Sinhala", "Iskoola Pota", sans-serif; }
+body[data-culture="km-KH"] { --locale-font-family:"Noto Sans Khmer", "Khmer OS System", sans-serif; }
+body[data-culture="ar"] { --locale-font-family:"Noto Naskh Arabic", "Noto Sans Arabic", Tahoma, sans-serif; }
+body[data-culture="fr"] { --locale-font-family:"Segoe UI", Arial, sans-serif; }
+
+/* Selected themes adapt card details rather than turning the whole page into a costume. */
+body[data-culture="bn-BD"] .hero, body[data-culture="id-ID"] .hero, body[data-culture="th-TH"] .hero { border-radius:24px 24px 34px 24px !important; }
+body[data-culture="ne-NP"] .promo-card, body[data-culture="ne-NP"] .product-card { border-radius:14px !important; }
+body[data-culture="my-MM"] .brand-mark { box-shadow:inset 0 -4px 0 rgba(0,0,0,.14),0 0 0 2px var(--art-warm); }
+body[data-culture="ta-IN"] .hero { border-radius:30px 12px 30px 12px !important; }
+body[data-culture="hi-IN"] .promo-card { border-radius:8px 18px 8px 18px !important; }
+body[data-culture="fil-PH"] .primary-button { border-radius:999px !important; }
+body[data-culture="vi-VN"] .promo-card, body[data-culture="vi-VN"] .product-card { border-radius:12px !important; }
+body[data-culture="si-LK"] .hero { border-radius:32px !important; }
+body[data-culture="km-KH"] .hero { border-radius:24px 24px 12px 12px !important; }
+
+/* Urdu is a real RTL locale: direction, alignment and component ordering follow script flow. */
+html[dir="rtl"], body[data-culture="ur-PK"] { direction:rtl; }
+html[dir="rtl"] .topbar-inner { direction:rtl; }
+html[dir="rtl"] .header-tools { direction:rtl; }
+html[dir="rtl"] .hero-content,
+html[dir="rtl"] .section-head,
+html[dir="rtl"] .promo-body,
+html[dir="rtl"] .content-panel,
+html[dir="rtl"] .builder-heading,
+html[dir="rtl"] .quick-flow-head { text-align:right; }
+html[dir="rtl"] .hero-art-note { direction:rtl; }
+html[dir="rtl"] .sticky-inner { direction:rtl; }
+html[dir="rtl"] .currency-toolbar-panel { right:auto; left:0; }
+html[dir="rtl"] .language-control { direction:rtl; }
+html[dir="rtl"] .product-card,
+html[dir="rtl"] .list-card { text-align:right; }
+html[dir="rtl"] .skip-link { left:auto; right:12px; }
+
+/* Locale transitions stay subtle, and all page controls remain above non-interactive decor. */
+#lang-theme-stage, #lang-theme-stage::before, #lang-theme-stage::after { pointer-events:none !important; }
+@media (max-width:760px) {
+  #lang-theme-stage::before { background-size:auto 100%; opacity:.42; }
+  body[data-culture="ur-PK"] .hero-content { text-align:right; }
+  html[dir="rtl"] .sticky-inner { grid-template-columns:minmax(0,1fr) auto !important; }
+}
+
+/* v1.7.0 script fonts: keep body text and component-level typography in sync. */
+body[data-culture="bn-BD"] { --locale-font:"Noto Sans Bengali", "Vrinda", "Nirmala UI", sans-serif; }
+body[data-culture="id-ID"] { --locale-font:Inter, "Segoe UI", Arial, sans-serif; }
+body[data-culture="ne-NP"], body[data-culture="hi-IN"] { --locale-font:"Noto Sans Devanagari", "Mangal", "Nirmala UI", sans-serif; }
+body[data-culture="my-MM"] { --locale-font:"Noto Sans Myanmar", "Myanmar Text", sans-serif; }
+body[data-culture="ta-IN"] { --locale-font:"Noto Sans Tamil", "Latha", "Nirmala UI", sans-serif; }
+body[data-culture="ur-PK"] { --locale-font:"Noto Naskh Arabic", "Noto Sans Arabic", "Noto Kufi Arabic", "Segoe UI", sans-serif; }
+body[data-culture="fil-PH"] { --locale-font:Inter, "Segoe UI", Arial, sans-serif; }
+body[data-culture="th-TH"] { --locale-font:"Noto Sans Thai", "Leelawadee UI", Tahoma, sans-serif; }
+body[data-culture="vi-VN"] { --locale-font:Inter, "Segoe UI", Arial, sans-serif; }
+body[data-culture="si-LK"] { --locale-font:"Noto Sans Sinhala", "Iskoola Pota", sans-serif; }
+body[data-culture="km-KH"] { --locale-font:"Noto Sans Khmer", "Khmer OS System", sans-serif; }
+
+/* Give the Arabic tilework and French cafe editorial art a distinct home-hero treatment. */
+body[data-culture="ar"] .hero { border-radius:30px 12px 30px 12px !important; }
+body[data-culture="ar"] .hero::before {
+  background:
+    linear-gradient(112deg, rgba(72,44,32,.97) 0%, rgba(94,57,40,.88) 46%, rgba(94,57,40,.65) 100%),
+    url("assets/themes/arabesque-modern.svg") 76% 48% / cover no-repeat !important;
+  opacity:.92 !important;
+}
+body[data-culture="ar"] .hero::after {
+  width:280px;
+  height:280px;
+  right:3%;
+  bottom:-170px;
+  border-radius:28px !important;
+  border-color:rgba(234,217,190,.2) !important;
+  box-shadow:0 0 0 20px rgba(234,217,190,.035),0 0 0 48px rgba(234,217,190,.025) !important;
+  transform:rotate(45deg);
+}
+body[data-culture="fr"] .hero { border-radius:6px 26px 6px 26px !important; }
+body[data-culture="fr"] .hero::before {
+  background:
+    linear-gradient(112deg, rgba(39,56,74,.97) 0%, rgba(53,74,96,.88) 46%, rgba(53,74,96,.65) 100%),
+    url("assets/themes/parisian-cafe-editorial.svg") 76% 48% / cover no-repeat !important;
+  opacity:.92 !important;
+}
+body[data-culture="fr"] .hero::after {
+  width:270px;
+  height:340px;
+  right:4%;
+  bottom:-230px;
+  border-radius:50% 50% 0 0 !important;
+  border-color:rgba(220,229,235,.22) !important;
+  box-shadow:0 0 0 16px rgba(220,229,235,.045),0 0 0 42px rgba(197,155,90,.03) !important;
+  transform:none;
+}
+
+.language-picker-trigger {
+  display:inline-flex;
+  min-width:0;
+  min-height:44px;
+  align-items:center;
+  gap:9px;
+  padding:7px 12px;
+  border:1px solid color-mix(in srgb,var(--locale-accent) 24%,#fff);
+  border-radius:14px;
+  background:color-mix(in srgb,#fff 90%,var(--locale-glow));
+  color:var(--ink-strong);
+  font:inherit;
+  font-size:12px;
+  font-weight:800;
+  box-shadow:0 3px 12px rgba(32,49,39,.06);
+  cursor:pointer;
+  transition:border-color .18s ease,background-color .18s ease,box-shadow .18s ease,transform .18s ease;
+}
+.language-picker-trigger:hover {
+  border-color:color-mix(in srgb,var(--locale-accent) 48%,#fff);
+  background:color-mix(in srgb,#fff 78%,var(--locale-glow));
+  box-shadow:0 5px 16px rgba(32,49,39,.1);
+}
+.language-picker-trigger:active { transform:translateY(1px); }
+.language-picker-trigger:focus-visible {
+  outline:3px solid var(--orange,#f4a62a);
+  outline-offset:3px;
+}
+.language-picker-trigger:disabled { cursor:wait; opacity:.72; }
+.language-picker-icon { width:18px; height:18px; flex:0 0 auto; color:var(--locale-deep); }
+.language-picker-label { color:var(--muted); font-size:10px; font-weight:850; white-space:nowrap; }
+.language-picker-current {
+  max-width:110px;
+  overflow:hidden;
+  padding-inline-start:8px;
+  border-inline-start:1px solid color-mix(in srgb,var(--locale-accent) 18%,#fff);
+  color:var(--locale-deep);
+  text-overflow:ellipsis;
+  white-space:nowrap;
+}
+
+.language-entry-dialog[data-dismissible="true"] .language-entry-picker-head {
+  position:relative;
+  padding-inline-end:52px;
+}
+.language-entry-close {
+  position:absolute;
+  inset-inline-end:0;
+  top:0;
+  display:grid;
+  width:40px;
+  height:40px;
+  place-items:center;
+  border:1px solid color-mix(in srgb,var(--entry-accent) 24%,#fff);
+  border-radius:12px;
+  background:var(--entry-surface);
+  color:var(--entry-ink);
+  font:inherit;
+  font-size:24px;
+  line-height:1;
+  cursor:pointer;
+}
+.language-entry-close:hover {
+  background:color-mix(in srgb,var(--locale-glow) 52%,#fff);
+}
+.language-entry-close:focus-visible {
+  outline:3px solid var(--orange,#f4a62a);
+  outline-offset:2px;
+}
+.language-entry-close[hidden] { display:none; }
+
+@media (max-width:640px) {
+  .language-picker-trigger { max-width:150px; gap:7px; padding-inline:10px; }
+  .language-picker-label { display:none; }
+  .language-picker-current { max-width:92px; padding-inline-start:0; border-inline-start:0; }
+}
+@media (max-width:380px) {
+  .language-picker-trigger { max-width:118px; gap:6px; padding-inline:8px; }
+  .language-picker-current { max-width:70px; }
+}

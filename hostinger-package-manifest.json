@@ -1,0 +1,3784 @@
+{
+  "formatVersion": 1,
+  "release": "v2.6.0-phase1b-global-hierarchy-46",
+  "generatedAt": "2026-12-09T19:20:52.872Z",
+  "fileCount": 755,
+  "totalBytes": 48369745,
+  "files": [
+    {
+      "path": ".htaccess",
+      "bytes": 66,
+      "sha256": "f80876f7a50ce5f7505870f407357cc631af7bfa246d9dbf425b4dbeb6389ca4"
+    },
+    {
+      "path": "accessibility-settings.js",
+      "bytes": 25639,
+      "sha256": "e5e227699bfc28e3520004d391807c5453cfa4c019cea9217d4e282985640821"
+    },
+    {
+      "path": "accessibility.css",
+      "bytes": 13451,
+      "sha256": "844ca661d661af22ce236913dc753c26a405bccd3ea8edc1f9cccd744863d85b"
+    },
+    {
+      "path": "ambient-player.js",
+      "bytes": 37127,
+      "sha256": "0236c2d2438052a43b4a983e65474fdee8a3995ff36cdc8c4d8da873c9afaa08"
+    },
+    {
+      "path": "ambient-playlist.js",
+      "bytes": 2927,
+      "sha256": "31441a73a2eae6c72883af0387f849f85697073f28885404d32fcd6307470aa0"
+    },
+    {
+      "path": "app.js",
+      "bytes": 151606,
+      "sha256": "141045b92bfbcaf503cdb1d8f9d22b34d58e53944d88f8a52da78fefb397a607"
+    },
+    {
+      "path": "assets/7Meals-5.0-original.pdf",
+      "bytes": 4043701,
+      "sha256": "3d90410d90c88ec33d543e2e48ade76e98a9e05a1696944b65a1e359870eaca9"
+    },
+    {
+      "path": "assets/7Savers-5.0-original.pdf",
+      "bytes": 1270625,
+      "sha256": "a5b2611b449b8d2cb27d7b2a9e35c4d82f83ff4070980ba94469e3680cd359de"
+    },
+    {
+      "path": "assets/audio/A_Quiet_Corner_Table.ogg",
+      "bytes": 547277,
+      "sha256": "40f7e8ad1c49c246b2223e0a0dcecd215934182b2609e8c7acb05bce729b2d07"
+    },
+    {
+      "path": "assets/audio/Afternoon_Chai.ogg",
+      "bytes": 556978,
+      "sha256": "d1de7e98ae0c9b4071ef3db38ecf82f957f54cf207a2c2b2f010c6533f224832"
+    },
+    {
+      "path": "assets/audio/Afternoon_on_the_Terrace.ogg",
+      "bytes": 556937,
+      "sha256": "23f0a12fbd70baebee5c9a373efb070f9272d41eeb536d511f9ef587924547fd"
+    },
+    {
+      "path": "assets/audio/Cardamom_Morning.ogg",
+      "bytes": 565346,
+      "sha256": "ec13f1e8186a58ea844ec2996e04b54957613ae2622ab391e67f723e29d712be"
+    },
+    {
+      "path": "assets/audio/Ceramic_Cups_and_Sunlight.ogg",
+      "bytes": 593830,
+      "sha256": "6badfb23aed301082a969f898e574746c1f4e21f99b4a46f018c559258841c1f"
+    },
+    {
+      "path": "assets/audio/Coffee_on_the_Terrace.ogg",
+      "bytes": 709365,
+      "sha256": "ff478331f5c13bd20340c6206252092c65b54dcaa7ec8fe4938ff1caaed7b675"
+    },
+    {
+      "path": "assets/audio/Hanoi_Morning_Brew.ogg",
+      "bytes": 591229,
+      "sha256": "e481bc00246219ad9519602c19c2595ea9ca1d4e6cbd4a12ff41350cbbc7acab"
+    },
+    {
+      "path": "assets/audio/Midday_Brew.ogg",
+      "bytes": 564086,
+      "sha256": "fce9f61966bacb75ecf7f93ae3735e8832b4b37803b0886c6567104cce03e84f"
+    },
+    {
+      "path": "assets/audio/Midday_Ritual.ogg",
+      "bytes": 601175,
+      "sha256": "79852c83e1aa7e1b2e388fd5ea290c25884b5ae185ef1e9c9ed4f35f914c16e5"
+    },
+    {
+      "path": "assets/audio/Paper_Cups_and_Sunshine.ogg",
+      "bytes": 559640,
+      "sha256": "d9bfc9ea8323bc3a0769d66e805bd83c600e94a30d7202b1a75ea8bd6405758b"
+    },
+    {
+      "path": "assets/audio/Quiet_Corner_Table.ogg",
+      "bytes": 562184,
+      "sha256": "e0f9d1bce6897fdafb18c1682c535d6759560daf2f678430666e82e7d9dca13d"
+    },
+    {
+      "path": "assets/audio/Saffron_and_Silk.ogg",
+      "bytes": 557952,
+      "sha256": "a8e3ffdb571a6683f3683e8551303e64b8dc128af16ba75fde266f7b4d0dd3fa"
+    },
+    {
+      "path": "assets/audio/Satin_and_Espresso.ogg",
+      "bytes": 694015,
+      "sha256": "6d8cab8987fd3f9bd6198053b6bbe01829db06afb61e4af23a54245625d44fde"
+    },
+    {
+      "path": "assets/audio/Silk_and_Morning_Light.ogg",
+      "bytes": 605334,
+      "sha256": "767f0e55b934c6ebcca092b775a055967cea76fa860adee6b89012f05e4f6b39"
+    },
+    {
+      "path": "assets/audio/Slow_Pour.ogg",
+      "bytes": 564324,
+      "sha256": "17be66a418550470cd0e4e325830e98a872a51ed9a21111da6b21a004319d1bb"
+    },
+    {
+      "path": "assets/audio/Taipei_Window_Seat.ogg",
+      "bytes": 596866,
+      "sha256": "a8567584831c540bc05dc1c8f5823a46082cb19a866cac8a367945114edd19d9"
+    },
+    {
+      "path": "assets/audio/Ten_AM_Counter.ogg",
+      "bytes": 544637,
+      "sha256": "c5079f11dc98decb9a9f6a20a5cf82823caefd1a62f3b50ab1335a449ab5a174"
+    },
+    {
+      "path": "assets/audio/The_Ceramic_Hour.ogg",
+      "bytes": 600046,
+      "sha256": "0ce90a82f00890d8bcc0ba7eda96d7d6fe996f73a3b6eda02664fb376d8f6430"
+    },
+    {
+      "path": "assets/audio/The_Quiet_Corner_Seat.ogg",
+      "bytes": 555903,
+      "sha256": "66bc21a35a09f5be82603580e1da702303dfc36ed0194f0b90c36d158e72a419"
+    },
+    {
+      "path": "assets/audio/The_Quiet_Table.ogg",
+      "bytes": 549222,
+      "sha256": "760b683fef0c58aea7192a79997a097f621438e393d1b1fb5ed8e2371d6858f6"
+    },
+    {
+      "path": "assets/catalog/drinks/anda.webp",
+      "bytes": 23886,
+      "sha256": "28f0b5f1e841999a670aa9316a4d687b8428790a6b2aa6cb8740fbd2a4956ded"
+    },
+    {
+      "path": "assets/catalog/drinks/cocacola.webp",
+      "bytes": 63396,
+      "sha256": "18c61194541a3fa998fca57765afc2de6fbe4d5a34ad0224c26f9d973939f760"
+    },
+    {
+      "path": "assets/catalog/drinks/farmfresh.webp",
+      "bytes": 12576,
+      "sha256": "6577b82d8a2e2a97a854bfa89b7b0986d494e7ac942528e9293d67fd4ed21dfc"
+    },
+    {
+      "path": "assets/catalog/drinks/fuzetea.webp",
+      "bytes": 29584,
+      "sha256": "8a4cae7ede583f78ca82a88cfeeb707c37e4551ff932d3a1cbe72a89dcfc273a"
+    },
+    {
+      "path": "assets/catalog/drinks/livita.webp",
+      "bytes": 58450,
+      "sha256": "c033b77b56feff21d40fb45b7bdc2b64027e493aa7c275305cf050d2b8843b61"
+    },
+    {
+      "path": "assets/catalog/drinks/magnolia.webp",
+      "bytes": 11674,
+      "sha256": "1a67dd76c27b598487ab03b4ed9be36d3712af228b669434a13de571657325e6"
+    },
+    {
+      "path": "assets/catalog/drinks/marigold.webp",
+      "bytes": 16088,
+      "sha256": "fb7e5dbccfbd87195fbb36ff6d6c0109e5b6170a37d121649cbcbef6d44cbfea"
+    },
+    {
+      "path": "assets/catalog/drinks/milo.webp",
+      "bytes": 30042,
+      "sha256": "fb174733178d473f6e66b13282785e041565a1e5edc8a8e2ff1532d0c7f1143a"
+    },
+    {
+      "path": "assets/catalog/drinks/minutemaid.webp",
+      "bytes": 18694,
+      "sha256": "5c1e418beacc3bb3044132d59b0da5211dd44bbd33c9c8cd029964f825243467"
+    },
+    {
+      "path": "assets/catalog/drinks/nescafe.webp",
+      "bytes": 62990,
+      "sha256": "631f61e7032b2f3c87882287648a561ddffd89ac4e908fe717abda13455cf89a"
+    },
+    {
+      "path": "assets/catalog/drinks/oatside.webp",
+      "bytes": 12732,
+      "sha256": "487bf4e9a17072944b3f5ae39c1cc8b35b949f61ddd93def2bbe986aaacf0380"
+    },
+    {
+      "path": "assets/catalog/drinks/slurpee.webp",
+      "bytes": 58904,
+      "sha256": "e457d77468fb4900e9e008933cfd775051ff36e179e84911c8409e8de9290fc4"
+    },
+    {
+      "path": "assets/catalog/drinks/sprite.webp",
+      "bytes": 69930,
+      "sha256": "c961a7efb026f486ea996c743f67eb3d884a82b8a1421440fa46effd101c5108"
+    },
+    {
+      "path": "assets/catalog/food/burger-blackpepper.webp",
+      "bytes": 747702,
+      "sha256": "abf3c27dfa1c93f8254455bd099529fb5e0c41afc0f3f1e2de3919b114afe39d"
+    },
+    {
+      "path": "assets/catalog/food/burger-buttermilk.webp",
+      "bytes": 97234,
+      "sha256": "cdc62975cb60939b9034ad7c21eb273ed6b55b9430633839816043a2aedd330e"
+    },
+    {
+      "path": "assets/catalog/food/burger-cheese.webp",
+      "bytes": 89028,
+      "sha256": "af203f3a816cc7e2941041b89c6eba5e007c7bdd8f750caa98499d38982749b3"
+    },
+    {
+      "path": "assets/catalog/food/burger-shrimpfish.webp",
+      "bytes": 113524,
+      "sha256": "40d07760c3cbfebcb4156222a3e5462d062325200c68b38eafe1526da08f77fb"
+    },
+    {
+      "path": "assets/catalog/food/burger-spicy.webp",
+      "bytes": 88068,
+      "sha256": "bc9b054b7c2c10c60f54ccfe91f2a457a6b0bca72a83d1149fef1687a150ee85"
+    },
+    {
+      "path": "assets/catalog/food/nasi-belado.webp",
+      "bytes": 133328,
+      "sha256": "c70db6761895054e48430ebd30dea35ecb2346b8ee11e64a51f8c911f0e38988"
+    },
+    {
+      "path": "assets/catalog/food/nasi-telur.webp",
+      "bytes": 121280,
+      "sha256": "0cfe29c24e26d93cf6ec164e8e226a2ff4ce45cd6c8e412cca836c6538410f81"
+    },
+    {
+      "path": "assets/catalog/food/onigiri.webp",
+      "bytes": 91662,
+      "sha256": "0a5a4964d35f7a34257f067af6e1e88053927441c302125c756c7c54cd4d14ae"
+    },
+    {
+      "path": "assets/catalog/food/sandwich.webp",
+      "bytes": 87634,
+      "sha256": "3176b6960fce37e96c80dba95dc99966df69cde5cb260588f606a0d2e7c4e1b7"
+    },
+    {
+      "path": "assets/catalog/food/sausage-cheese.webp",
+      "bytes": 72750,
+      "sha256": "899f63fda8b8028433ce894bdf64d303f72ab8e8146ce7442450293b81bec235"
+    },
+    {
+      "path": "assets/catalog/food/sausage-chili.webp",
+      "bytes": 77508,
+      "sha256": "8acdd0a5b3f096d33f30e23c6be27b43237521183b24f0ef516fb53e90508983"
+    },
+    {
+      "path": "assets/catalog/food/wrap.webp",
+      "bytes": 51828,
+      "sha256": "47da3dc51b3e3d2b84fe8ca96fab96418f9b8e01119cc8db53b602a79fe503d9"
+    },
+    {
+      "path": "assets/catalog/original-image-map.json",
+      "bytes": 3176,
+      "sha256": "ff035324a7d3b819b861ccb3568d15938566927eb8b1c08b4104d7c9d4c4e8c5"
+    },
+    {
+      "path": "assets/catalog/promotions/7meals.webp",
+      "bytes": 138126,
+      "sha256": "c7e5205f84120244c1d83bbb3bc6fc4544255a3ceb8a2f6e41b37e6c1a488006"
+    },
+    {
+      "path": "assets/catalog/promotions/7meals/mix-01-nasi-telur-slurpee.webp",
+      "bytes": 113918,
+      "sha256": "88365d135ac6d5af75cfb1c4c16849ef8b29983abe3b65fb5e60db9d8b336b16"
+    },
+    {
+      "path": "assets/catalog/promotions/7meals/mix-02-burger-spicy-cocacola.webp",
+      "bytes": 91698,
+      "sha256": "864bad89bdf0c0a1e9989e2352f368a764d7150ce20402e61a441e46302080a5"
+    },
+    {
+      "path": "assets/catalog/promotions/7meals/mix-03-wrap-anda.webp",
+      "bytes": 58478,
+      "sha256": "8188b2ab925cacbbf98d3ea300878a29734b18f5c1fcd28aaa5f063d2f7c3728"
+    },
+    {
+      "path": "assets/catalog/promotions/7meals/mix-04-nasi-belado-fuzetea.webp",
+      "bytes": 114038,
+      "sha256": "8a829137e88f83ddbfccebe38b923819022c5dd5d47c3e04e3f58535013ba6d9"
+    },
+    {
+      "path": "assets/catalog/promotions/7meals/products/anda.webp",
+      "bytes": 23886,
+      "sha256": "28f0b5f1e841999a670aa9316a4d687b8428790a6b2aa6cb8740fbd2a4956ded"
+    },
+    {
+      "path": "assets/catalog/promotions/7meals/products/burger-blackpepper.webp",
+      "bytes": 747702,
+      "sha256": "abf3c27dfa1c93f8254455bd099529fb5e0c41afc0f3f1e2de3919b114afe39d"
+    },
+    {
+      "path": "assets/catalog/promotions/7meals/products/burger-buttermilk.webp",
+      "bytes": 97234,
+      "sha256": "cdc62975cb60939b9034ad7c21eb273ed6b55b9430633839816043a2aedd330e"
+    },
+    {
+      "path": "assets/catalog/promotions/7meals/products/burger-cheese.webp",
+      "bytes": 89028,
+      "sha256": "af203f3a816cc7e2941041b89c6eba5e007c7bdd8f750caa98499d38982749b3"
+    },
+    {
+      "path": "assets/catalog/promotions/7meals/products/burger-shrimpfish.webp",
+      "bytes": 113524,
+      "sha256": "40d07760c3cbfebcb4156222a3e5462d062325200c68b38eafe1526da08f77fb"
+    },
+    {
+      "path": "assets/catalog/promotions/7meals/products/burger-spicy.webp",
+      "bytes": 88068,
+      "sha256": "bc9b054b7c2c10c60f54ccfe91f2a457a6b0bca72a83d1149fef1687a150ee85"
+    },
+    {
+      "path": "assets/catalog/promotions/7meals/products/cocacola.webp",
+      "bytes": 63396,
+      "sha256": "18c61194541a3fa998fca57765afc2de6fbe4d5a34ad0224c26f9d973939f760"
+    },
+    {
+      "path": "assets/catalog/promotions/7meals/products/cookies.webp",
+      "bytes": 43206,
+      "sha256": "47d0b03e4c4404fff60f51a6cc72e16987e015c7c4c1bdb68010a8394663dd75"
+    },
+    {
+      "path": "assets/catalog/promotions/7meals/products/crackers.webp",
+      "bytes": 57638,
+      "sha256": "27096f402512734a549d42f08799f050a8d466f626b6beb222d3c93fde639d8a"
+    },
+    {
+      "path": "assets/catalog/promotions/7meals/products/fruits.webp",
+      "bytes": 47154,
+      "sha256": "c81d30800024b56b8876a91aa885d9781ff441bc3fa647bf409db1408955a6db"
+    },
+    {
+      "path": "assets/catalog/promotions/7meals/products/fuzetea.webp",
+      "bytes": 29584,
+      "sha256": "8a4cae7ede583f78ca82a88cfeeb707c37e4551ff932d3a1cbe72a89dcfc273a"
+    },
+    {
+      "path": "assets/catalog/promotions/7meals/products/minutemaid.webp",
+      "bytes": 18694,
+      "sha256": "5c1e418beacc3bb3044132d59b0da5211dd44bbd33c9c8cd029964f825243467"
+    },
+    {
+      "path": "assets/catalog/promotions/7meals/products/nasi-belado.webp",
+      "bytes": 133328,
+      "sha256": "c70db6761895054e48430ebd30dea35ecb2346b8ee11e64a51f8c911f0e38988"
+    },
+    {
+      "path": "assets/catalog/promotions/7meals/products/nasi-telur.webp",
+      "bytes": 121280,
+      "sha256": "0cfe29c24e26d93cf6ec164e8e226a2ff4ce45cd6c8e412cca836c6538410f81"
+    },
+    {
+      "path": "assets/catalog/promotions/7meals/products/noodles.webp",
+      "bytes": 44864,
+      "sha256": "f100ecd383c0c16260de04a342bbb34396f9a040ecd52f33ae149d5b493e90d7"
+    },
+    {
+      "path": "assets/catalog/promotions/7meals/products/nuts.webp",
+      "bytes": 49338,
+      "sha256": "2cd51d36398f3fc8a0fa8a69880b8ef3649d2de8f99cd03af3708bd81abd6d4a"
+    },
+    {
+      "path": "assets/catalog/promotions/7meals/products/sausage-cheese.webp",
+      "bytes": 72750,
+      "sha256": "899f63fda8b8028433ce894bdf64d303f72ab8e8146ce7442450293b81bec235"
+    },
+    {
+      "path": "assets/catalog/promotions/7meals/products/sausage-chili.webp",
+      "bytes": 77508,
+      "sha256": "8acdd0a5b3f096d33f30e23c6be27b43237521183b24f0ef516fb53e90508983"
+    },
+    {
+      "path": "assets/catalog/promotions/7meals/products/slurpee.webp",
+      "bytes": 58904,
+      "sha256": "e457d77468fb4900e9e008933cfd775051ff36e179e84911c8409e8de9290fc4"
+    },
+    {
+      "path": "assets/catalog/promotions/7meals/products/sprite.webp",
+      "bytes": 69930,
+      "sha256": "c961a7efb026f486ea996c743f67eb3d884a82b8a1421440fa46effd101c5108"
+    },
+    {
+      "path": "assets/catalog/promotions/7meals/products/wrap.webp",
+      "bytes": 51828,
+      "sha256": "47da3dc51b3e3d2b84fe8ca96fab96418f9b8e01119cc8db53b602a79fe503d9"
+    },
+    {
+      "path": "assets/catalog/promotions/7meals/products/yogurt.webp",
+      "bytes": 18914,
+      "sha256": "e34f0c8d6c16d7d9a9f67200380f4906991ec861d01bee8f01dc35ac3536f0c2"
+    },
+    {
+      "path": "assets/catalog/promotions/7savers.webp",
+      "bytes": 108694,
+      "sha256": "120df478d590c25e2b9a0fdc8c7b79b795534d591be279809e171f516b8e0448"
+    },
+    {
+      "path": "assets/catalog/promotions/7savers/mix-01-sandwich-slurpee.webp",
+      "bytes": 88854,
+      "sha256": "3415e5532a4a6d8e5f756b1ac32a24cec77bc47beb4fc4318ae3b1affc2f3cad"
+    },
+    {
+      "path": "assets/catalog/promotions/7savers/mix-02-onigiri-anda.webp",
+      "bytes": 83212,
+      "sha256": "3e51cf7eff661a6236090dd4869af4069293831b3e572b03c4d15328d6e2d1d7"
+    },
+    {
+      "path": "assets/catalog/promotions/7savers/mix-03-sandwich-oatside.webp",
+      "bytes": 73180,
+      "sha256": "62882fc168cae7edc1c7df9583abf16def2f15d5de54d83e5dca9872ce6fa693"
+    },
+    {
+      "path": "assets/catalog/promotions/7savers/mix-04-onigiri-fuzetea.webp",
+      "bytes": 87308,
+      "sha256": "81befb1ffa6eacb224ac1d908ce1b70056d19f5837a3997861cc8ab12f8266c0"
+    },
+    {
+      "path": "assets/catalog/promotions/7savers/products/anda.webp",
+      "bytes": 23886,
+      "sha256": "28f0b5f1e841999a670aa9316a4d687b8428790a6b2aa6cb8740fbd2a4956ded"
+    },
+    {
+      "path": "assets/catalog/promotions/7savers/products/cocacola.webp",
+      "bytes": 63396,
+      "sha256": "18c61194541a3fa998fca57765afc2de6fbe4d5a34ad0224c26f9d973939f760"
+    },
+    {
+      "path": "assets/catalog/promotions/7savers/products/cookies.webp",
+      "bytes": 43206,
+      "sha256": "47d0b03e4c4404fff60f51a6cc72e16987e015c7c4c1bdb68010a8394663dd75"
+    },
+    {
+      "path": "assets/catalog/promotions/7savers/products/crackers.webp",
+      "bytes": 57638,
+      "sha256": "27096f402512734a549d42f08799f050a8d466f626b6beb222d3c93fde639d8a"
+    },
+    {
+      "path": "assets/catalog/promotions/7savers/products/farmfresh.webp",
+      "bytes": 12576,
+      "sha256": "6577b82d8a2e2a97a854bfa89b7b0986d494e7ac942528e9293d67fd4ed21dfc"
+    },
+    {
+      "path": "assets/catalog/promotions/7savers/products/fruits.webp",
+      "bytes": 47154,
+      "sha256": "c81d30800024b56b8876a91aa885d9781ff441bc3fa647bf409db1408955a6db"
+    },
+    {
+      "path": "assets/catalog/promotions/7savers/products/fuzetea.webp",
+      "bytes": 29584,
+      "sha256": "8a4cae7ede583f78ca82a88cfeeb707c37e4551ff932d3a1cbe72a89dcfc273a"
+    },
+    {
+      "path": "assets/catalog/promotions/7savers/products/livita.webp",
+      "bytes": 58450,
+      "sha256": "c033b77b56feff21d40fb45b7bdc2b64027e493aa7c275305cf050d2b8843b61"
+    },
+    {
+      "path": "assets/catalog/promotions/7savers/products/magnolia.webp",
+      "bytes": 11674,
+      "sha256": "1a67dd76c27b598487ab03b4ed9be36d3712af228b669434a13de571657325e6"
+    },
+    {
+      "path": "assets/catalog/promotions/7savers/products/marigold.webp",
+      "bytes": 16088,
+      "sha256": "fb7e5dbccfbd87195fbb36ff6d6c0109e5b6170a37d121649cbcbef6d44cbfea"
+    },
+    {
+      "path": "assets/catalog/promotions/7savers/products/milo.webp",
+      "bytes": 30042,
+      "sha256": "fb174733178d473f6e66b13282785e041565a1e5edc8a8e2ff1532d0c7f1143a"
+    },
+    {
+      "path": "assets/catalog/promotions/7savers/products/minutemaid.webp",
+      "bytes": 18694,
+      "sha256": "5c1e418beacc3bb3044132d59b0da5211dd44bbd33c9c8cd029964f825243467"
+    },
+    {
+      "path": "assets/catalog/promotions/7savers/products/nescafe.webp",
+      "bytes": 62990,
+      "sha256": "631f61e7032b2f3c87882287648a561ddffd89ac4e908fe717abda13455cf89a"
+    },
+    {
+      "path": "assets/catalog/promotions/7savers/products/noodles.webp",
+      "bytes": 44864,
+      "sha256": "f100ecd383c0c16260de04a342bbb34396f9a040ecd52f33ae149d5b493e90d7"
+    },
+    {
+      "path": "assets/catalog/promotions/7savers/products/nuts.webp",
+      "bytes": 49338,
+      "sha256": "2cd51d36398f3fc8a0fa8a69880b8ef3649d2de8f99cd03af3708bd81abd6d4a"
+    },
+    {
+      "path": "assets/catalog/promotions/7savers/products/oatside.webp",
+      "bytes": 12732,
+      "sha256": "487bf4e9a17072944b3f5ae39c1cc8b35b949f61ddd93def2bbe986aaacf0380"
+    },
+    {
+      "path": "assets/catalog/promotions/7savers/products/onigiri.webp",
+      "bytes": 91662,
+      "sha256": "0a5a4964d35f7a34257f067af6e1e88053927441c302125c756c7c54cd4d14ae"
+    },
+    {
+      "path": "assets/catalog/promotions/7savers/products/sandwich.webp",
+      "bytes": 87634,
+      "sha256": "3176b6960fce37e96c80dba95dc99966df69cde5cb260588f606a0d2e7c4e1b7"
+    },
+    {
+      "path": "assets/catalog/promotions/7savers/products/slurpee.webp",
+      "bytes": 58904,
+      "sha256": "e457d77468fb4900e9e008933cfd775051ff36e179e84911c8409e8de9290fc4"
+    },
+    {
+      "path": "assets/catalog/promotions/7savers/products/sprite.webp",
+      "bytes": 69930,
+      "sha256": "c961a7efb026f486ea996c743f67eb3d884a82b8a1421440fa46effd101c5108"
+    },
+    {
+      "path": "assets/catalog/promotions/7savers/products/yogurt.webp",
+      "bytes": 18914,
+      "sha256": "e34f0c8d6c16d7d9a9f67200380f4906991ec861d01bee8f01dc35ac3536f0c2"
+    },
+    {
+      "path": "assets/catalog/sides/cookies.webp",
+      "bytes": 43206,
+      "sha256": "47d0b03e4c4404fff60f51a6cc72e16987e015c7c4c1bdb68010a8394663dd75"
+    },
+    {
+      "path": "assets/catalog/sides/crackers.webp",
+      "bytes": 57638,
+      "sha256": "27096f402512734a549d42f08799f050a8d466f626b6beb222d3c93fde639d8a"
+    },
+    {
+      "path": "assets/catalog/sides/fruits.webp",
+      "bytes": 47154,
+      "sha256": "c81d30800024b56b8876a91aa885d9781ff441bc3fa647bf409db1408955a6db"
+    },
+    {
+      "path": "assets/catalog/sides/noodles.webp",
+      "bytes": 44864,
+      "sha256": "f100ecd383c0c16260de04a342bbb34396f9a040ecd52f33ae149d5b493e90d7"
+    },
+    {
+      "path": "assets/catalog/sides/nuts.webp",
+      "bytes": 49338,
+      "sha256": "2cd51d36398f3fc8a0fa8a69880b8ef3649d2de8f99cd03af3708bd81abd6d4a"
+    },
+    {
+      "path": "assets/catalog/sides/yogurt.webp",
+      "bytes": 18914,
+      "sha256": "e34f0c8d6c16d7d9a9f67200380f4906991ec861d01bee8f01dc35ac3536f0c2"
+    },
+    {
+      "path": "assets/currency/myr.json",
+      "bytes": 873,
+      "sha256": "46758032e11101170b703655f04567bfb774596ac0f8b1deddbc3183c7d876f1"
+    },
+    {
+      "path": "assets/illustrations/cocacola.webp",
+      "bytes": 8252,
+      "sha256": "cd5019a0a33dd66bb94fc802a239a999c551e4d116e6e1441ba5286fb621328b"
+    },
+    {
+      "path": "assets/illustrations/cookies.webp",
+      "bytes": 14566,
+      "sha256": "a1d68f85b225a1d2d7896f35907ceb0f5b5f0e95b65a576656a36f452db2fa50"
+    },
+    {
+      "path": "assets/illustrations/crackers.webp",
+      "bytes": 9984,
+      "sha256": "cf84d797cbf6e2cdbe760a3904ce1a21aa99c42983c3b934e4865e85d11f36b7"
+    },
+    {
+      "path": "assets/illustrations/fruits.webp",
+      "bytes": 7370,
+      "sha256": "108d541a78f2eb3fb17bf353ef8ee979a4de5c63467457581433a1be60f58e1c"
+    },
+    {
+      "path": "assets/illustrations/livita.webp",
+      "bytes": 5650,
+      "sha256": "5718b2c35bf72213a3510cd55691b18aca22ceafb3ac3733c83edf1eb3ee2ef9"
+    },
+    {
+      "path": "assets/illustrations/marigold.webp",
+      "bytes": 2368,
+      "sha256": "060c479c05d6d4b03649923d94dfb71d741602bcb0eda377b3e73f11e6354933"
+    },
+    {
+      "path": "assets/illustrations/milo.webp",
+      "bytes": 5936,
+      "sha256": "5c05f8cddeed0fa5e586bc476f2ff008254520330c217e6d76a0d0c46ea7070e"
+    },
+    {
+      "path": "assets/illustrations/minutemaid.webp",
+      "bytes": 3284,
+      "sha256": "be7880693979a7fdb6856fdf6827aef0f85495707bb69a6eee4c667275a43024"
+    },
+    {
+      "path": "assets/illustrations/nescafe.webp",
+      "bytes": 5660,
+      "sha256": "4523230576dc63f46003400c73b7546654a8496a08f01fa3edda10acced776e9"
+    },
+    {
+      "path": "assets/illustrations/noodles.webp",
+      "bytes": 11654,
+      "sha256": "32e91696432342c7ac1b07ca1d34c2d08a9e0c1ae59c2a68ada8af2a0f4b12b1"
+    },
+    {
+      "path": "assets/illustrations/nuts.webp",
+      "bytes": 12028,
+      "sha256": "59319a15def941a1ac545c40ceaa38182fcd93871b001dcd275d669d597294b9"
+    },
+    {
+      "path": "assets/illustrations/sprite.webp",
+      "bytes": 10870,
+      "sha256": "cfc52946ddac0e23e863f721294a2d894b08ef8537958673113dfa6718b50c58"
+    },
+    {
+      "path": "assets/illustrations/yogurt.webp",
+      "bytes": 3448,
+      "sha256": "2769896e718382959945f965586b81fd8f80d34f0c810afc83f6d1c379801b0e"
+    },
+    {
+      "path": "assets/logos/7meals.webp",
+      "bytes": 86544,
+      "sha256": "36bf7b9b2a99c6ccc9340c4fc8d17c9ca217ec0d31762a0bb29e45ebe9989eef"
+    },
+    {
+      "path": "assets/logos/7savers.webp",
+      "bytes": 143140,
+      "sha256": "a8c49294849cbadb8baccb2b950c6eb9569df45ac74f7190228c95efd86a8b9b"
+    },
+    {
+      "path": "assets/poster-7meals.webp",
+      "bytes": 58458,
+      "sha256": "999f05cbb7d178d89ac7a50470744fdfa2314ff11916cfe27cc40173a3617069"
+    },
+    {
+      "path": "assets/poster-7savers.webp",
+      "bytes": 63650,
+      "sha256": "88720c07f3b54e98e966252ddd8136ef0f468848cace470d83f790929d437676"
+    },
+    {
+      "path": "assets/products/7meals-burger.webp",
+      "bytes": 23304,
+      "sha256": "0ef2f40dfb834216694c940a1feb17a6e93a6318bd39c34c3e59f13a37ab012f"
+    },
+    {
+      "path": "assets/products/7meals-drinks.webp",
+      "bytes": 16560,
+      "sha256": "91fdb527ca4ba7a1043b837684da5e0727c93a31720052f0aac5e523e67c10fe"
+    },
+    {
+      "path": "assets/products/7meals-rice.webp",
+      "bytes": 32632,
+      "sha256": "c40eb3f34603941d5595962598ce2c139d78abb316db4855c28525de0e98af4f"
+    },
+    {
+      "path": "assets/products/7meals-sausage.webp",
+      "bytes": 13708,
+      "sha256": "dfd8b1c0b3c247b8bd1c44b3807aafb8e7ef759abeb97b6808c5a056581fd7cf"
+    },
+    {
+      "path": "assets/products/7meals-wrap.webp",
+      "bytes": 11210,
+      "sha256": "e50436f8dce29c3133c982d7057de2d52dbd9a0420d3d8b0ea406e844e5305ee"
+    },
+    {
+      "path": "assets/products/7savers-anda.webp",
+      "bytes": 7172,
+      "sha256": "e872c6230a398724c40f504b9158010922fd583c410d836cc928478a8a611c07"
+    },
+    {
+      "path": "assets/products/7savers-farmfresh.webp",
+      "bytes": 17718,
+      "sha256": "b751e137c8dfe96093dd51bac54159652999875699b0ae5337730493d6aa574b"
+    },
+    {
+      "path": "assets/products/7savers-fuzetea.webp",
+      "bytes": 9200,
+      "sha256": "16e4901d025c2618b72a851c8f4c7c6384e83452913eabd452d6bcf314b4c14d"
+    },
+    {
+      "path": "assets/products/7savers-magnolia.webp",
+      "bytes": 15620,
+      "sha256": "fb5a84f57e36e0f64c768f81a4bf01b99c3f2342363996822eaa5711e92f9e54"
+    },
+    {
+      "path": "assets/products/7savers-oatside.webp",
+      "bytes": 6090,
+      "sha256": "83ac8406e0de684efadc595d5e77725088485cd0a89125fb3694920cfd285d6d"
+    },
+    {
+      "path": "assets/products/7savers-onigiri.webp",
+      "bytes": 27792,
+      "sha256": "7e47418e527beb9759e01a2cea459f1941e86c128393023a53246ef9b4254807"
+    },
+    {
+      "path": "assets/products/7savers-premium.webp",
+      "bytes": 27226,
+      "sha256": "e71f3df85f814eca9b5094c7760f2ec3bdf2ee31e9cd4e2001f1a8940295a939"
+    },
+    {
+      "path": "assets/products/7savers-sandwich.webp",
+      "bytes": 30552,
+      "sha256": "1799eba945a2c9a17f4411b76be7198673bf5600768963c7a24757bdc0dd3241"
+    },
+    {
+      "path": "assets/products/7savers-slurpee.webp",
+      "bytes": 6970,
+      "sha256": "7157eb8ee97ec89338f12f2bda342aaabb85262524a21874408790600f1d2266"
+    },
+    {
+      "path": "assets/products/7savers-snacks.webp",
+      "bytes": 37254,
+      "sha256": "9e6d234744095453c69e6a79746f8f44c3888f48e5648828f159b807411c1f77"
+    },
+    {
+      "path": "assets/themes/arabesque-modern.svg",
+      "bytes": 2109,
+      "sha256": "bf36eddeebb3d63223bd71ca0095b9de9ef3d5320624d351ef3f632ba4bf5bf5"
+    },
+    {
+      "path": "assets/themes/bangkok-modern-market.svg",
+      "bytes": 1738,
+      "sha256": "f985fb2dfc4abbf72b0e14e3a55a93d8f58cd167f1ba5ddf19b7fd79d956da17"
+    },
+    {
+      "path": "assets/themes/contemporary-heritage.svg",
+      "bytes": 1439,
+      "sha256": "dfb5fea81f8050f55a82660747ac9a96e691196c2658d2a878d8e569403a615a"
+    },
+    {
+      "path": "assets/themes/dhaka-art-modern.svg",
+      "bytes": 1769,
+      "sha256": "9d0439b2d2132951be23495882f9fdd2644d0efa049e0c6000cc6e7ed09e442a"
+    },
+    {
+      "path": "assets/themes/forest-editorial.svg",
+      "bytes": 2027,
+      "sha256": "2cd49e9d3e457699c0a9725b2b0372f9f554d4b0d78f4b835e4d83c025459424"
+    },
+    {
+      "path": "assets/themes/himalayan-everyday.svg",
+      "bytes": 1777,
+      "sha256": "0938ce266d5366dcc264d58a185cb5156085c0f976301e631ad5bcbc50ce4d41"
+    },
+    {
+      "path": "assets/themes/indian-urban-bazaar.svg",
+      "bytes": 1748,
+      "sha256": "f43966190c8826b6ad3b94dc83b9c0d6eb29c880615579b67982b723a1bba8d3"
+    },
+    {
+      "path": "assets/themes/kampung-contemporary.svg",
+      "bytes": 1731,
+      "sha256": "684fcb5c61bc9ba5429cd8779aa960a875e454a80894464ad84f724573b4222d"
+    },
+    {
+      "path": "assets/themes/khmer-contemporary.svg",
+      "bytes": 1762,
+      "sha256": "21457a417feec1f1f64fccb0e224f50dd3e7b4d858f2e827570e0ccb86bb53a6"
+    },
+    {
+      "path": "assets/themes/lahore-literary-modern.svg",
+      "bytes": 1758,
+      "sha256": "fca011c925954deb7cb93c548e9cdde4f97c2a1e87a9d35943e41db45d7e8a20"
+    },
+    {
+      "path": "assets/themes/manila-street-everyday.svg",
+      "bytes": 1734,
+      "sha256": "e22b35608c35d8275fd14023a5288a7e5c4ff448838230a6f5998d8f478d7db4"
+    },
+    {
+      "path": "assets/themes/nusantara-modern.svg",
+      "bytes": 1904,
+      "sha256": "a091009ff516cebbf32e019b9af0694fe7bad1d07f33f2ace0de73403cd03350"
+    },
+    {
+      "path": "assets/themes/parisian-cafe-editorial.svg",
+      "bytes": 2118,
+      "sha256": "fe744a05fac847b83883240d19a33349e2f36334aa078ca514baa34901417753"
+    },
+    {
+      "path": "assets/themes/saigon-urban-everyday.svg",
+      "bytes": 1729,
+      "sha256": "aa05beb29b88b9dd4c855c0cc2c178e36e4ec1fcaad37c56283d6105b9ff5746"
+    },
+    {
+      "path": "assets/themes/seoul-contemporary.svg",
+      "bytes": 1432,
+      "sha256": "99a588b23bef1303b4618f511f41791e70ab65391b0b68261e9a10ecede54667"
+    },
+    {
+      "path": "assets/themes/sri-lankan-island-modern.svg",
+      "bytes": 1763,
+      "sha256": "4e5153d54c98c977ea277ec0530a43c6f349e1bfa79fbb1518a918514be620f1"
+    },
+    {
+      "path": "assets/themes/taipei-island-modern.svg",
+      "bytes": 1331,
+      "sha256": "aeed035f0e3494589e7efab194168d07e4abe8bfbd39e1902fd5710591674ad6"
+    },
+    {
+      "path": "assets/themes/tamil-kolam-modern.svg",
+      "bytes": 1815,
+      "sha256": "c191e8c469332eb3ec25f95b223678d22ee002dd091c8336b338c30c3a93c57e"
+    },
+    {
+      "path": "assets/themes/tokyo-minimal.svg",
+      "bytes": 1216,
+      "sha256": "51fb384fcbb77a96e45c05df98cd355e642f19a2dc689d7281e708889494090e"
+    },
+    {
+      "path": "assets/themes/tropical-modern.svg",
+      "bytes": 1969,
+      "sha256": "3acf91e416010e71474ce2830a860d16c950a8b1d3ce2c6c62b332384acd8a5a"
+    },
+    {
+      "path": "assets/themes/yangon-lacquer-modern.svg",
+      "bytes": 1807,
+      "sha256": "b73c0a12f361a4db21c1193a10110197419e30743ab8ecdcfe374854464e0e7b"
+    },
+    {
+      "path": "assets/vendor/bwip-js/LICENSE",
+      "bytes": 1122,
+      "sha256": "cc393d55aa77ec8e5aa27065244596b5ed8b2c6a1bc5c014045e11f91f343492"
+    },
+    {
+      "path": "assets/vendor/bwip-js/LICENSE.CANVASTOBLOB",
+      "bytes": 1234,
+      "sha256": "4ad7a94085f65777827e9cd3b87c37aefebfc963029320a3054b84e234c3ae18"
+    },
+    {
+      "path": "assets/vendor/bwip-js/LICENSE.FILESAVER",
+      "bytes": 1084,
+      "sha256": "dfb1a94504fac1c72b69b9f89a3b95f7f6643de79e5efb1fc4ba350766402188"
+    },
+    {
+      "path": "assets/vendor/bwip-js/LICENSE.INCONSOLATA",
+      "bytes": 4598,
+      "sha256": "1a7adaa2c86cedfd6c7f5c0c7c72fd6d3e02cd0c9593f21fdb53c89bb2b130ec"
+    },
+    {
+      "path": "assets/vendor/bwip-js/bwip-js-min.js",
+      "bytes": 1112458,
+      "sha256": "7b0d2d1ca2f1cfcbb20383acc9f22991bd0c0aca6fd5b80828d37922cb0c1cd6"
+    },
+    {
+      "path": "assets/vendor/fonts/locale-profiles/inter/inter-400.woff2",
+      "bytes": 92520,
+      "sha256": "1a46c75a5ec030551a4a99e009b7c95a5d67fe47f053d1b72e4b28524b7d5098"
+    },
+    {
+      "path": "assets/vendor/fonts/locale-profiles/inter/inter-500.woff2",
+      "bytes": 99416,
+      "sha256": "60667aa723fba7f0af225ad3571d37e6b95b9341771ce033502ef3742071c420"
+    },
+    {
+      "path": "assets/vendor/fonts/locale-profiles/inter/inter-600.woff2",
+      "bytes": 100800,
+      "sha256": "9db3b73d9b9f9a8c70ae63cbcf97f18083b15bdd3fa3f2a770e2c266d99e8624"
+    },
+    {
+      "path": "assets/vendor/fonts/locale-profiles/inter/inter-700.woff2",
+      "bytes": 102404,
+      "sha256": "ec6299910c2f8c4c06adeea448c69e8a54cc99dbb63c5ad446808aa5baa07ad1"
+    },
+    {
+      "path": "assets/vendor/fonts/locale-profiles/lato/lato-400.woff2",
+      "bytes": 103244,
+      "sha256": "bedf6e230b1ff4de6dce69e2cd4fd8d7fecb419da3e240909e6b609e98455220"
+    },
+    {
+      "path": "assets/vendor/fonts/locale-profiles/lato/lato-500.woff2",
+      "bytes": 99624,
+      "sha256": "e49cd171218cffb6b887208c4390000bcc95cfd662d841fa8bf4e067e9f4e9d5"
+    },
+    {
+      "path": "assets/vendor/fonts/locale-profiles/lato/lato-600.woff2",
+      "bytes": 95516,
+      "sha256": "5ab6dceb729bbb223282a0c737bf161a04692669823d30d39201b13b7c437cac"
+    },
+    {
+      "path": "assets/vendor/fonts/locale-profiles/lato/lato-700.woff2",
+      "bytes": 92832,
+      "sha256": "54d70ffe8538af3449f19615bab3d877e06c37bd726ea5fbb2ec33f42824690f"
+    },
+    {
+      "path": "assets/vendor/fonts/locale-profiles/noto-nastaliq-urdu/noto-nastaliq-urdu-400.woff2",
+      "bytes": 153512,
+      "sha256": "246315b462d9563f2f5f3caf88cbbac863de962d447e220850a710ddfab1cae6"
+    },
+    {
+      "path": "assets/vendor/fonts/locale-profiles/noto-nastaliq-urdu/noto-nastaliq-urdu-700.woff2",
+      "bytes": 149944,
+      "sha256": "cf03dbd117b6e8d6fe3ae4a34313a91cbb234e00aafa333dcae923fbf4408a4e"
+    },
+    {
+      "path": "assets/vendor/fonts/locale-profiles/noto-sans-bengali/noto-sans-bengali-400.woff2",
+      "bytes": 68004,
+      "sha256": "aacb28fa82413e32283f5725cf02e9d1fa8d84aac52ac6e1a54254ff85d374ed"
+    },
+    {
+      "path": "assets/vendor/fonts/locale-profiles/noto-sans-bengali/noto-sans-bengali-700.woff2",
+      "bytes": 71604,
+      "sha256": "4772cdc1bc2ed125e2954b1418e6a2e73015e150396d76864df7252aae2010f0"
+    },
+    {
+      "path": "assets/vendor/fonts/locale-profiles/noto-sans-devanagari-nepali/noto-sans-devanagari-nepali-400.woff2",
+      "bytes": 69464,
+      "sha256": "8b9708c6ff72873f7616afaea7a1e48fe8324019b66ec41d7cd2b6cfd51bf765"
+    },
+    {
+      "path": "assets/vendor/fonts/locale-profiles/noto-sans-devanagari-nepali/noto-sans-devanagari-nepali-500.woff2",
+      "bytes": 71760,
+      "sha256": "26c11dff0d50249e6d9fdcb007647f72a50a11952f2c2a52fb5801311d91e8f8"
+    },
+    {
+      "path": "assets/vendor/fonts/locale-profiles/noto-sans-devanagari-nepali/noto-sans-devanagari-nepali-600.woff2",
+      "bytes": 72280,
+      "sha256": "fd4fd3eacc3ca844e3a32c82160c0cd1b0eb86410430c83cc2b5ef93e022c9eb"
+    },
+    {
+      "path": "assets/vendor/fonts/locale-profiles/noto-sans-devanagari-nepali/noto-sans-devanagari-nepali-700.woff2",
+      "bytes": 71068,
+      "sha256": "f7a625de946c24547af092b4da3d698cefc60aebe72959de1c2a663600fbde18"
+    },
+    {
+      "path": "assets/vendor/fonts/locale-profiles/noto-sans-devanagari/noto-sans-devanagari-400.woff2",
+      "bytes": 65148,
+      "sha256": "f88e563fc10d17e312a28e314bdd6355209218a02b6e949778700029f6ebbcbe"
+    },
+    {
+      "path": "assets/vendor/fonts/locale-profiles/noto-sans-devanagari/noto-sans-devanagari-700.woff2",
+      "bytes": 66724,
+      "sha256": "38be5284f856583970e63828830c704e980c3d69947b3ae23cbe907feafa3c2c"
+    },
+    {
+      "path": "assets/vendor/fonts/locale-profiles/noto-sans-id/noto-sans-id-400.woff2",
+      "bytes": 82536,
+      "sha256": "69b46d65609013881f9a37b33e2d2d0180dfeea94bee30d39372a5845ce795ad"
+    },
+    {
+      "path": "assets/vendor/fonts/locale-profiles/noto-sans-id/noto-sans-id-500.woff2",
+      "bytes": 83336,
+      "sha256": "cd90d3e96b564d53662d4018819a60bf8b10916a835ef11b0c69ea7bdd092b05"
+    },
+    {
+      "path": "assets/vendor/fonts/locale-profiles/noto-sans-id/noto-sans-id-600.woff2",
+      "bytes": 83896,
+      "sha256": "643265aa36cacbc5f9e17dccdd8e047e88b29c7eb2cfdbcb5d2266fc3191bb5a"
+    },
+    {
+      "path": "assets/vendor/fonts/locale-profiles/noto-sans-id/noto-sans-id-700.woff2",
+      "bytes": 81672,
+      "sha256": "3b6b31bc361d9208843c47ff5ad1e07c1996157e4da87ad4d8af8602e476d4c8"
+    },
+    {
+      "path": "assets/vendor/fonts/locale-profiles/noto-sans-khmer/noto-sans-khmer-400.woff2",
+      "bytes": 37512,
+      "sha256": "2c5d0d2a71c2fc0b527b2802e0af94dbfaeda27a132d30ed6b9cbd822fa610f7"
+    },
+    {
+      "path": "assets/vendor/fonts/locale-profiles/noto-sans-khmer/noto-sans-khmer-700.woff2",
+      "bytes": 40036,
+      "sha256": "3606ab4e37a913b4f2105c0bb6e20c3d72c4ead050829f459b82c2a6754ff054"
+    },
+    {
+      "path": "assets/vendor/fonts/locale-profiles/noto-sans-myanmar/noto-sans-myanmar-400.woff2",
+      "bytes": 60084,
+      "sha256": "9f61b3dd753d7d4637074acf1e0c0562f32f13883d4992dbac29935bc3f128d8"
+    },
+    {
+      "path": "assets/vendor/fonts/locale-profiles/noto-sans-myanmar/noto-sans-myanmar-700.woff2",
+      "bytes": 61852,
+      "sha256": "0cd8c806ce9167eac7a7dae7508c15337519ce58f1701f48152c85146659bf5f"
+    },
+    {
+      "path": "assets/vendor/fonts/locale-profiles/noto-sans-sinhala/noto-sans-sinhala-400.woff2",
+      "bytes": 76636,
+      "sha256": "eaab1505ee256604d868d6b56fd9646be56d1ed800fb27e38fa1b21c19a7b697"
+    },
+    {
+      "path": "assets/vendor/fonts/locale-profiles/noto-sans-sinhala/noto-sans-sinhala-700.woff2",
+      "bytes": 81460,
+      "sha256": "d88c1d20d4ee5e384f9fb56b2d6c5ba184b634c9d0b4f9e596892a47a5d1befc"
+    },
+    {
+      "path": "assets/vendor/fonts/locale-profiles/noto-sans-tamil/noto-sans-tamil-400.woff2",
+      "bytes": 27732,
+      "sha256": "18f24fea0b441990ac6a65b282699e9b98fdf6761cc88976704a2cd234dc1122"
+    },
+    {
+      "path": "assets/vendor/fonts/locale-profiles/noto-sans-tamil/noto-sans-tamil-700.woff2",
+      "bytes": 28668,
+      "sha256": "9cf1e0722118b25bab2f17824194134239d7a54822438a5a74d1f86e05821481"
+    },
+    {
+      "path": "assets/vendor/fonts/locale-profiles/noto-sans-thai/noto-sans-thai-400.woff2",
+      "bytes": 15496,
+      "sha256": "a9bf13a018c6b4251723a1f17e073b9b74af4227270db5d8e2a52ec83cdce933"
+    },
+    {
+      "path": "assets/vendor/fonts/locale-profiles/noto-sans-thai/noto-sans-thai-700.woff2",
+      "bytes": 15844,
+      "sha256": "4736da5107094111228ad706d1b392a8b24b3b43eac312e42ce5ea6e32ada0cf"
+    },
+    {
+      "path": "assets/vendor/fonts/locale-profiles/roboto/roboto-400.woff2",
+      "bytes": 51908,
+      "sha256": "f7456e66d6ee3f759bb956521b98d56d93c82c7bf56e11b5bdb2d8af308f7792"
+    },
+    {
+      "path": "assets/vendor/fonts/locale-profiles/roboto/roboto-500.woff2",
+      "bytes": 52084,
+      "sha256": "d94c04b98356d1f2e4e5775a55cd9baaf2c24dd6f70464c6cc8c8864f850fb99"
+    },
+    {
+      "path": "assets/vendor/fonts/locale-profiles/roboto/roboto-700.woff2",
+      "bytes": 52044,
+      "sha256": "89eb7f4b3a6e8b22a37e279ef5c14b1e5bfe8c1810195d8b9a4ae03b508d2c6f"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/LICENSE",
+      "bytes": 4314,
+      "sha256": "18aabf190848725e2576eefb5c29ba06aac1029d02132252a7f312eac2e50cf3"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-0-wght-normal.woff2",
+      "bytes": 83448,
+      "sha256": "55f978b3ad66343447335495698654e983af082360fbb8068c9bebf139de6830"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-1-wght-normal.woff2",
+      "bytes": 70756,
+      "sha256": "8d0c49e497eb628d5f68c5bb1b7c0363f97d0c87cccdc87e4bc07f20843de0de"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-10-wght-normal.woff2",
+      "bytes": 77916,
+      "sha256": "078448a0cce934a71bf3201953cfd3454ede7a161d0c0d5a3208fa10f4dd67c8"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-100-wght-normal.woff2",
+      "bytes": 22876,
+      "sha256": "ebd0b58e4285446db646c1e0844338128ca992419a48f2e78ff69ecbff26c788"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-101-wght-normal.woff2",
+      "bytes": 18324,
+      "sha256": "7f678d4883427c76347935c7b4bd28abbcab44d3e30040c42594575de02e89bf"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-102-wght-normal.woff2",
+      "bytes": 20824,
+      "sha256": "cc20c986d54a91c49740e274693030fe0fa34f060113f36f6735afad2c53c77c"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-103-wght-normal.woff2",
+      "bytes": 18524,
+      "sha256": "0fb1365f11f4192357ffdb086684021e48cfe0101b4f38b0a7d29d15dadffe1a"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-104-wght-normal.woff2",
+      "bytes": 19988,
+      "sha256": "bf2d4809fe1a35222dae76bd03837f8e2f7ac88886b2641c2ac3c10bdb39422a"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-105-wght-normal.woff2",
+      "bytes": 18960,
+      "sha256": "35735498a219c4868aadec66825918b38c09ce38695a755b7e2e4be04feb072b"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-106-wght-normal.woff2",
+      "bytes": 23808,
+      "sha256": "835b976dad277177ff042d8aa3cc6c1645c9297afa0b8b53dfc8abeb363e8b74"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-107-wght-normal.woff2",
+      "bytes": 18784,
+      "sha256": "c41523b6bb431cbeea7721009dc07164a9b06a7f3b57934d40ee00326ec3e341"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-108-wght-normal.woff2",
+      "bytes": 21484,
+      "sha256": "9e288e859248aa2c18a79d137a530b6dbc970286b4c41bf68e03e533cc5d89a8"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-109-wght-normal.woff2",
+      "bytes": 16552,
+      "sha256": "f5861b584d084262ffbca3f362a9c3b5b27b477e3e33f1de340ca61fa4f624b1"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-11-wght-normal.woff2",
+      "bytes": 76936,
+      "sha256": "6b17a02d81b4f47eec8002d7c56529fa18d4ce87fdaf428cc324b0bc6d6fdc81"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-110-wght-normal.woff2",
+      "bytes": 17796,
+      "sha256": "d264b7fb4eb86901d0800d80d069b6940b6686f9929dd14909354d39d47205ad"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-111-wght-normal.woff2",
+      "bytes": 18860,
+      "sha256": "add77686e5062903172d2ecbfa58a30c5bc3fabe23c7ea23723a5ded26353e45"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-112-wght-normal.woff2",
+      "bytes": 17372,
+      "sha256": "1a41a1e026f03712cf0bcd3f80e24eb3cdbeec72e6fad8eed8b25f1bdb8628a2"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-113-wght-normal.woff2",
+      "bytes": 16488,
+      "sha256": "030dfa6fc4f0b364ea1a0eb7142f5d9139bea82c77b0c355d6005871f0f5be95"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-114-wght-normal.woff2",
+      "bytes": 16632,
+      "sha256": "ce324843172afe1f1fd37760edd73c97e5c5611fe985402735b91e1f5341e859"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-115-wght-normal.woff2",
+      "bytes": 19744,
+      "sha256": "5a2b7c813f0122dc0180fd0752420cec278fa663158691458666bd987a7e241a"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-116-wght-normal.woff2",
+      "bytes": 17320,
+      "sha256": "30425125bb740642a2e23f4eafc507988e7005f2a3de2efd70b2c4d6d44e2fe2"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-117-wght-normal.woff2",
+      "bytes": 13084,
+      "sha256": "a4cb052e82a4e5b2bdbd73a24771971e46013e76adb24c433ada6d20782702be"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-118-wght-normal.woff2",
+      "bytes": 18372,
+      "sha256": "df20f01d9fa1c1d10485d4a6aea5dba2c9601c9c4cf6d7c4419c34da7ba7e463"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-119-wght-normal.woff2",
+      "bytes": 79064,
+      "sha256": "2c0a698f3f840c00421ab992d6415841bc551258e3bfe227b30145a886f6ef42"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-12-wght-normal.woff2",
+      "bytes": 69908,
+      "sha256": "702f1784ef87567508a9ec026169b5873bfe9186f587de9be6cef5b1d9c73764"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-13-wght-normal.woff2",
+      "bytes": 75792,
+      "sha256": "972c3edac08421e88cac88664912d3ca1faba69d70b545bb30a8830bb4838cce"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-14-wght-normal.woff2",
+      "bytes": 74236,
+      "sha256": "02e10aba49039befb81229d989d4c51feffaaab976ba195d86d0392ecf088401"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-15-wght-normal.woff2",
+      "bytes": 82496,
+      "sha256": "23b20d4d0f55ad7df6b41e4538c2295fb2c0f7374495e901384337b636191b8d"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-16-wght-normal.woff2",
+      "bytes": 71096,
+      "sha256": "4b39a064fab7979c908c8a2b2ff2ac99f7066a78c365a9029ea06c4c108f854a"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-17-wght-normal.woff2",
+      "bytes": 85452,
+      "sha256": "75ebe7b943901ce15da3af3491711a14ff46510de8a793e29842d4780ab14a76"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-18-wght-normal.woff2",
+      "bytes": 80760,
+      "sha256": "d0c7657351e2464343bc75a8b1b24b69a5cd856fe90e18f655cddd1e0694fa85"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-19-wght-normal.woff2",
+      "bytes": 89364,
+      "sha256": "96bc94582bd8f4aa6b214caf5e74b663ac9fe7c7fa194125325657dcceea17ec"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-2-wght-normal.woff2",
+      "bytes": 32024,
+      "sha256": "7813bea8ff5334f30fcc8a757822e5d1e373cd4981b3d6a2a2fad7574b6a07e8"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-20-wght-normal.woff2",
+      "bytes": 64320,
+      "sha256": "5eec399a438926ec363c34428881520a1495ff8be9fe882c2d78b15b07fa1966"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-21-wght-normal.woff2",
+      "bytes": 74584,
+      "sha256": "280c11f5758638c1afc8f6265eef580f14046b656e7383a6834f81783b0884f7"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-22-wght-normal.woff2",
+      "bytes": 79644,
+      "sha256": "e3c47107b84fa9ade38b11bc22a54510e387487df9df000921492e08034cdaf6"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-23-wght-normal.woff2",
+      "bytes": 80124,
+      "sha256": "f1fbf7a5a012b41a2b10f943cd88a9aed44a61bc58f6be79538417f504e175c1"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-24-wght-normal.woff2",
+      "bytes": 85072,
+      "sha256": "3a37acdabd50b348ad0e0065ebda5c22c2d15718786e65d9610aa26f16bbd132"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-25-wght-normal.woff2",
+      "bytes": 81820,
+      "sha256": "59109fe93cb16d7c8cd59f086cfd2e5031c60497997c3b3e0b41386f7e203da6"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-26-wght-normal.woff2",
+      "bytes": 69724,
+      "sha256": "93c6541a290f68c1043f84dcc5ba6d6de9852555b3a6f6702dae60edb87ab532"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-27-wght-normal.woff2",
+      "bytes": 65452,
+      "sha256": "ac2d565c655e567b88df81e8834fec61f7a0944062f8ee51b70aa77a797b3702"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-28-wght-normal.woff2",
+      "bytes": 72800,
+      "sha256": "829fb1c25f56f28b3564c869a4285f5163b653916fd50b0be65e63c2decf63c2"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-29-wght-normal.woff2",
+      "bytes": 79524,
+      "sha256": "610684c7d54177a0a03045acf04e4af0129d41227bcb9d37221f5a2be9d9876a"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-3-wght-normal.woff2",
+      "bytes": 43404,
+      "sha256": "13d842f33907345f6112c6b61d1d7e4b478400c8b4d8d4b58f60a5b772cbcd18"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-30-wght-normal.woff2",
+      "bytes": 82796,
+      "sha256": "8d13e9fa3e3f8af4e9374895bc3c724f7d6f7062bdc65ab00ec7ac3534d698e5"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-31-wght-normal.woff2",
+      "bytes": 89176,
+      "sha256": "e85e928c6b709b9f987e664bc604d493ab5b9476e9d33f88c2dac117d4751f49"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-32-wght-normal.woff2",
+      "bytes": 76488,
+      "sha256": "76062a935f0eaa917094803adb5f1123396806846110db3465f343912f2b7c50"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-33-wght-normal.woff2",
+      "bytes": 66088,
+      "sha256": "846c117fb7d2d2093c14c9a60c1e82642f2a0224d8e107e60756a0f3304e7431"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-34-wght-normal.woff2",
+      "bytes": 88292,
+      "sha256": "92a60ee6d7ad2fd3cf0f1362c0291dbd4f84e83e9e2d7d82c1bb903f79a327a6"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-35-wght-normal.woff2",
+      "bytes": 73572,
+      "sha256": "222e1ff40b6870caea4ca4542662c88dae8dcb25081a5b2f599eb4f3db0d83e2"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-36-wght-normal.woff2",
+      "bytes": 65712,
+      "sha256": "bbd7bab88d38291e16b44cb5393200f6bbc26dda1277d86508488163f4e3247f"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-37-wght-normal.woff2",
+      "bytes": 76296,
+      "sha256": "9830cb8ed9aebed1e79ae87ca770a3735503ba33ba902e7caf1a7f301ee3839a"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-38-wght-normal.woff2",
+      "bytes": 70356,
+      "sha256": "9fed33a68aaa37c3712c0f94656f92661b1485dec920727dc48b9bf3417fe869"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-39-wght-normal.woff2",
+      "bytes": 75600,
+      "sha256": "1c4f030d4a923cce7ff907ddf8118a174fa2a8b8f9c4428df162b828fb09c2a9"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-4-wght-normal.woff2",
+      "bytes": 76904,
+      "sha256": "490d0b9712d8a54aeacc9b22782625a9188b42f7fa9f345fce6ce34385b1b67b"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-40-wght-normal.woff2",
+      "bytes": 65716,
+      "sha256": "bc56053748906bdee2971a3b68452bff41b049dfb8374c99d1cf21f255e21e1c"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-41-wght-normal.woff2",
+      "bytes": 79272,
+      "sha256": "cc55968d557c21f986e3f07139af37b2bf4b3520306e1329107accaddf0e2817"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-42-wght-normal.woff2",
+      "bytes": 65904,
+      "sha256": "4742534144fae58cd49471117bcbec6df46612b226d8f30df576d9bc4c7dac9f"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-43-wght-normal.woff2",
+      "bytes": 72172,
+      "sha256": "6588d64e637a54d3b0b86772121d6fa2ffc441e271e597bf0ad4522c0bc5a127"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-44-wght-normal.woff2",
+      "bytes": 74376,
+      "sha256": "6ff484457c3f66f17ec43983632b6217fe72bd92454b71059af73e0188b9aeb0"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-45-wght-normal.woff2",
+      "bytes": 69120,
+      "sha256": "4ed87893d252fd7ed9fdf20d0e46f1e2899c3b83d46a9fd12d2267e9aa2f7b10"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-46-wght-normal.woff2",
+      "bytes": 60008,
+      "sha256": "6a2383f69ea1c2a737836dc7ad18cd778c388716890d54926754015fa5dc3fc1"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-47-wght-normal.woff2",
+      "bytes": 70804,
+      "sha256": "e08eeaee07af79b1a0e13fb6a792be3a9aabe7c1aa012e6b8413e1b6b7171982"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-48-wght-normal.woff2",
+      "bytes": 74976,
+      "sha256": "d7b4a8e4ea5396f4150fe1b5dd938c36f2b0b623fc2bb16e4ce78a89abd2aa3b"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-49-wght-normal.woff2",
+      "bytes": 62512,
+      "sha256": "fe62957e56664b562153beb1cf3d9a8badbee6c9d41b8eda273df93c52f1e8e7"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-5-wght-normal.woff2",
+      "bytes": 90632,
+      "sha256": "313ea6564bdf6b2c828e11c349fd0bb1c20584843780bcc8e8df970a94ac9bda"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-50-wght-normal.woff2",
+      "bytes": 60672,
+      "sha256": "cc5454ba0e72d0920aefea4d776d6569ad1efacdece506b049a38f17e1fe1ceb"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-51-wght-normal.woff2",
+      "bytes": 57624,
+      "sha256": "d978ffe7cda0c73bba55ccaec085da12ce7f0d6cf8a380fb10fce2256d4faef0"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-52-wght-normal.woff2",
+      "bytes": 74704,
+      "sha256": "4fe778dad741964e96f71b25877f468514ec6e08ad1c7ce8dd7aa8e6fdbc326f"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-53-wght-normal.woff2",
+      "bytes": 38300,
+      "sha256": "1a6a654c4300c519a1258e589aede861dfc1e4740e5692cfe0cafb3b08c9c07e"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-54-wght-normal.woff2",
+      "bytes": 31060,
+      "sha256": "e3989740a8776e342dcb2b32689c29db3766204ca2328ca0f0e2dc8453c72376"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-55-wght-normal.woff2",
+      "bytes": 42160,
+      "sha256": "ae90d39c8e98aae88879a98c2465a1ceedfebafdc6737d581c7d0cb04d083834"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-56-wght-normal.woff2",
+      "bytes": 37332,
+      "sha256": "7984e5951fadbca7bf30912f353acf02d57d23499f97f7cb002ac0830b03eb95"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-57-wght-normal.woff2",
+      "bytes": 10500,
+      "sha256": "16cb780078894b647fc4554e22c97cb7b260f865c8b83399971aa6df89b18617"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-58-wght-normal.woff2",
+      "bytes": 25144,
+      "sha256": "5d0685f08acf2143a54bbeb1acf40d636c649180540eda65b643583c085c62bf"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-59-wght-normal.woff2",
+      "bytes": 19732,
+      "sha256": "7d29d9f583882cb5f3dc9e944d58aa1575cef5b4f884177673944394bcf6f858"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-6-wght-normal.woff2",
+      "bytes": 92752,
+      "sha256": "dc12bd2a7d73cee082d5435d7608626b845d2f65dfdfef298a29229c0d77d535"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-60-wght-normal.woff2",
+      "bytes": 25344,
+      "sha256": "e9155b6c04982ce0e84b31cd26c2434bd682e5d20f8b122a6e0cb62c9d9d5952"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-61-wght-normal.woff2",
+      "bytes": 21896,
+      "sha256": "0d41d2c757611d16f94de5522cba7cb9046df4da901b7719deabea03f5335530"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-62-wght-normal.woff2",
+      "bytes": 21500,
+      "sha256": "16aa9414e54ffc85cc0a74960fa48fde7a7298c36cda688a9a630134dcfc768e"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-63-wght-normal.woff2",
+      "bytes": 21084,
+      "sha256": "78a6d1597caec21f2e6aa2105c080c83eec3d2331adbb8be6f1c9569e83664a4"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-64-wght-normal.woff2",
+      "bytes": 27260,
+      "sha256": "e2d4027723fa4b57bfd3fe39103ae76b8070f39dd055b22f743b971aea07c1ef"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-65-wght-normal.woff2",
+      "bytes": 22184,
+      "sha256": "eab9d56485fcd7cb1553e00d36b79641b0fd1534de0a96895ef426a1b01b01da"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-66-wght-normal.woff2",
+      "bytes": 20932,
+      "sha256": "6b9b03a5f1c7fca919b6c4ec6fbb93f4707f9f207299aaa7f12bdaa639a11566"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-67-wght-normal.woff2",
+      "bytes": 19436,
+      "sha256": "0deff73ff4c2c0fec1a56145ca7943f92bbe1858ba1023774915aff801a6b8ab"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-68-wght-normal.woff2",
+      "bytes": 23404,
+      "sha256": "a251b0975a8a072d638c3ec37187ec5a319ca54697daf65e249cb2d694fb9baf"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-69-wght-normal.woff2",
+      "bytes": 20956,
+      "sha256": "060df0b3ff95ba4f6cef3b77d5721bdd6098dbeedea598738b203928b761b881"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-7-wght-normal.woff2",
+      "bytes": 86508,
+      "sha256": "da52221302eb4c831009eb0c5cc343b5e8a1c925a09778ae84c3f80ddb206088"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-70-wght-normal.woff2",
+      "bytes": 21668,
+      "sha256": "4357f1ced5e89060b783067f9ca90a065c6be9a0460db34247f1bc0fc7b2ba11"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-71-wght-normal.woff2",
+      "bytes": 22188,
+      "sha256": "bc67dedf5473be5cdf05a28d669a0a2ada8951cfbe385d249b05602e123e7178"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-72-wght-normal.woff2",
+      "bytes": 22912,
+      "sha256": "0b183634ac332ebea7421b4d7c262e00c7bf9d0fb9db3081c1b69f2848dbf5dd"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-73-wght-normal.woff2",
+      "bytes": 21888,
+      "sha256": "7eb20e03471bdb537d9dce7d93f076733dedab4b77941e74523ce3a4c3ccf333"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-74-wght-normal.woff2",
+      "bytes": 20788,
+      "sha256": "5d7d5d55029636a2ad6c03f638c1c85ac0d2fca53e03c6ae0c11553c81b53bac"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-75-wght-normal.woff2",
+      "bytes": 21724,
+      "sha256": "886a9fe77b9057b09424ef9d9cdd0bc5f943b78023ed649618815faf256b5122"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-76-wght-normal.woff2",
+      "bytes": 20528,
+      "sha256": "c676893087a2ab759dbc479b3bbb9a612d6cf52904ed53457d3ae791d69c4396"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-77-wght-normal.woff2",
+      "bytes": 19732,
+      "sha256": "0576573ee39bf32a3746449eb2d74d53b4c7373c41ffb59eaf7d59d7aaa7061c"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-78-wght-normal.woff2",
+      "bytes": 23100,
+      "sha256": "7bbb9124201e6aaefe814ac7b87e426908890e5f1d3e175ad2762c6548059c0c"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-79-wght-normal.woff2",
+      "bytes": 22284,
+      "sha256": "e92af94fb5167ac274bfbb2d4aef5f101313f6fd34cd26273bf9cc3b2a1e6fe8"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-8-wght-normal.woff2",
+      "bytes": 81380,
+      "sha256": "7e73274091d31a4606fc5d117bef91073f4afa353f54bd6ab92a234225721d69"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-80-wght-normal.woff2",
+      "bytes": 20428,
+      "sha256": "b1e3bcfae9dbe224eef09e63c0993b95a2dd2cc779b1008651179cc59b260ccc"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-81-wght-normal.woff2",
+      "bytes": 20056,
+      "sha256": "9e6b8f448697c1edf980822a1e5258d559b6dd16e384e77bde5a430bf854cb63"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-82-wght-normal.woff2",
+      "bytes": 21616,
+      "sha256": "38bdce46b9ca712c3121aacd47b1f8566247800f25fe3b3dfc0385eb3c879530"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-83-wght-normal.woff2",
+      "bytes": 21280,
+      "sha256": "9d07de3c886aaabc811ec1f7a0a2eb3138de7611984c48d3f41ddeba8d567dc1"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-84-wght-normal.woff2",
+      "bytes": 21112,
+      "sha256": "34f9bb1519473eaf6b0b7af3278dd057d238e2da348137a03e42548f39e7bb79"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-85-wght-normal.woff2",
+      "bytes": 19164,
+      "sha256": "9555ca3c3e95bdbf0d1cfa1a831d296176385f9ef9e4eb7943ed56ecacad1343"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-86-wght-normal.woff2",
+      "bytes": 19256,
+      "sha256": "0e6e03d20727710f0ad345aec3b5cabeb3b1b6a5f9fc2fa849586b65e8c725e0"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-87-wght-normal.woff2",
+      "bytes": 22160,
+      "sha256": "b95cee9ae53563a52cd5334d7d493c37bebd92e5b55766c6631837dcd6157179"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-88-wght-normal.woff2",
+      "bytes": 19776,
+      "sha256": "031476ff358dc72190bdaf3fdc78de6009ca6fccb9410cc93e92dd686102c796"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-89-wght-normal.woff2",
+      "bytes": 20248,
+      "sha256": "49ce40b325dc2be957cc079f2ab1a4c7f864d59a96381d50f1cc71e88c1580ea"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-9-wght-normal.woff2",
+      "bytes": 78196,
+      "sha256": "54b90fa517e383dab3fb341d4b57742605d62492232ea9a0b39bda77372da01e"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-90-wght-normal.woff2",
+      "bytes": 22120,
+      "sha256": "98e1708d126eec4f6aabad038cd7774341e738f8826a5e27f3c903b788442eaf"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-91-wght-normal.woff2",
+      "bytes": 21932,
+      "sha256": "e1fd8dda3c24bce06821ae3c2c689b3b4342e7de53d43d5141db3e5db9ff2391"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-92-wght-normal.woff2",
+      "bytes": 21048,
+      "sha256": "f8c808a6d9f73fb7ada3239f23a249f23e2b448797fce83592d48aecb75ff7ad"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-93-wght-normal.woff2",
+      "bytes": 19544,
+      "sha256": "814636ff75c8a68fa6dd317bcea34ea440a22d795cd78653f161caed3af275a3"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-94-wght-normal.woff2",
+      "bytes": 22116,
+      "sha256": "b4cdf020339037cc8a67e059752b5bb5fdb23ff0a67213631e4056d4e85bf2b3"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-95-wght-normal.woff2",
+      "bytes": 20296,
+      "sha256": "a5d77d839af33d7a6525369988d9eb7e681fa73de4d68adb04a5bd507ea3c824"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-96-wght-normal.woff2",
+      "bytes": 22124,
+      "sha256": "ccf139ce62b0e9aa0dc62ac5631d00119143bfb6947308e67f868ed66a9af47f"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-97-wght-normal.woff2",
+      "bytes": 19920,
+      "sha256": "bf6a8fd77c9286c9e4659e63f1ff99bc4122a931e3af28087759c560cef2de33"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-98-wght-normal.woff2",
+      "bytes": 20976,
+      "sha256": "606cdec94b2e48044579accc72c4fad8e35dcea1b2c0daa9c978563d2f9c7f68"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-99-wght-normal.woff2",
+      "bytes": 21592,
+      "sha256": "6e7ef59f4b5e50828a96d13dce0027cba640e40bfc34971f6f6b0b7050e7bcd3"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-cyrillic-wght-normal.woff2",
+      "bytes": 9916,
+      "sha256": "91e663eb94782da1c9737d270b75e781135a79ad582a04bbbdc443aa11cc9a93"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-latin-ext-wght-normal.woff2",
+      "bytes": 8172,
+      "sha256": "413b7b8ab51aacac486c73d9095881b724cbee415004c1b0807323fc79f6960e"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-latin-wght-normal.woff2",
+      "bytes": 24624,
+      "sha256": "b3f23a841571a12f26a2611c0a54503b29db4a861ed23070f97279dd0d8debba"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/files/noto-sans-jp-vietnamese-wght-normal.woff2",
+      "bytes": 9024,
+      "sha256": "577779334e2df09e505fd97caa6f3d1e7e30de9eed52ab1e95af7e74816d6aac"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-jp/index.css",
+      "bytes": 105215,
+      "sha256": "a363ae8ac50f96545aa0985eecf3f54b098a5442a71d77cc2d8b0c78ab602440"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/LICENSE",
+      "bytes": 4314,
+      "sha256": "18aabf190848725e2576eefb5c29ba06aac1029d02132252a7f312eac2e50cf3"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-0-wght-normal.woff2",
+      "bytes": 34708,
+      "sha256": "91aa276cc90e2b1a4d0a3f5a46e2f4004d6f42c6dfe2ed271643dbfd2e1cae3c"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-1-wght-normal.woff2",
+      "bytes": 56020,
+      "sha256": "10a4c7cc49065eaf78a3d94cf0955691b76b2f52858143bf4023c7da6a25ccae"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-10-wght-normal.woff2",
+      "bytes": 20280,
+      "sha256": "562bef4f4aa557553d60ff3a9d94180debb6d8730b81b4232f60fb0fff48ea33"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-100-wght-normal.woff2",
+      "bytes": 26300,
+      "sha256": "75b716ea45a402efa4bb7eb84afbea3c6e77c8c9bf55764a39eca7528014bd10"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-101-wght-normal.woff2",
+      "bytes": 26060,
+      "sha256": "42fdd16baa93a8678b35077efa2466e414369442344eb7e50272c9d39ab62dcd"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-102-wght-normal.woff2",
+      "bytes": 26336,
+      "sha256": "a1392a57c52e3f13f71d1f8881addb2bc46d24723d1f9644b9b19ad3dd40064a"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-103-wght-normal.woff2",
+      "bytes": 24540,
+      "sha256": "ba28061072aa52d90e4e59047002ca690096f05761dc8c39e25e391382940452"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-104-wght-normal.woff2",
+      "bytes": 29096,
+      "sha256": "00386be024448b786bec7250e6cdd4e4ca4dbce55ea81020f1deb9dcb46fd6a7"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-105-wght-normal.woff2",
+      "bytes": 25312,
+      "sha256": "77b99af17900815d9a6c187f4fdf842300191183f79b8c9133973a165534121c"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-106-wght-normal.woff2",
+      "bytes": 24736,
+      "sha256": "40f74eafa4ab5b031e8ea319799c2d5582b1c4a26a430035821ea94aab71320b"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-107-wght-normal.woff2",
+      "bytes": 18392,
+      "sha256": "0d27a2a224e4caae421ce9f3f7a28af5def8750d37b5b12cf6cf496dd60add3e"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-108-wght-normal.woff2",
+      "bytes": 19700,
+      "sha256": "46dfea3f360d34de0c6b543a17646608b7bef3beaef532747b39b27650fe29e9"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-109-wght-normal.woff2",
+      "bytes": 17912,
+      "sha256": "e1be5f30719497b3460457d611fa8645149930e0b1755e259b7238503d1a23cd"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-11-wght-normal.woff2",
+      "bytes": 19992,
+      "sha256": "058485e0c972ccbb1350a6612fa752a6626f89f5e8a48b5f173d544d44644678"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-110-wght-normal.woff2",
+      "bytes": 17464,
+      "sha256": "9a71279b4e52c6b3edff0b577f79c121b92a9e0134ab0221a1654940145a26af"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-111-wght-normal.woff2",
+      "bytes": 17392,
+      "sha256": "c098d730dbc3ed4266ce154084d915cf73f27d56d8cf1cff267231aaa6d12d42"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-112-wght-normal.woff2",
+      "bytes": 16360,
+      "sha256": "9d2429a42f2f25d96fe8c367af405b8853d98a9d97e7ca7073ea33b267363715"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-113-wght-normal.woff2",
+      "bytes": 16380,
+      "sha256": "e432f58c6b07476e1eb4edb9c55726aeb2fa361b5b494047f6670e92cee93cc5"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-114-wght-normal.woff2",
+      "bytes": 16096,
+      "sha256": "a181067ee87266ad19b00287f7e2dbeac8d3c55a8581a95d8aa33b953bec71bc"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-115-wght-normal.woff2",
+      "bytes": 16204,
+      "sha256": "8d152cfefe1ebc859d46e6d6020af7e4b712974ae07bdb143c1b4f9e9c57ac9f"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-116-wght-normal.woff2",
+      "bytes": 16116,
+      "sha256": "554faa6e9030be693d0663e14170d38125f2dc47ab11eed86ab2cb3b8347be1a"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-117-wght-normal.woff2",
+      "bytes": 14296,
+      "sha256": "d602fe02018943163f91e7418a82c71b6fbb37882d4089fbdb543534b4fb8c2e"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-118-wght-normal.woff2",
+      "bytes": 14564,
+      "sha256": "099e7ffea8d6d95de481f078370d72c22d4cd225607bd9f4acd9bf682424ef40"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-119-wght-normal.woff2",
+      "bytes": 16568,
+      "sha256": "18e5aa97a223c7b5f62403bb20bffec9ebd2097a83fbaad5ec356eb563c89598"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-12-wght-normal.woff2",
+      "bytes": 22572,
+      "sha256": "d1f61454a6542a100e5da343908a4a97bfcefa4eb7b4f1d3a0d424ccddae1ec8"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-13-wght-normal.woff2",
+      "bytes": 22452,
+      "sha256": "f0ce22495d9d09da6cd8e5781bd0468117a63c8d8325f46dad2432f74695d5cd"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-14-wght-normal.woff2",
+      "bytes": 21932,
+      "sha256": "a6a04edd5d80b8a80e19c7426f6ebbc703b212dcaeb66506f8f3e74fd6ccd3d9"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-15-wght-normal.woff2",
+      "bytes": 22596,
+      "sha256": "7e0af82b79aabc25814d54c3a8785218768262649a43d33fb6ffeee5f718ab78"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-16-wght-normal.woff2",
+      "bytes": 21420,
+      "sha256": "4318300fb26af0bd958f84197cf817149d09af7ed53848897d86c7709643e196"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-17-wght-normal.woff2",
+      "bytes": 23408,
+      "sha256": "9043ae7e7aee92e1ebecd646a9db4716350f025f22bfff55e2d1aa6281599369"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-18-wght-normal.woff2",
+      "bytes": 21564,
+      "sha256": "1a6c6fd22ae04d76c2fecca37e955a4bff5e6cf984e737ff6773fe0e04adb5db"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-19-wght-normal.woff2",
+      "bytes": 24932,
+      "sha256": "da54aa4e260c3cd81ff1b44fc9af08d79dfa51723fd242d7d2008c2b177f766a"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-2-wght-normal.woff2",
+      "bytes": 35768,
+      "sha256": "d141c4cae5604c6fa073a2ceb2dbd7e6058392fd7d997466d43b9df9d60e9bea"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-20-wght-normal.woff2",
+      "bytes": 25772,
+      "sha256": "9bb66ead8a0b281f1d4f6d3ce9c5c8bbe9d76cabf9646213c560e351aafd4071"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-21-wght-normal.woff2",
+      "bytes": 22004,
+      "sha256": "25340e23c990b0d026b08fdee6e4c9d7d1c0c98989a68f519f7794a9cadf890c"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-22-wght-normal.woff2",
+      "bytes": 23380,
+      "sha256": "b280302e970c4cb6bcabdb2dada1d6d8512cea821fb339b0dd388048c1043f5b"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-23-wght-normal.woff2",
+      "bytes": 23920,
+      "sha256": "2d00400319fa4e4a38d286c0427e23a9f058244da134af4608c09ab7aac2d9ef"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-24-wght-normal.woff2",
+      "bytes": 25372,
+      "sha256": "6d9c5bcd8853a3c2c271e1de49ed50ca40931f4caca002ce06942e68f5c422f0"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-25-wght-normal.woff2",
+      "bytes": 19672,
+      "sha256": "cebdef12870a7f51364375872a94fbf513df518cfa53b8f60d316030b4b174b8"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-26-wght-normal.woff2",
+      "bytes": 25412,
+      "sha256": "8e25fc2ff893012ad4c11f28e4580e6f05982b753fc0147d963b098ff043bd01"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-27-wght-normal.woff2",
+      "bytes": 24308,
+      "sha256": "7a2e5a857cecfd865efbc98c1ed990b37feda47b7b5712a3d2457974a5e9590e"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-28-wght-normal.woff2",
+      "bytes": 21788,
+      "sha256": "4dd132bfc5d812bf615ea51e4fd1a40881b0f9e35df42d9a689cb235b102d659"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-29-wght-normal.woff2",
+      "bytes": 22992,
+      "sha256": "886e3d96ac2210d7037cbe4a1add2664e35b10534a48e7cc11b9b5ef8c8c56e9"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-3-wght-normal.woff2",
+      "bytes": 24668,
+      "sha256": "e192c11911121d5765478da4f949b97b3186d9db9ec73e2f2331763352c36047"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-30-wght-normal.woff2",
+      "bytes": 23356,
+      "sha256": "21627d29241595cc9aa5d2ff9af1a89c8e9b46fd7cec7226fca029ef2c3a77a0"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-31-wght-normal.woff2",
+      "bytes": 23436,
+      "sha256": "c5c0f181c992642b9dbd8f4a0933387390c53db8205ca3b793a114ba35d04b87"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-32-wght-normal.woff2",
+      "bytes": 26184,
+      "sha256": "e9208c7e17742428baaeadb229da09043ccf4339c2b3b74b474513ace7900e07"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-33-wght-normal.woff2",
+      "bytes": 24960,
+      "sha256": "2edf30aab177c3866ffcce22ff437da2f1f2a550565627fe7a4047d35660a226"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-34-wght-normal.woff2",
+      "bytes": 21384,
+      "sha256": "b16bdb65765f0a5be535ae3191835bf92c79281c5edfbcaa547127d3e343ce04"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-35-wght-normal.woff2",
+      "bytes": 21224,
+      "sha256": "2912380dfd7bc04dd0d77a80407961eb9df37f04da53c092ad8119ea8c4a78a6"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-36-wght-normal.woff2",
+      "bytes": 21164,
+      "sha256": "97e25fc68412ffb6d66e7a91d4f6ab1e1fdab6cbd51cce1bc4a740d0eaebe4bd"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-37-wght-normal.woff2",
+      "bytes": 21100,
+      "sha256": "319379894f6a04c3eff76245419a6e2f4cd6cda0ff014d03b16a06d91511b498"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-38-wght-normal.woff2",
+      "bytes": 16496,
+      "sha256": "57a5b026ac57608831d8152db35c18f8a632918c44061b20124df6fa91809218"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-39-wght-normal.woff2",
+      "bytes": 21192,
+      "sha256": "2ef1384fc3ea74e39bcef4f7e975030e26e078ed5a694ab43e244070acada3cb"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-4-wght-normal.woff2",
+      "bytes": 23104,
+      "sha256": "89a9d9b241b6e5e1663661fc37f3af8c4091c09525caf3ac7aec2a578640cbdc"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-40-wght-normal.woff2",
+      "bytes": 20768,
+      "sha256": "43aeb94b27c5ade036be9553777d4a47c2c1e3f44b7789b23282609d621d55d6"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-41-wght-normal.woff2",
+      "bytes": 17984,
+      "sha256": "88da9ec72f051b28c2dfec8ae3554093637ab4f5da64a48d621000b26fc0de5c"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-42-wght-normal.woff2",
+      "bytes": 20020,
+      "sha256": "237118f3c6ba41b827b32a61dc7887fa9d44338534dd2c68affc91a476d27094"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-43-wght-normal.woff2",
+      "bytes": 21292,
+      "sha256": "4790a1da4ef215b289d36745414c82ed4e9727c4560030a55a889dbea617a32f"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-44-wght-normal.woff2",
+      "bytes": 18300,
+      "sha256": "aa5d6865fa63aae6f496c76c28221a4f7b10f45389cac2a8d1535bea7cec089c"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-45-wght-normal.woff2",
+      "bytes": 19472,
+      "sha256": "199bf26682ac8c3bde3ebd8beb45b6a2b4402e679bc2008ea9d4b9f4213c1bcc"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-46-wght-normal.woff2",
+      "bytes": 20792,
+      "sha256": "f26c4f0c361f03094a7b5d55747873e2474c65d36a7ffc3383d86ca9c3328b18"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-47-wght-normal.woff2",
+      "bytes": 22004,
+      "sha256": "443406f979e49cdc2bd60f5fc77e635a835ebbccc8e976346624e6ed2f1f32f9"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-48-wght-normal.woff2",
+      "bytes": 21248,
+      "sha256": "64007b2be6df970972a0b7c4574a2dd959afb65f858a2cee308be1e0a7d1ec97"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-49-wght-normal.woff2",
+      "bytes": 22752,
+      "sha256": "f9064e2791af6e50738de7889591c4ed543dbaf28a68389f5e7f35c62524a8e2"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-5-wght-normal.woff2",
+      "bytes": 20664,
+      "sha256": "bfb61f5704c50cfb4acce0597a566e77b4c2b9cca51536c40998addde6c0084e"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-50-wght-normal.woff2",
+      "bytes": 21316,
+      "sha256": "84258d7398d09d1bbdcd235f599cf103efb3850f993cd0d51f7d8c98a1c01c85"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-51-wght-normal.woff2",
+      "bytes": 19576,
+      "sha256": "a9eee4ca3df5f8b2d95a829d534bbd215391a5bf7fcc74beb975cc0d91c4333c"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-52-wght-normal.woff2",
+      "bytes": 22072,
+      "sha256": "bf46a73423af3e90d9a3c98dd739ad0390b992241fff9770db316bcd5b5a0ce4"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-53-wght-normal.woff2",
+      "bytes": 20984,
+      "sha256": "aed6a1a55810a8ebdef01a3e0d9080add23a8b1d9542c9caab1d7245ae07e316"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-54-wght-normal.woff2",
+      "bytes": 20876,
+      "sha256": "e005a153e14c3cbee35946ab1c04d38027201599fa9792cfb537f730a2765f1c"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-55-wght-normal.woff2",
+      "bytes": 20504,
+      "sha256": "06257a3de86a35670c0b16f1c4a063805477fc632be3e050ce0a606ac1b4a8db"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-56-wght-normal.woff2",
+      "bytes": 21252,
+      "sha256": "827a99438e3082a852d08b2aeec5c0d1ac9d3ba4e0ad4d46c51a191b379ff4e1"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-57-wght-normal.woff2",
+      "bytes": 21116,
+      "sha256": "da955ad6276b6a85ba46cf8cbf244dc079c79d13c5fceddf4309618c7380a51f"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-58-wght-normal.woff2",
+      "bytes": 21904,
+      "sha256": "b7f6f9483f1dafe7f14bc3c68af40b2f4f7b1d963a587aea2eebf42f961e9de0"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-59-wght-normal.woff2",
+      "bytes": 25076,
+      "sha256": "bc77d2fe7bc7644bcb9632e5bb71a387fb8f3289367eb9a51c33348bcb3f133d"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-6-wght-normal.woff2",
+      "bytes": 20420,
+      "sha256": "f056efc8518d4a9c6261be4b1adbf3bf19f6d3a642c32e3545d3a5e9ea263507"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-60-wght-normal.woff2",
+      "bytes": 24340,
+      "sha256": "94e4aba73af7a43019551796c67a6b3f60e5da03413288236a9d4b7ad983d1d2"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-61-wght-normal.woff2",
+      "bytes": 23672,
+      "sha256": "3bbbd150a9d00c08a093a354adb8060b0201a4c5ccf6577700c7ab40e0edf1c0"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-62-wght-normal.woff2",
+      "bytes": 21788,
+      "sha256": "3588ff46b0defe775f0f348ef84c2838d88906140455304dc247c16083229013"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-63-wght-normal.woff2",
+      "bytes": 20896,
+      "sha256": "964bd2faa27132a7a26a28eeeb912b58bae9017422637a643040ed15d34b08c0"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-64-wght-normal.woff2",
+      "bytes": 18384,
+      "sha256": "a54d82ae227a38509fc903198f74e278a9b389fe6c9e7533d02bc5f9aa3dfba8"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-65-wght-normal.woff2",
+      "bytes": 64796,
+      "sha256": "84c8d4810d7722e29e91cdeb6c78e71ca1928a1be4f419feb37b43fe8103440b"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-66-wght-normal.woff2",
+      "bytes": 55880,
+      "sha256": "3ea2cac8c3d7b8f57a898511b050f5dd9a6c14938e149ef7a8692f78f28048bf"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-67-wght-normal.woff2",
+      "bytes": 48192,
+      "sha256": "1acfbc603177c98f692a04cc03e669c29af45cf401f2109ccca8e8bbc57e58cf"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-68-wght-normal.woff2",
+      "bytes": 51696,
+      "sha256": "630a119c5ed8bb76c43371b20e1cefd82863727a7bba3e3f53e5d7055f915ed6"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-69-wght-normal.woff2",
+      "bytes": 48236,
+      "sha256": "5587fd9193a24f22e9266789c950ed2eff16c641560d5f3c42257d2167b57985"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-7-wght-normal.woff2",
+      "bytes": 20856,
+      "sha256": "c0aa2daa7efe28430628439d1f927d698fd9b98fce4ce8068a7251e34e75237e"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-70-wght-normal.woff2",
+      "bytes": 47984,
+      "sha256": "bb63ef23f89e85edf50db0056700089f79f0068e77c4e43859613df4daf5c558"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-71-wght-normal.woff2",
+      "bytes": 57164,
+      "sha256": "023ee46bad2b51b02413090070af160b7e1f6a12bf2bcaed9888298bd5465bbc"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-72-wght-normal.woff2",
+      "bytes": 45580,
+      "sha256": "ed7c93bdb8040c438b481bf5536e5f1fc6d630205b2c3ca2d05dc4e8b6cbd9a6"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-73-wght-normal.woff2",
+      "bytes": 50272,
+      "sha256": "2b3b3bf563e3c8add1a9da14ba9132ca030d742b5bf0f557bad774974e7fe869"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-74-wght-normal.woff2",
+      "bytes": 54260,
+      "sha256": "e9fb4398da6c2a84c47d7112c368cc41028a51321a1474f9a3f9c66eed0064d9"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-75-wght-normal.woff2",
+      "bytes": 56660,
+      "sha256": "e4317b377de03f06c1dc7433c938254f6c27c42e408703711c216259c45052e6"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-76-wght-normal.woff2",
+      "bytes": 48420,
+      "sha256": "e6a952c208a5c5096aa65cce48a9f0f014a777fcc1804aefe47bc642da313bf8"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-77-wght-normal.woff2",
+      "bytes": 52860,
+      "sha256": "9ae8fd2772d7f4a5696ad7ef3d65bb61a1283bb3d9a11b0272822de1acb24152"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-78-wght-normal.woff2",
+      "bytes": 48300,
+      "sha256": "d0ee3df1144c38df3747d3c1b1cae12cc8eb9831d1289d6fea1d70ebdb3b4866"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-79-wght-normal.woff2",
+      "bytes": 60660,
+      "sha256": "7712cca201e92ae6231957e68d792e05942a4a9ade9c2cad7ece72c994184621"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-8-wght-normal.woff2",
+      "bytes": 19580,
+      "sha256": "234189f7c6a13e5431ec16547a35eb47acd71d927746bf1bd34dbeac3e36c2fe"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-80-wght-normal.woff2",
+      "bytes": 50796,
+      "sha256": "835eeaa05c54bf9cc44ba80a13ab80b5a744216874b282f55073f1e5245e0f51"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-81-wght-normal.woff2",
+      "bytes": 47888,
+      "sha256": "889c6ad4919a6fd9b76100280c156dfd11d0df920fef897442dd54208ddb1e4b"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-82-wght-normal.woff2",
+      "bytes": 50768,
+      "sha256": "263774ad3def3e73b618d39792f9bc1ec49bfec476febcb32c450fda33e561da"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-83-wght-normal.woff2",
+      "bytes": 41500,
+      "sha256": "616b08ede9949cf216043aad6aedc237ae474bd9a716f1c90a7847d1f85d209d"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-84-wght-normal.woff2",
+      "bytes": 54324,
+      "sha256": "5464b5ea691f67f5fb47a397c3dc594eca550e92a41b5949fc22bc818a453e9e"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-85-wght-normal.woff2",
+      "bytes": 52412,
+      "sha256": "a2d7b856c06f9f0dc5e037426efed0f7d7475c2e44eef0871152d0414685189d"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-86-wght-normal.woff2",
+      "bytes": 51472,
+      "sha256": "f62d69028625acc5a1c0ccca24734b0f3f05a381e0fea992e9d15174300a705d"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-87-wght-normal.woff2",
+      "bytes": 44752,
+      "sha256": "d77c4521e11e3638bb0ac5260dd5dcad1eca3bd3dfe7f507ab56cd444c8a919c"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-88-wght-normal.woff2",
+      "bytes": 46292,
+      "sha256": "60577355f788c18e83721a248378c4dc2a194dcdf9723f6466fff38c05d48045"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-89-wght-normal.woff2",
+      "bytes": 45320,
+      "sha256": "6193f754c6e020b33e3b53710b917a595d4445d9b8b50cadd9a4fd88f7f07b3c"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-9-wght-normal.woff2",
+      "bytes": 22196,
+      "sha256": "92d216b5c91ae5bdf7abd62cdb2e01fc825976da70c1f10275b750c2b75760a9"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-90-wght-normal.woff2",
+      "bytes": 41768,
+      "sha256": "c127e770573e3f240dcb3bf4448e2ee1763926875b7369a4243e0bfbc0ed26aa"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-91-wght-normal.woff2",
+      "bytes": 45240,
+      "sha256": "937b565bc345c6adb8a87234b0b8a54d414c891e3c48a09c0f1daf67f16487ce"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-92-wght-normal.woff2",
+      "bytes": 42492,
+      "sha256": "3fa3bb4676169eb81dd1cb9a5f5fe8023c1764b5f96c04d60735cc2075c8002e"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-93-wght-normal.woff2",
+      "bytes": 28936,
+      "sha256": "ee4e09ca8eed2c6104556ac196d930942a84f120b9a63a396197ffd465bdaf95"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-94-wght-normal.woff2",
+      "bytes": 19256,
+      "sha256": "2346031bda22a84fad4dbdb7c3cfa5e5c6e3527d6f7a907e3eb8600f4485f6b2"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-95-wght-normal.woff2",
+      "bytes": 53704,
+      "sha256": "c6b6b101cc6e1dd5de4a9f0957b60a3ecb53ac441e218a883f13bb010bfc4ed1"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-96-wght-normal.woff2",
+      "bytes": 21124,
+      "sha256": "1471d3a42dc1116312c4a8f1337e72d1df056795fd528ebb1e2ec25cdaac4730"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-97-wght-normal.woff2",
+      "bytes": 14032,
+      "sha256": "3e772734414c51dd5d901c80c8370256546a12370035409289e8cc6953fe770e"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-98-wght-normal.woff2",
+      "bytes": 12196,
+      "sha256": "cc4ea982856185c8a23b1bd32c7fd508a382cd844d61be143630e260d75cf44c"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-99-wght-normal.woff2",
+      "bytes": 16924,
+      "sha256": "0a1957b6479b991b28e7d13e20651813836772029bc9b2be5c7f872938f8a75d"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-cyrillic-wght-normal.woff2",
+      "bytes": 9896,
+      "sha256": "5790c8b257e580d2147e0c92acba849f362217423c792613cb982afbe8746144"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-latin-ext-wght-normal.woff2",
+      "bytes": 8308,
+      "sha256": "602c3ac6954b05484518f81083b332384ba1e72b9bca349d1d4eccd692c8e693"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-latin-wght-normal.woff2",
+      "bytes": 25880,
+      "sha256": "6ecf7205a09aea30481edc34156d1beba7be11f72d03e80bdb6bbf592594ba15"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/files/noto-sans-kr-vietnamese-wght-normal.woff2",
+      "bytes": 9040,
+      "sha256": "392c6900582a57497a2c91806bd0898767585af14accb0256ca9bf78b5f356d1"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-kr/index.css",
+      "bytes": 87834,
+      "sha256": "3f7797a091243f608b2ab1c3e7ce51a47defe5b8913220584287a913c468703d"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/LICENSE",
+      "bytes": 4314,
+      "sha256": "18aabf190848725e2576eefb5c29ba06aac1029d02132252a7f312eac2e50cf3"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-100-wght-normal.woff2",
+      "bytes": 64376,
+      "sha256": "2c5ddf9cdfad73afb5235e06bc8ed3b5c627849200d673978148700c78f84160"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-101-wght-normal.woff2",
+      "bytes": 58028,
+      "sha256": "a33308bf652e64ac2884bfe830996e933322b939b915bb823fd47383580664ad"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-102-wght-normal.woff2",
+      "bytes": 60516,
+      "sha256": "4ea85e144cb385ce086b21b307730d3fdb70a587aaf350b12d0c4c2f13e66d27"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-103-wght-normal.woff2",
+      "bytes": 63732,
+      "sha256": "1bfdb1f001006c62434577b60064c3ec0562e4a68191acbc7feeba4b303bf095"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-104-wght-normal.woff2",
+      "bytes": 61404,
+      "sha256": "1e716b78655e396075808be52a9e749df1b6b5d17bd0ccedc6dcb89586903737"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-105-wght-normal.woff2",
+      "bytes": 61612,
+      "sha256": "ade910a27a4bd65baed59a8a86a3a6a80f6083daa7123bb9ff32da15e56fda9d"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-106-wght-normal.woff2",
+      "bytes": 62444,
+      "sha256": "d31c838eb0e43043109bd6ddc23c295c340fc50f9a2f2381076ae8c0fa7f980b"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-107-wght-normal.woff2",
+      "bytes": 60828,
+      "sha256": "d8d9b5fd2b266fdf3f6855444e7769e54f39806e48994e7fe5e0c4ace9553c81"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-108-wght-normal.woff2",
+      "bytes": 64340,
+      "sha256": "12fcc1175cb6370acb056743f4fea7fdde85b6376ada2f15dfbab59f02b45988"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-109-wght-normal.woff2",
+      "bytes": 60208,
+      "sha256": "85ebc9985c665dd55346ebc78b93f8d8ef6ff972d78afc288b75d697a242d780"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-110-wght-normal.woff2",
+      "bytes": 61188,
+      "sha256": "51785f4a4d2a011d877052cab1bc4c36cabcc4e186ed0176214061c174b7f024"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-111-wght-normal.woff2",
+      "bytes": 62400,
+      "sha256": "aaa67a70f5e8b351c558e32345093fdfd86f089726b3b86d84b58de6a2475104"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-112-wght-normal.woff2",
+      "bytes": 57460,
+      "sha256": "34e76675ceffd89824fb130d7649dc92df9e57843a73b9996d405baa2ff9ecff"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-113-wght-normal.woff2",
+      "bytes": 58428,
+      "sha256": "40290d98d5c121bdbb1909e39c9c0242eae3a5a88f1bbe302857e525b90056df"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-114-wght-normal.woff2",
+      "bytes": 57740,
+      "sha256": "c49b2eb658a0c2d76de9a279945de30bf32acd8fdd6d56cf84aea9c6b14aacae"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-115-wght-normal.woff2",
+      "bytes": 56264,
+      "sha256": "6c0cda055b31066fb60058ac30ede37f6f9ca02265c2e1a84aee81175f567fa8"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-116-wght-normal.woff2",
+      "bytes": 52796,
+      "sha256": "002e502515bee8b9efa1b17abf7e52b51d4cfa20538ae2b2bd82ac52e1153f5e"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-117-wght-normal.woff2",
+      "bytes": 52228,
+      "sha256": "3d7ced7101c03dfa9bf0e60460a1b91fc6f1166fb33f718506e8110bb12e74a7"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-118-wght-normal.woff2",
+      "bytes": 45992,
+      "sha256": "f26330ce4056382832c0f2a0d7f411e0b4140fc87937e8865d91664410cfb98c"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-119-wght-normal.woff2",
+      "bytes": 76324,
+      "sha256": "09b9fa5a9521fbeccb8267a5abe7443c83cbe25b32eb15b00de316d913235525"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-21-wght-normal.woff2",
+      "bytes": 11276,
+      "sha256": "0c5afc8752b151a444ccb3b21d740cc8e429347ea52bd4cf9d22b73937624bbf"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-22-wght-normal.woff2",
+      "bytes": 65220,
+      "sha256": "b15b23e18f7b765bd08d12d13210c0af8d32bee34712bc3152d0b386d043ec04"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-23-wght-normal.woff2",
+      "bytes": 56700,
+      "sha256": "a8f6664d83439cd5d329e9b35a54fb4d9d3786e80d3eaebbaeac24e3acf950fc"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-24-wght-normal.woff2",
+      "bytes": 62552,
+      "sha256": "fc59757db66129052cd8e4248045f92f8273b37f719be2a058a55859de190a0e"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-25-wght-normal.woff2",
+      "bytes": 58224,
+      "sha256": "074e6162a8ba4f9cf25881da25ce522bb949c1e2516142746daf85471bc48a9c"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-26-wght-normal.woff2",
+      "bytes": 50744,
+      "sha256": "68074245ba1ea9745cad9cf3780b69c9def3568891296e44d60e070e45df7b7a"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-27-wght-normal.woff2",
+      "bytes": 47324,
+      "sha256": "4e0dafaa26d924f5612a138a34a817aa06b8f72bad9798fe64d221fb13001d31"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-28-wght-normal.woff2",
+      "bytes": 50016,
+      "sha256": "31bb7facf7a62ee189026f7ff725b9c4639c712762036394c2996db140549746"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-29-wght-normal.woff2",
+      "bytes": 53848,
+      "sha256": "67d137f738bc8294a0365f60661e31b33a6e534d56d7e5ed6982d5e6ffa5663c"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-30-wght-normal.woff2",
+      "bytes": 54416,
+      "sha256": "12acd771479c93c76f064a81447266c349d6a33d2f1893d5413c6303b1156fef"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-31-wght-normal.woff2",
+      "bytes": 47084,
+      "sha256": "def5793483c7abc922de654bc16262646c9ae263819e663990b52fd56a3d5d69"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-32-wght-normal.woff2",
+      "bytes": 52368,
+      "sha256": "2d884d1cfd97c6f72518a2d690573e4130b0b707423f25963d7cc975388adf3e"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-33-wght-normal.woff2",
+      "bytes": 47332,
+      "sha256": "02fd273486d8e0c876b3b5d2c3c131b9ce85058196ee3ed77c7d38a7a10e139c"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-34-wght-normal.woff2",
+      "bytes": 46748,
+      "sha256": "13a18e443a4bf6557e252a63061914ce19c4be018c9b16eaf5c75842ee88baf5"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-35-wght-normal.woff2",
+      "bytes": 50464,
+      "sha256": "68413e3f3e5b912efd25702281aae9acb37c9920bb7bb941404506ab520add49"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-36-wght-normal.woff2",
+      "bytes": 41692,
+      "sha256": "21b841e271833161fe5f70a2052399e79faac029667abdcdffe81f260f2ce6b5"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-37-wght-normal.woff2",
+      "bytes": 53356,
+      "sha256": "bcbdf5fd7899c7ed192a0c89de9c6c92477be74b8c2343e74914359bfd32a10f"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-38-wght-normal.woff2",
+      "bytes": 54424,
+      "sha256": "ca375e4a6ecc230333656ad11081b26e6b8f3240f4160e22f75150d4fdddcc9f"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-39-wght-normal.woff2",
+      "bytes": 51616,
+      "sha256": "e73a947fa1fb1a7385e9d654fa0fe7dd8a2241e9b73282f67941c650c94de326"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-4-wght-normal.woff2",
+      "bytes": 3764,
+      "sha256": "29634170d5eb07f460a9eb1b2d0ef126ad0b5ef705e4c25191fd5794dc930d4d"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-40-wght-normal.woff2",
+      "bytes": 46432,
+      "sha256": "2f186187cfd9a546d199aac41fbaed1241a47a7d5aad1804f98127506af80340"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-41-wght-normal.woff2",
+      "bytes": 36284,
+      "sha256": "7e2a21f95e969165ff32e2fdab8422b489d2c7b0f899f69bfc83d71872cde2af"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-42-wght-normal.woff2",
+      "bytes": 45432,
+      "sha256": "c53279f786dde3590baf0343d080fad8c7bd976e9dccecd2adea893cfad2f99a"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-43-wght-normal.woff2",
+      "bytes": 46488,
+      "sha256": "a98ffa0839e353eb7e768084e27892596616f6a3d8bb65c94202898bccb1fd68"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-44-wght-normal.woff2",
+      "bytes": 54096,
+      "sha256": "aa1a541dfacfcad0c66fb7f9dd4f9c12ce729d98311336c634702d066aabbbc2"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-45-wght-normal.woff2",
+      "bytes": 67436,
+      "sha256": "ea12aaa5635e53eaf7429500be57e9e8a6030e0906f985426412a1303761f77f"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-46-wght-normal.woff2",
+      "bytes": 57520,
+      "sha256": "d4a75aa10eb4487dcd94ff2009ef0f185d35f0e3264fa87532887c5c1517c816"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-47-wght-normal.woff2",
+      "bytes": 55972,
+      "sha256": "d5c48bd3b5502918adf253c96909f27be4eda7653fc0254a6564557b516cb2e1"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-48-wght-normal.woff2",
+      "bytes": 50616,
+      "sha256": "c4f53f8b05fa6350ac20f8a12b550f9634ed31b084dc50b1263f2080e392b9f7"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-49-wght-normal.woff2",
+      "bytes": 52768,
+      "sha256": "2418a76f14f6299b160af41cd283ed529b0030e2448b2ec11895ea5009561e25"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-5-wght-normal.woff2",
+      "bytes": 20044,
+      "sha256": "08f7b17fb6a88382277dfa1b6969f1f0b73a1f87819713849bb9e1ff6017088e"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-50-wght-normal.woff2",
+      "bytes": 45724,
+      "sha256": "050cbf869048801588356d05f1145c601ddb9063a9e9fd241bbd0997a5ca263f"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-51-wght-normal.woff2",
+      "bytes": 41476,
+      "sha256": "48810df68807cb9a06052daa52495183575373dc1f3294cce7739a6f37ff25cf"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-52-wght-normal.woff2",
+      "bytes": 51772,
+      "sha256": "bf40713c12d0ae841b4cbe9d487724e4ee780fdb84844a96ba8ebae6b79a3191"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-53-wght-normal.woff2",
+      "bytes": 43284,
+      "sha256": "13b6821eb6534f1ac72a4bab506de7012bec7fe0b9bb0a73733d5c798dd45e29"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-54-wght-normal.woff2",
+      "bytes": 51816,
+      "sha256": "db60ee4c755151c036004e39bde39fa9676c6a9d1753d9842ae1a7b2e5899b83"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-55-wght-normal.woff2",
+      "bytes": 47948,
+      "sha256": "70105493871b782981352a0cf696487afc098a69a4708d87a7931607fe15a128"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-56-wght-normal.woff2",
+      "bytes": 53332,
+      "sha256": "cc5fe9a6dedd91e7b95482713b12c84d99a04f90d5124e50db3efa9f2450923f"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-57-wght-normal.woff2",
+      "bytes": 55348,
+      "sha256": "3a4bddf6442271be898390e29e344183f5f10a97eefa04595c9537f535f34927"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-58-wght-normal.woff2",
+      "bytes": 57468,
+      "sha256": "b4a952b513ca0e1b594a856e5398d1e40d69b0bf220825210955fde747faa8d0"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-59-wght-normal.woff2",
+      "bytes": 47504,
+      "sha256": "0557109d55c77ff9c9b5c9732d732c5328bd0b61038cffe611d9d62b26ded420"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-6-wght-normal.woff2",
+      "bytes": 11388,
+      "sha256": "675ff09731b49aeff9031c6d8edb3d54766aec64e4c6c699be5766729e4dad98"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-60-wght-normal.woff2",
+      "bytes": 41300,
+      "sha256": "105d09095364787b4eef08ecd4faa975d66ad3ce2be43bb968dd37b9285e6667"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-61-wght-normal.woff2",
+      "bytes": 45096,
+      "sha256": "21c21d2375925f742573edc50e3bca85a63350bf1d5d566d2d762f8ce2b259d9"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-62-wght-normal.woff2",
+      "bytes": 58956,
+      "sha256": "d532c89a0da063c68ce871a7f85fa75448efc3089335e012f107d80618512fd4"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-63-wght-normal.woff2",
+      "bytes": 49052,
+      "sha256": "0897654d316342cdf37bb3d16fcf1a51fdcc38fcf1fb39880b5d3f17e87bf7de"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-64-wght-normal.woff2",
+      "bytes": 41408,
+      "sha256": "d490960a491521936b84a4be078a9570444960a2dc73c584b802d2c9c8fba1c1"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-65-wght-normal.woff2",
+      "bytes": 41392,
+      "sha256": "086958b9f441a2ba9fca76e9ac4924bc4acb60559bd5620d348c707ff154ee83"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-66-wght-normal.woff2",
+      "bytes": 52620,
+      "sha256": "50c8a455f282618211dacd6a0a30c1dee510d6d46eea9be79937b24e69cb0353"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-67-wght-normal.woff2",
+      "bytes": 52464,
+      "sha256": "54fc8c9eca1c929480b2c090907dfd9d42875cec49989b0737af2b6a60097f29"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-68-wght-normal.woff2",
+      "bytes": 41380,
+      "sha256": "3ed406ceb43b6f73a6a42ad9e8b2a9aab96fd6603bab5b73a908ca53f0d354a8"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-69-wght-normal.woff2",
+      "bytes": 55520,
+      "sha256": "c7d1f5b0f95f358dee4cf9e76eda5c0465eb9d0f4e21a13ef39d0cf8761e5b9d"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-70-wght-normal.woff2",
+      "bytes": 42080,
+      "sha256": "8474823a5264bfdee208fd16e2e5f3fe689e8eb18941446678426dc5f1264d19"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-71-wght-normal.woff2",
+      "bytes": 47768,
+      "sha256": "734da1dcc260ca6cc29c9e42078125ae8e4583fbc1f7cc76d82572a73767f04d"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-72-wght-normal.woff2",
+      "bytes": 46916,
+      "sha256": "71d3da5b2d0e05b8899e271aaa49982fa73a589168be26a8350ff6f79f20bfd7"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-73-wght-normal.woff2",
+      "bytes": 39096,
+      "sha256": "92f8b99dc1a79089d18b1684447e31ef62abf48de736555cf5840b781aeb9d56"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-74-wght-normal.woff2",
+      "bytes": 56260,
+      "sha256": "5c8faf77fe0277b9e59904396fdf3fe24088bcb2decfc5729895b279c53754f6"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-75-wght-normal.woff2",
+      "bytes": 43824,
+      "sha256": "216c1c94ee016db46f8d1dc5c51f402215dbf9013fbf9f60f3db3901f9a3b035"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-76-wght-normal.woff2",
+      "bytes": 48240,
+      "sha256": "8a31272bf31f9340747866ad1a59ff6073bf92fe802e2ba5a531f6a8aac2a42b"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-77-wght-normal.woff2",
+      "bytes": 36664,
+      "sha256": "bc249f82f40ec61d6ec096c748603fdb4e946adaf659392b06c6810169e81513"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-78-wght-normal.woff2",
+      "bytes": 48916,
+      "sha256": "26210c38ccee9b53194481bed1dfc1aa4f74810d5672b2e7ed6a2e44b169835d"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-79-wght-normal.woff2",
+      "bytes": 41064,
+      "sha256": "db79df334235f3d72cc0a7e625bfee1c3d6a76104af15e0814c4926ceee6188e"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-80-wght-normal.woff2",
+      "bytes": 32448,
+      "sha256": "c9ce6e0654379a2dd291a6f29323ff2d7f06156389ffb3e4d087a9d211887a6b"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-81-wght-normal.woff2",
+      "bytes": 47504,
+      "sha256": "9958d614924fa54de4f661febd02c1de787ef640d58970e4d928e1ecd7c17990"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-82-wght-normal.woff2",
+      "bytes": 46008,
+      "sha256": "2129264ef35c203e3a2c2bc16abc437c110c57006d108ff107ad775dc7ea1e39"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-83-wght-normal.woff2",
+      "bytes": 43356,
+      "sha256": "24a037cbb07cb4de1f92993a9ceda16ba4483f1d63f6f529ea26ae44f01243fd"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-84-wght-normal.woff2",
+      "bytes": 32516,
+      "sha256": "e1b9b9aee81a74fc4ec19e1709c64a0042d9d898a2f00f6c3b2012564b6a4783"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-85-wght-normal.woff2",
+      "bytes": 26768,
+      "sha256": "cce97c39b9304c87e55ed84d511d479afd3343b91c04b3ac7bdc5beb9ecf709d"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-86-wght-normal.woff2",
+      "bytes": 33428,
+      "sha256": "55fd1a42ab8ace744691b59c535499ad22b22c7c98b1d69a22fe101a2cd9b0e9"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-87-wght-normal.woff2",
+      "bytes": 7956,
+      "sha256": "40292a14f8f52accb05252b7ec7c68e00f35781d2a726223bec1685eee6312b5"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-88-wght-normal.woff2",
+      "bytes": 7228,
+      "sha256": "008f38db74bc1c346ba8f4d6065dd41d0fe33a4ed2f9909cb880b81c5a3f9334"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-89-wght-normal.woff2",
+      "bytes": 10792,
+      "sha256": "74a75243aa93eb61367a28d217ce82b76c6cf9e86d0f23fd96708bfd91b68f46"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-90-wght-normal.woff2",
+      "bytes": 9224,
+      "sha256": "80d51f95afbebcbed0cc53985fbce43eec3a37c8ec88b08d316c56a32aa77843"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-91-wght-normal.woff2",
+      "bytes": 8616,
+      "sha256": "7bf857d9d1285675fe572e64f968ae1f3213da7654ffd335633fb5b39493c057"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-97-wght-normal.woff2",
+      "bytes": 2072,
+      "sha256": "7671f7b32d4c5c11ba72df9e6b9a18a6441f863aade2623ac0562ebd34b82bc7"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-98-wght-normal.woff2",
+      "bytes": 3412,
+      "sha256": "94e55b60e87bfb909709592144002c0b10a4214612ea512b38bb719c9ef45c49"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-99-wght-normal.woff2",
+      "bytes": 9696,
+      "sha256": "6b2d1065f737c83608088c2e241c605683d94c6160121ca976496507ebc6cc94"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-cyrillic-wght-normal.woff2",
+      "bytes": 9896,
+      "sha256": "811e869a2b23ff46086eeff6fa59185bb1aa982f5bcd8d34db51e10ea8e5f7e1"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-latin-ext-wght-normal.woff2",
+      "bytes": 8128,
+      "sha256": "0049f7154dcc3fa0d585f80383b232cb9e497084ee77e10519747d668db3cb55"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-latin-wght-normal.woff2",
+      "bytes": 24880,
+      "sha256": "cf5346b0747cd71123c8f74da0ad41fc0f63eda07b9d8e0382e00882ae743733"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/files/noto-sans-sc-vietnamese-wght-normal.woff2",
+      "bytes": 8976,
+      "sha256": "310e65da63933201c3381173106418442de6441742594001290b4056abbc9ed8"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-sc/index.css",
+      "bytes": 101698,
+      "sha256": "e0abf071de114db4a7f08f6188ae2de22bb5e49bf77721b01d771afa45c62621"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/LICENSE",
+      "bytes": 4314,
+      "sha256": "18aabf190848725e2576eefb5c29ba06aac1029d02132252a7f312eac2e50cf3"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-0-wght-normal.woff2",
+      "bytes": 24640,
+      "sha256": "6c02ade36f32d2cd4d1ca5c571d9060c946e8ea52be9645fcbd5ee3bfc07603a"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-1-wght-normal.woff2",
+      "bytes": 44496,
+      "sha256": "d457693e96ab1dcfc36686344764b972c6652d9acfee44b2387be23fc596cf7a"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-10-wght-normal.woff2",
+      "bytes": 15328,
+      "sha256": "eebfd4ca29167c424d7c7d5bf7aa8a826549fba2d681ba2935f40c2347a808f3"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-101-wght-normal.woff2",
+      "bytes": 1560,
+      "sha256": "ea0552a02bc1f5e3a28222fc865ea76c4b303f2e1d1dcec7cb6ad405ac28a192"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-102-wght-normal.woff2",
+      "bytes": 2600,
+      "sha256": "a094bf63505a81bdc7ec8aa96ad14a74ae2b3c7f8ef4754d4ff0f5358acfea57"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-103-wght-normal.woff2",
+      "bytes": 7452,
+      "sha256": "9a34f46cd87f8c3aa6c7164eecd40c18180642c3b9e1dc7083c24455d5174a9a"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-104-wght-normal.woff2",
+      "bytes": 62948,
+      "sha256": "978066722e0ac2678fa92b638e31c1fa5e241cd6fe4a93bbad74a2bb8a617edf"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-105-wght-normal.woff2",
+      "bytes": 62408,
+      "sha256": "15a3289663ef298196ff7d89999cb089166c81861378f106f23f5b3ab0da263a"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-106-wght-normal.woff2",
+      "bytes": 63128,
+      "sha256": "52389083c0cb10b5dc929e84930e3aebcae3da09aa59d721ce39bfc09f98e4c2"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-107-wght-normal.woff2",
+      "bytes": 70104,
+      "sha256": "1e8cef5ded9ee0e4dbd99329a02b1648334e576e619277e576dbc13616a8b99a"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-108-wght-normal.woff2",
+      "bytes": 68572,
+      "sha256": "a8bc8a4dfae3e4786a72ec6bd54d053ffb9e2609008479668302a71a5cb5c069"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-109-wght-normal.woff2",
+      "bytes": 67952,
+      "sha256": "01d7f4274d5b7028052fa63794a3797825604adbd5b51999fdc6b921998991d1"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-11-wght-normal.woff2",
+      "bytes": 14300,
+      "sha256": "f0528779b2b46349960446692940dc1db4c19e2e8993f61209509346afebf642"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-110-wght-normal.woff2",
+      "bytes": 72236,
+      "sha256": "9b7e654129ab88f7ee94e02818fb5eb5f8989132cf11c6416d5b9dbf296df09f"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-111-wght-normal.woff2",
+      "bytes": 72816,
+      "sha256": "abae95e3826f978b0978a2ab95ad5950083d622b0062015cd35a59bad9b57afa"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-112-wght-normal.woff2",
+      "bytes": 72412,
+      "sha256": "2f4eae1564547c8c6e7d98c99cdf9030a8818919044fbb12cb310fff6b87e962"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-113-wght-normal.woff2",
+      "bytes": 71712,
+      "sha256": "0e85e4c6e63427b665853ddc5fb776701e2468f871714ebe06e59b2d2782ffce"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-114-wght-normal.woff2",
+      "bytes": 79112,
+      "sha256": "c6e3ff02c4731e75690733704fd98cf221fb6b30a7771609da43540f2cbf4951"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-115-wght-normal.woff2",
+      "bytes": 74692,
+      "sha256": "ac5ae500abac5300c2f4ca3b3d3099b95f08ae621ad4b3cfd9070ec05d14ce99"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-116-wght-normal.woff2",
+      "bytes": 73280,
+      "sha256": "0a7164a350c89cbb4c6d93603635f716ea45b0c7e44bc36de61929fe8a9d1e5d"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-117-wght-normal.woff2",
+      "bytes": 71280,
+      "sha256": "6e5488052f51942126a739cb06b5857137bf228af36ce2efeb5fe54ca89f7ee1"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-118-wght-normal.woff2",
+      "bytes": 84968,
+      "sha256": "1c4a603f3e81bc14bd358c0cb0450a660e8ce219acc6a6aa3212bc717cfb47e4"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-119-wght-normal.woff2",
+      "bytes": 74096,
+      "sha256": "bc646cb3adcf00c25fe385d7d5379406c7b914b56f7008d81a3f93b9aef159d7"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-12-wght-normal.woff2",
+      "bytes": 9548,
+      "sha256": "49cabbad3eb1f64e4d9c8bde5b88ed93f3bb9bd4ceee2f8864a66a57a917b73c"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-120-wght-normal.woff2",
+      "bytes": 71436,
+      "sha256": "c3a3f199038b1f5e3291b5dc8a735c42b92443f0746d94ae9350d4ff01459e1a"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-121-wght-normal.woff2",
+      "bytes": 65220,
+      "sha256": "44597d9384000cefb7f5422b2b57e702c68ff7a0a7e88af5a92d883a78e75b5b"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-122-wght-normal.woff2",
+      "bytes": 60092,
+      "sha256": "60fb3c9aa8191f17e22e412909677d94e451016ed848db090b5bbaf4f93ed64b"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-123-wght-normal.woff2",
+      "bytes": 36328,
+      "sha256": "a37c636cdd34e8722012a074342a6e4b4d3f0ee6ebc0653353b77466877a22aa"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-2-wght-normal.woff2",
+      "bytes": 24460,
+      "sha256": "9094e9e133cb9478ca5ca7dcbc23e45f16e7975d185cc1918c14564dbc4c3930"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-23-wght-normal.woff2",
+      "bytes": 29064,
+      "sha256": "c8ce7e021739e994f93f966a0b494afd55f16c73c870bfb4cd04aa97456deed5"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-24-wght-normal.woff2",
+      "bytes": 52936,
+      "sha256": "3b6dc765d038d51dc2af8c8f893de4360c97d6ddd8b133bbf4073fa4734cc32c"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-25-wght-normal.woff2",
+      "bytes": 43296,
+      "sha256": "b6468632a982f10a396097737e223f16a164158a26dae8d8515803d1c5a0a2f9"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-26-wght-normal.woff2",
+      "bytes": 42676,
+      "sha256": "088cd1f52afad19783795550b3e1f7638d0de532052114a8a9e07855b68b6636"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-27-wght-normal.woff2",
+      "bytes": 40484,
+      "sha256": "314f0610f39d77be6a575d3555a8ea8752a8e43e44c6289e8bc7816bd6db38a2"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-28-wght-normal.woff2",
+      "bytes": 37672,
+      "sha256": "426ae2261dded173e816962b2fa52f8d2ab7a4027abfeb51f72ae1b07ba83a1a"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-29-wght-normal.woff2",
+      "bytes": 43488,
+      "sha256": "0c9d3f4aaae85670ef963ff19ddd0869f5df98b97f20ded0b2a2df4360e9c97a"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-30-wght-normal.woff2",
+      "bytes": 22768,
+      "sha256": "234f5abd49775a931a8510085895c965a52c42574913999971e20c8107a058ac"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-31-wght-normal.woff2",
+      "bytes": 26548,
+      "sha256": "c486db9be5cca4a8174766a32c777d908ddc9c680e99138199039444d2c4fffc"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-32-wght-normal.woff2",
+      "bytes": 52044,
+      "sha256": "d1f65a3e26e0cf75bf1540ecad280eff5c71f9e7a186add374a353225eab18e5"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-33-wght-normal.woff2",
+      "bytes": 44476,
+      "sha256": "326baed1ec97c92ee1eaf6021d2a68f5b986b804d5d72c2137f7c108bcecba0d"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-34-wght-normal.woff2",
+      "bytes": 43728,
+      "sha256": "0cdb041a2cec515317a2712fed379e754ac64d255a666d0ee20bf1939d716cfb"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-35-wght-normal.woff2",
+      "bytes": 35508,
+      "sha256": "5cff39b472ccbb34eb7c97ab695f34b60425763ccd4e966c3584d5985e374f8c"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-36-wght-normal.woff2",
+      "bytes": 43784,
+      "sha256": "88be081caedef7e870b5cb78ceecde6f852ee425631cee910ba12595f64419ea"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-37-wght-normal.woff2",
+      "bytes": 30540,
+      "sha256": "9f28103cc9df09b63e982d84697a28022d6febaf0edf79666c34bb9c4029330e"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-38-wght-normal.woff2",
+      "bytes": 20940,
+      "sha256": "6c6b0117a1020f2a6670f5da96c6c43d29926db6ad190fc893bd9a11a27e7d46"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-39-wght-normal.woff2",
+      "bytes": 41620,
+      "sha256": "2b1cbdfa0990978d83c9ffe1d61534b2d68cf3b8e2d9581e6e3915a22e42136d"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-4-wght-normal.woff2",
+      "bytes": 8880,
+      "sha256": "ecede38f43c38ee2b436ff9a6571b0c32a24c55560fa28f06b61b2e04bbb1165"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-40-wght-normal.woff2",
+      "bytes": 49160,
+      "sha256": "0238395c06a1445bd6de04ca46805330769019211854918ff2511f24909d7c65"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-41-wght-normal.woff2",
+      "bytes": 50816,
+      "sha256": "1cd9285d4c99e780206f27e2f79db148d060df22808184a058e1229a69e42c25"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-42-wght-normal.woff2",
+      "bytes": 43848,
+      "sha256": "790e83a902f6b90cf54bfb0830aa3c23f6f5b4841e1ee0c6a4cf981529f32901"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-43-wght-normal.woff2",
+      "bytes": 49836,
+      "sha256": "5ac667848284ce3450b7373a930f9833d00b8551134af3bebe571a3c038bd56b"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-44-wght-normal.woff2",
+      "bytes": 39108,
+      "sha256": "ed069b810c60b76031f8dfb42451ca4f464181c301c4a8b3e9a3c9b287cf46c7"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-45-wght-normal.woff2",
+      "bytes": 29284,
+      "sha256": "b1f653b66b76b580fb1b6b47e47a7a821002b4fe32b2e59ff8b3d5f0048a01b6"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-46-wght-normal.woff2",
+      "bytes": 43580,
+      "sha256": "9a94e55f634e8ffee37fa17c3850ec2267ebda2305b7218f753d163d3e1f499b"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-47-wght-normal.woff2",
+      "bytes": 40040,
+      "sha256": "2f07826edf58aa3c5b3252fd0b492a5db718bc2277595e877f74a3922e522727"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-48-wght-normal.woff2",
+      "bytes": 20992,
+      "sha256": "b05c43b9fbc824d1cf0f65792178c5adef0fed538599db18871bae49091cb6ca"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-49-wght-normal.woff2",
+      "bytes": 56800,
+      "sha256": "3b751524c75e785fe22a849afb69e9ea0c8285efddf90aaf728507ad29758f4e"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-50-wght-normal.woff2",
+      "bytes": 54868,
+      "sha256": "5517719fef79c98311b0891ddc4843cda2de11155fa62c53fdf96be1c492b871"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-51-wght-normal.woff2",
+      "bytes": 42320,
+      "sha256": "0ed01e2146232fa54c4b60b827d45044fede55c7866a7803ec0ee706849f6a16"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-52-wght-normal.woff2",
+      "bytes": 43540,
+      "sha256": "a280f30b51ac3596982009fe2ecfb3e56491a6b51406ff6f036f908ed7e152dd"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-53-wght-normal.woff2",
+      "bytes": 40540,
+      "sha256": "42a440a7c25ccd18db399db1712d97a6a4ba7bbc4243056e3230fea9711a2f48"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-54-wght-normal.woff2",
+      "bytes": 35620,
+      "sha256": "66d434f0ae9097969fbe53aed5d2b00c09688b744144af26d6393de7cbb8aba0"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-55-wght-normal.woff2",
+      "bytes": 44020,
+      "sha256": "a28f661f37a88c395ddf477a0a0f70ad91164bdfbb0226b0bb2dfd9c93e9ee8a"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-56-wght-normal.woff2",
+      "bytes": 42312,
+      "sha256": "c0d46806506b8ec52d5c110bd99a8aee3356d6c523dd51a9dbb85728c489acd1"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-57-wght-normal.woff2",
+      "bytes": 40136,
+      "sha256": "a894d743d810bd696de0152315d8f0fc072c0eb8d4ec1148417546c29421075c"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-58-wght-normal.woff2",
+      "bytes": 42232,
+      "sha256": "ff4d786d68227cc68998e93ffe2b13acfa4357737106f77cff157c0514f49fa7"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-59-wght-normal.woff2",
+      "bytes": 47696,
+      "sha256": "b488365d2c1f4185c93a9acdcf49ac23b70a8e26e98e16f8b1cfe43c81add70e"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-60-wght-normal.woff2",
+      "bytes": 49756,
+      "sha256": "6b975089993f845c713721afde6d64598443dbb4d4933ef45d4b538fd1e72b93"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-61-wght-normal.woff2",
+      "bytes": 51180,
+      "sha256": "f8d8a533c5680c350e2d460f002fc9426942b550f16fc2a8873079e6a46962b8"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-62-wght-normal.woff2",
+      "bytes": 42944,
+      "sha256": "58f630fa8bf9aea0e525364976eaaecfbc9479b593dd5e19d298173bb664fdc9"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-63-wght-normal.woff2",
+      "bytes": 32692,
+      "sha256": "4ddf5cf6479c0768c2a73e4e3cf1c1f1d306127d947f65352290d4486a8e1fa1"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-64-wght-normal.woff2",
+      "bytes": 37204,
+      "sha256": "2ddb05cd176cc897c761da4d5c85f318a392bd48f5c939f41f3c0ea69bd364e3"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-65-wght-normal.woff2",
+      "bytes": 54012,
+      "sha256": "9387fea46c7324d4848cf259f78efde050d672007a7699744436f589d883e1e6"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-66-wght-normal.woff2",
+      "bytes": 45264,
+      "sha256": "004fb3bf3d2b2a1ac1451d6d3000899ec3714e7ac83669f850c13fa3dbf2fe51"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-67-wght-normal.woff2",
+      "bytes": 38292,
+      "sha256": "f91edeb30fc645ce0bc55c2f16df909d4e63082778a5e4b7de81b0f44e6fa4f9"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-68-wght-normal.woff2",
+      "bytes": 33104,
+      "sha256": "f0a253a9bdb4843e3f15371d4b00031f87fa89949a2485aded714bfcab2976cc"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-69-wght-normal.woff2",
+      "bytes": 35240,
+      "sha256": "296dbb017d008e68db19b0f4c78129115e5c8ecabb0b2c0f7ca5a673893b565c"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-70-wght-normal.woff2",
+      "bytes": 48752,
+      "sha256": "ff31f68ea61f3e28bf9fe0799159a98ab1e490125adb8ed1be43df4b672ffcf6"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-71-wght-normal.woff2",
+      "bytes": 34240,
+      "sha256": "66e6ad9edbcf1949083573c70c505ca3ceb5ad6a16ffb70c701388db207c8970"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-72-wght-normal.woff2",
+      "bytes": 34776,
+      "sha256": "f6f2ded38ea2b042c8370555fe03a3038b3fa522d21cd9ee3aa5d0f6a08915f5"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-73-wght-normal.woff2",
+      "bytes": 45012,
+      "sha256": "990c9a6dac4bf31746b5309579f4c9499aabd8557c97e9d2a519185933d2f5be"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-74-wght-normal.woff2",
+      "bytes": 30748,
+      "sha256": "4ba7c9e1e0f92416f8cbdf4f32ece2d85ea5739075ba02db111ad789be8eb1bf"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-75-wght-normal.woff2",
+      "bytes": 37492,
+      "sha256": "816dbef3671ea13a22635f4b9719f07ba6221ee2fa9c0ebab34f31d64caf0394"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-76-wght-normal.woff2",
+      "bytes": 37660,
+      "sha256": "09328e751aa3c6061d732650474a714471887eca6e24c3b07319263725c47872"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-77-wght-normal.woff2",
+      "bytes": 27496,
+      "sha256": "2e6df54804b12401ca46e3c70d3f2427daa8b8bfca192897af7503361af6e2da"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-78-wght-normal.woff2",
+      "bytes": 50612,
+      "sha256": "e90f057942f083207de756e3b8ab5bb266bdfa2f6852cb17190e5c4538d0a3f1"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-79-wght-normal.woff2",
+      "bytes": 35796,
+      "sha256": "9682a7b585e3f5981fe2782fa131d2b97f1170f6f35b3904129fc03d5c6d35ce"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-80-wght-normal.woff2",
+      "bytes": 39580,
+      "sha256": "1a86ca2076d65ff35bc1bd876b12a25fd2b694e67bd3d6e9941f1d683b39073a"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-81-wght-normal.woff2",
+      "bytes": 34020,
+      "sha256": "1a150ec2312381138818b912d56646aacf3928bf9ead9b2f7e7dbb9f14a46d21"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-82-wght-normal.woff2",
+      "bytes": 41004,
+      "sha256": "50205076f92c6c6b9f036baa6122940d94a90e3b955636212e2347d6eeee7704"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-83-wght-normal.woff2",
+      "bytes": 27948,
+      "sha256": "9eb7dc0620859909e6590521f6e0dae5745735ee0f43eb5d999c35a87c00eb1c"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-84-wght-normal.woff2",
+      "bytes": 26952,
+      "sha256": "d8c6ae8d760fb0dc9e3ae738ec39d7f59c4fd8a20bdc7df24fbfd19d2139b272"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-85-wght-normal.woff2",
+      "bytes": 31244,
+      "sha256": "b4d3f257df642b398a54e4b6d7dc258ef4b7845d5217cf921addc8c2e497e336"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-86-wght-normal.woff2",
+      "bytes": 42960,
+      "sha256": "b660b94ffdee1a2391c2624c6f986e600cc0a2f9246bc1d9703772f82dec7f03"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-87-wght-normal.woff2",
+      "bytes": 29436,
+      "sha256": "a91699833e572f444396fd01c22911d96217a9985836a01012afdbcaa76919e0"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-88-wght-normal.woff2",
+      "bytes": 18784,
+      "sha256": "22a61580361ee1d7fe2b16009ee7be2209e3396073c98312d65d66a542d146a8"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-89-wght-normal.woff2",
+      "bytes": 36704,
+      "sha256": "0d20e6fd4e4e6b971683454457021ecb7fa9c50d556a20ef03bac14d9e5a3dd4"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-90-wght-normal.woff2",
+      "bytes": 12132,
+      "sha256": "3602d527734568a2ad44e5e3c9ac42fe8390e44e0ccc21213d2da2befb89038c"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-91-wght-normal.woff2",
+      "bytes": 5756,
+      "sha256": "5dea5d7c90e9a878ee23a896523e7222a5b315e10e79c9c145c353b66dd48c1c"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-92-wght-normal.woff2",
+      "bytes": 7516,
+      "sha256": "3b813fe4b8c5d434e3e58209d146220e5fb2997dffd55f4b2939ff27a2bbade3"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-93-wght-normal.woff2",
+      "bytes": 10532,
+      "sha256": "b917262e9496b3bc21467bd640035308023de4bc86ec87539633be98537c2743"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-94-wght-normal.woff2",
+      "bytes": 9292,
+      "sha256": "b9845afe4397f2da8de8542a857e601a34a674ed08809071691e96c44cc1f56d"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-95-wght-normal.woff2",
+      "bytes": 8844,
+      "sha256": "2dda6ce387eef98b8582558f9cbb3e08a5d928e61d9643a761b2f705b36993c9"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-96-wght-normal.woff2",
+      "bytes": 3572,
+      "sha256": "56611d848f44a92476ccb8781af3d43fbb2900dc87209299f245d04ec8dd24d9"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-cyrillic-wght-normal.woff2",
+      "bytes": 9912,
+      "sha256": "ac7ee765809e6557601d66a92c02b4cdab707b6067822a4b14769fa37601431b"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-latin-ext-wght-normal.woff2",
+      "bytes": 8172,
+      "sha256": "72d2f215ff5764c0cdf6c0f7d8167020aabea565a333bdb37f334d81f2036d21"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-latin-wght-normal.woff2",
+      "bytes": 24860,
+      "sha256": "ab0e8e76a5f721db5e7a0a673e821b129470976f84b60d212686b428dbd2f3b5"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/files/noto-sans-tc-vietnamese-wght-normal.woff2",
+      "bytes": 8964,
+      "sha256": "b03b6554ea3075239368c128196861b8fbc6d3ae8b3d08a2ef28b74846b5a2c5"
+    },
+    {
+      "path": "assets/vendor/fonts/noto-sans-tc/index.css",
+      "bytes": 112308,
+      "sha256": "00855e53925f56fee19c6a0fe52f5fd95466ed10d2365342205ff49c73d19c65"
+    },
+    {
+      "path": "assets/vendor/fonts/plus-jakarta-sans/LICENSE",
+      "bytes": 4534,
+      "sha256": "e07fd1167c2aaaa6fb965dd66e1e73b13c9c95b76b2d648b6e938780f30b37af"
+    },
+    {
+      "path": "assets/vendor/fonts/plus-jakarta-sans/files/plus-jakarta-sans-cyrillic-ext-wght-italic.woff2",
+      "bytes": 1768,
+      "sha256": "2d1b84bf087e9921c9dabfc8de79f53df33e9cc6257302a1093cf45c841590ef"
+    },
+    {
+      "path": "assets/vendor/fonts/plus-jakarta-sans/files/plus-jakarta-sans-cyrillic-ext-wght-normal.woff2",
+      "bytes": 1716,
+      "sha256": "c46a510ab43925a55ecfe6c2d5fad0ce1902cd48ab276621d41f7afa42e4daee"
+    },
+    {
+      "path": "assets/vendor/fonts/plus-jakarta-sans/files/plus-jakarta-sans-latin-ext-wght-italic.woff2",
+      "bytes": 23224,
+      "sha256": "7524d4b5f829201192882f775b90d78dbd9f9b3014ea729cfb7a47f5261ec7cb"
+    },
+    {
+      "path": "assets/vendor/fonts/plus-jakarta-sans/files/plus-jakarta-sans-latin-ext-wght-normal.woff2",
+      "bytes": 21728,
+      "sha256": "38e3b8fd8045048eb311d90170a4429ed2c8f405852dc3d91b5af8452758703f"
+    },
+    {
+      "path": "assets/vendor/fonts/plus-jakarta-sans/files/plus-jakarta-sans-latin-wght-italic.woff2",
+      "bytes": 29600,
+      "sha256": "bb113d8f5be89636a9a31ffa0966762126546b98be171d6fa81115abb2cd5352"
+    },
+    {
+      "path": "assets/vendor/fonts/plus-jakarta-sans/files/plus-jakarta-sans-latin-wght-normal.woff2",
+      "bytes": 27348,
+      "sha256": "153fc85b70298beeb1d61a5f723331649e7f23bb77302a66e61cb3e2fbdb5e79"
+    },
+    {
+      "path": "assets/vendor/fonts/plus-jakarta-sans/files/plus-jakarta-sans-vietnamese-wght-italic.woff2",
+      "bytes": 9112,
+      "sha256": "69af893929eaeb378d43027595a7cf61251c1e46411515e7c1fa10d3d6e7ffd5"
+    },
+    {
+      "path": "assets/vendor/fonts/plus-jakarta-sans/files/plus-jakarta-sans-vietnamese-wght-normal.woff2",
+      "bytes": 8352,
+      "sha256": "b275d1258601dda240fc6a1d4a6cad56e691d898f5cdf1b0e4fd6ca0022d8e40"
+    },
+    {
+      "path": "assets/vendor/fonts/plus-jakarta-sans/index.css",
+      "bytes": 1686,
+      "sha256": "68d6d706f95e0d6ebe33cabf5c09b0f5d84d0fabf7019d320607540852650cfe"
+    },
+    {
+      "path": "assets/vendor/gsap.min.js",
+      "bytes": 73357,
+      "sha256": "3d1bea374ab1b703cc5c4105358eec63c4465efdc573931dc116e34a0a190c1b"
+    },
+    {
+      "path": "assets/vendor/ogv/COPYING",
+      "bytes": 1117,
+      "sha256": "69da652c1dd0bdf480d325af5faa5a2e8add5fb162108887bf5f324c533a7e38"
+    },
+    {
+      "path": "assets/vendor/ogv/COPYING-ogg.txt",
+      "bytes": 1466,
+      "sha256": "d2ab5758336489da61c12cc5bb757da5339c4ae9001f9bb0562b4370249af814"
+    },
+    {
+      "path": "assets/vendor/ogv/COPYING-opus.txt",
+      "bytes": 1928,
+      "sha256": "8338ce8d922bb4416ce3dd1e5680173332435e3f0755007ac7801ccd674fe682"
+    },
+    {
+      "path": "assets/vendor/ogv/ogv-decoder-audio-opus-wasm.js",
+      "bytes": 7270,
+      "sha256": "b250fd51637998eb03832f14d07932da3cc978bd80b0199ae26b038154421baa"
+    },
+    {
+      "path": "assets/vendor/ogv/ogv-decoder-audio-opus-wasm.wasm",
+      "bytes": 154322,
+      "sha256": "af1acdfa07f389d261d13b5a6b58d8dc44e6d9dff1265ae760ae8b1470cc5fa0"
+    },
+    {
+      "path": "assets/vendor/ogv/ogv-demuxer-ogg-wasm.js",
+      "bytes": 8651,
+      "sha256": "da6f0f0706849715fc16bcdab3503e16b8da08c815dd1554ed996419992b74f0"
+    },
+    {
+      "path": "assets/vendor/ogv/ogv-demuxer-ogg-wasm.wasm",
+      "bytes": 37699,
+      "sha256": "b0d8a51bfcd9f0bb8fbb787aa14fe6f1483f06ac7444ee09a179ce3c196774c9"
+    },
+    {
+      "path": "assets/vendor/ogv/ogv-support.js",
+      "bytes": 2192,
+      "sha256": "64f5c84cadbabc4841507851f02d827b999ab7f026d0053986bd768a084e5bbd"
+    },
+    {
+      "path": "assets/vendor/ogv/ogv-worker-audio.js",
+      "bytes": 9603,
+      "sha256": "da00c90526f1248f0a5787bcdc44825f55161fe6e1bb32f134b2a5d58a37c439"
+    },
+    {
+      "path": "assets/vendor/ogv/ogv.js",
+      "bytes": 127066,
+      "sha256": "7668241fe39ea22c9b55abf65dab4bf5acb93e32bafec49a038654b8285f5ecf"
+    },
+    {
+      "path": "cashier-handoff-copy.js",
+      "bytes": 30959,
+      "sha256": "3a3b826f36195bddd8606bdd869b398d726573f9b62b887fafc805cc5841f830"
+    },
+    {
+      "path": "cashier-handoff.css",
+      "bytes": 15695,
+      "sha256": "f61348cfedef3aa551b2d0a75bd7fe8374651cdae331b6d0d42690ac4a4df62c"
+    },
+    {
+      "path": "cinematic-design-tokens.css",
+      "bytes": 2499,
+      "sha256": "8d7e92308b8d150185300602d219b2213712b6202de8210ef034a296a25c5440"
+    },
+    {
+      "path": "cinematic-language-entry.css",
+      "bytes": 8027,
+      "sha256": "fa5f115f27635e5d9ee8b985a9e379d1c405b9c688a06b1ca175092cfea9b78d"
+    },
+    {
+      "path": "cinematic-language-entry.js",
+      "bytes": 3939,
+      "sha256": "927964bfc7e272d5d3cbc7a451ff7d951d3b5084b91ea63700da7fbfcdaf15d3"
+    },
+    {
+      "path": "cinematic-theme-registry.mjs",
+      "bytes": 7407,
+      "sha256": "e3ece5bce622217af7fd7cfee6facb79ee8b2fc41764bb04b0f273227259acd2"
+    },
+    {
+      "path": "cultural-print-copy.json",
+      "bytes": 9576,
+      "sha256": "284f100e969c85c6fee2312abc15717ee34532a2e29622ec5188f1edfb5749db"
+    },
+    {
+      "path": "currency.js",
+      "bytes": 24604,
+      "sha256": "abf9b032670a11ad62ddc50987998cc3d66527acb967fe9c71cd470c52839e85"
+    },
+    {
+      "path": "customer-handoff-code.js",
+      "bytes": 3931,
+      "sha256": "903456c8a709b2ec20c2e1e5c486dc8115618c9dae545ddd5f9248567fbfedb5"
+    },
+    {
+      "path": "data.js",
+      "bytes": 59002,
+      "sha256": "328510334b7e98c4eb905861024d76dcb7867a072c1b73b879f78e0894be9111"
+    },
+    {
+      "path": "font-loader.css",
+      "bytes": 7687,
+      "sha256": "c05a609fae02db8a11415be78d034b79f017b1e53e7668e4d56b157cdf1a29a0"
+    },
+    {
+      "path": "font-registry.js",
+      "bytes": 12568,
+      "sha256": "f9199f2bab2af08d47cb3140c13812292fcdb5373462e5ea2087dcad39461242"
+    },
+    {
+      "path": "global-companion-copy.js",
+      "bytes": 45346,
+      "sha256": "a05f8f93c42f599721646eeac3ec3b64b1768e19a96f8a5e69193bc9becd90da"
+    },
+    {
+      "path": "global-companion-engine.js",
+      "bytes": 3126,
+      "sha256": "8227ff29ddd007e63c16245cf8348dce966d6bd8914c7e9e98eb44c48fe5be43"
+    },
+    {
+      "path": "global-companion.css",
+      "bytes": 10968,
+      "sha256": "b4411b3ade9bcc559be83fc17364c0f499ad049b90647ea428d785b613bbae62"
+    },
+    {
+      "path": "global-companion.js",
+      "bytes": 16397,
+      "sha256": "a539dbe0faa6c830c9ab9ce96c8b8d768e60e84f4146eb9653569763a9a62e55"
+    },
+    {
+      "path": "global-typography.css",
+      "bytes": 10300,
+      "sha256": "78a36bfbc6f6a771d634dfed66fc12646a0a8cc1ad4dd23d477dd699b101d6f8"
+    },
+    {
+      "path": "guide-me-copy.js",
+      "bytes": 62511,
+      "sha256": "1d2dd3263390c4dd662154a50872ab32dc75a5aac0e3953ce3ed6a72f9557390"
+    },
+    {
+      "path": "guide-me-engine.js",
+      "bytes": 6686,
+      "sha256": "c42e0d84a63e2cb37c775069415c2519d9f597d8d53a440839293cea1b2dedc4"
+    },
+    {
+      "path": "guide-me.css",
+      "bytes": 19869,
+      "sha256": "8e69e2696042e22d7a6d60a7d8e3a7a302ab68cbfc85890075d09c7594dc4e97"
+    },
+    {
+      "path": "guide-me.js",
+      "bytes": 34910,
+      "sha256": "2c93d4c02683a4930227f88900645a7353534045cc77765d0518893ef99cfb66"
+    },
+    {
+      "path": "home-hero-phrases.mjs",
+      "bytes": 42937,
+      "sha256": "2d48db815eee1fa7f1eb196b716eb10bc800d97c50b77771cb0798c19db2bdad"
+    },
+    {
+      "path": "hybrid-theme.css",
+      "bytes": 20108,
+      "sha256": "6eae3eb2fb9b00896ec3b65d294bf96d7b48283429c9862c6989320b97b175b1"
+    },
+    {
+      "path": "icons/companion-192.png",
+      "bytes": 1724,
+      "sha256": "f1e0065793e9d5ec6be54a4ab04664860c1f6e04467420981785f7e00728b062"
+    },
+    {
+      "path": "icons/companion-512.png",
+      "bytes": 4491,
+      "sha256": "cc37ec55e7d522c7a4be5d0e014db61450a703488e51822e4344cd058e10b4c1"
+    },
+    {
+      "path": "icons/companion-maskable-512.png",
+      "bytes": 4231,
+      "sha256": "d58d9f2cdc99e4acae358db5cdbbe4706366412757fff0c7dbb940c9984e4dcc"
+    },
+    {
+      "path": "immersive-motion.js",
+      "bytes": 21729,
+      "sha256": "63aba511c4ac8883ce4ffa6aa7cedfd6f0bde0a548d5459ac41ac9e65ee8fe9a"
+    },
+    {
+      "path": "immersive-theme.css",
+      "bytes": 26774,
+      "sha256": "c5637c0a6023dd3a64efef6940d04d1b7752b5918aa32b29582218f437113ce9"
+    },
+    {
+      "path": "index.html",
+      "bytes": 22847,
+      "sha256": "9f6b1f9d1f0964a54cb30cea13c905e164494cd4e2847cdf2ec82b620efedfee"
+    },
+    {
+      "path": "internal-barcode.js",
+      "bytes": 639,
+      "sha256": "ab091d5bb446b7b9fddb1a402a79d044435eb6303ede1bd07630d66c4f80b33e"
+    },
+    {
+      "path": "language-entry-copy.js",
+      "bytes": 19180,
+      "sha256": "c355641ff8de4b943d61e296b72750f05cfb20acbb362a07ec9fc1ff67c3b58e"
+    },
+    {
+      "path": "language-entry-v4.css",
+      "bytes": 20068,
+      "sha256": "66e13516e6d37917c5c0dc131e4cfbc903c9f0ad562a19fcdbe9951d3660d5c2"
+    },
+    {
+      "path": "language-entry.js",
+      "bytes": 11964,
+      "sha256": "f740be8a6c3654c5a0175797f7d835f383123d16080d366d3b399b4cfd1028a7"
+    },
+    {
+      "path": "local-personality.js",
+      "bytes": 111731,
+      "sha256": "2d21e20c816321c0e46f1cc3bbb261bc66fcec018f28db0fcf05bebe0b1f67ce"
+    },
+    {
+      "path": "locale-experience-copy.js",
+      "bytes": 55522,
+      "sha256": "e6d9133236d8ed44b0083593bb4e4e4cfc027fdf2e04827678760272dd6809a3"
+    },
+    {
+      "path": "manifest.webmanifest",
+      "bytes": 991,
+      "sha256": "d9f213bc559cde98fa039b15d8f9babf32d0b17ea75676182715660925f542a4"
+    },
+    {
+      "path": "mobile-experience.css",
+      "bytes": 14203,
+      "sha256": "223e1ba4cf72fb76b7d0d8cc7e0b6b675e1a0bb855e7b12cd66601eecfbb2e71"
+    },
+    {
+      "path": "multilingual-art-direction.css",
+      "bytes": 29015,
+      "sha256": "d09782df14908ef2d1f0a3312fbe9662d56e162e926efc01392e548d8901274c"
+    },
+    {
+      "path": "offline-assets.json",
+      "bytes": 52707,
+      "sha256": "c9082832b84d8c4567d40f3329960b68434db56173aa4323540bc02fd9ce176f"
+    },
+    {
+      "path": "offline-companion.css",
+      "bytes": 6273,
+      "sha256": "15f0e44a921f4ba68110f08b13b6a867041776fe9fd602f7cc95432e10dc3b4b"
+    },
+    {
+      "path": "offline-companion.js",
+      "bytes": 47089,
+      "sha256": "a862d3c42d3f4f43cdc72f5468f991edee945e59559f4bebcd971aface5998d2"
+    },
+    {
+      "path": "phase1b-global-hierarchy.css",
+      "bytes": 26746,
+      "sha256": "4e783cd6dea98e533370eaa1a750de94b3e15a4d4e6cc23b926ce5a9b6bb83e5"
+    },
+    {
+      "path": "premium-customer.css",
+      "bytes": 34190,
+      "sha256": "b7f8275c03a8de4a71e3ae7d1b44230b5e5f7c368616b8714c01599efe8db32a"
+    },
+    {
+      "path": "pricing-engine.js",
+      "bytes": 26527,
+      "sha256": "042288a17dcd24c78037b2de92fd60bf1f6ac47b9a38cd58969d7c0481ce2ee0"
+    },
+    {
+      "path": "product-discovery.css",
+      "bytes": 19726,
+      "sha256": "591f9e257d51c00508a4d273635992ba5416a3a69d8ab633809c4cab23e01b76"
+    },
+    {
+      "path": "quick-pick-copy.js",
+      "bytes": 16270,
+      "sha256": "860c7a91af02115aa8b8f1be3b5b3734444ef54aacc342459c1eda0e6d522813"
+    },
+    {
+      "path": "quick-pick-engine.js",
+      "bytes": 4062,
+      "sha256": "88dc38c5ecf0955247283e62da7f96fac5e7d4d4da9299cf43c3a5b893daec72"
+    },
+    {
+      "path": "service-worker.js",
+      "bytes": 15748,
+      "sha256": "4435589382a6a5572dff008130cd67e7e4f01d5189f375ac5245725d091a7c18"
+    },
+    {
+      "path": "smart-discovery-copy.js",
+      "bytes": 63871,
+      "sha256": "1fc1acf7cb778dff143203a02e5cca7125abc2f1665bcc3d5ef2e7e72d96836e"
+    },
+    {
+      "path": "smart-discovery-engine.js",
+      "bytes": 5632,
+      "sha256": "e72f2aa23f3bf4e8faa41a28ab2b54607a2582c9d0fa8df4a6094b7cc03638ff"
+    },
+    {
+      "path": "store-config.json",
+      "bytes": 40974,
+      "sha256": "f70c5a97061c46167411ca70990a5bba83bc0dee9c12dc82e8cab87a5fad13c5"
+    },
+    {
+      "path": "styles.css",
+      "bytes": 49710,
+      "sha256": "2e2b0a0317e6325906955a38cebd557be64ec97eed6749c5566c5d26b83838b3"
+    },
+    {
+      "path": "tourist-journey-copy.js",
+      "bytes": 51207,
+      "sha256": "f7bb3cc46a7a4310e4f5361e2c690b75980f48f9040a321497e93aea3608f9c4"
+    },
+    {
+      "path": "tourist-journey-engine.js",
+      "bytes": 6773,
+      "sha256": "3d92ef626b9dbd0974199368375bd20bdb47d5379396193006ca69b4fdee975a"
+    },
+    {
+      "path": "tourist-journey.css",
+      "bytes": 6371,
+      "sha256": "f8c28ad6b617b2395e056492cae95615d2a484b8ee1df2971142b30f196894b9"
+    },
+    {
+      "path": "tourist-journey.js",
+      "bytes": 8522,
+      "sha256": "9d2b8b70edd8ec6a5586f66af266a57f0d4ccf1718f6b2c56d145fe230274e1b"
+    },
+    {
+      "path": "tourist-mode.css",
+      "bytes": 9040,
+      "sha256": "46d2dd748004d7c81e874e1300ae4407b8a1a8abbf9e7ef5f3d708914c00fd8a"
+    },
+    {
+      "path": "tourist-mode.js",
+      "bytes": 71279,
+      "sha256": "be542f9f3378c8370d176056cd886e9ecfe3abeb2652092b0ee2d86a797daa43"
+    },
+    {
+      "path": "translation-feedback.css",
+      "bytes": 5159,
+      "sha256": "6d6f1b8202e7c3d387774f5e1a53f7097a55f9265691a6310becb576d2c10e0b"
+    },
+    {
+      "path": "translation-feedback.js",
+      "bytes": 39159,
+      "sha256": "509c9a02724e96a66fad783cbe02671bfae93d723db50ac43e7efce4e5cf3c78"
+    },
+    {
+      "path": "visual-shopping-copy.js",
+      "bytes": 35150,
+      "sha256": "a4e5e5bbee4d116af898746934681d2380232dcda66c1317a003b292b823d005"
+    },
+    {
+      "path": "visual-shopping-engine.js",
+      "bytes": 3116,
+      "sha256": "4f7993345cbd731faf639941b96b1621a17b6659c683fa2a91cb92cfcb6808bf"
+    }
+  ]
+}
