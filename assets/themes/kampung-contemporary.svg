@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200" role="img" aria-label="Abstract woven &amp; Malay craft inspired background">
+<defs>
+ <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F5F0E4"/><stop offset="1" stop-color="#fffdf8"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#D7C7A6" stop-opacity=".22"/><stop offset="1" stop-color="#D7C7A6" stop-opacity="0"/></radialGradient>
+ <pattern id="motif" width="240" height="130" patternUnits="userSpaceOnUse"><g fill="none" stroke="#265A3A" stroke-width="2"><path d="M0 20H240M0 48H240M0 76H240M20 0V96M48 0V96M76 0V96"/><path d="M120 10l28 28-28 28-28-28zM200 10l28 28-28 28-28-28z" stroke="#B98750"/></g></pattern>
+ <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#265A3A" stop-opacity="0"/><stop offset=".7" stop-color="#265A3A" stop-opacity=".13"/><stop offset="1" stop-color="#265A3A" stop-opacity=".02"/></linearGradient>
+</defs>
+<rect width="1600" height="1200" fill="url(#paper)"/>
+<ellipse cx="1450" cy="120" rx="620" ry="470" fill="url(#glow)"/>
+<ellipse cx="120" cy="1090" rx="520" ry="340" fill="url(#glow)"/>
+<rect x="900" y="0" width="700" height="1200" fill="url(#motif)" opacity=".15"/>
+<rect x="0" y="850" width="1600" height="350" fill="url(#fade)" opacity=".42"/>
+<g fill="none" stroke="#265A3A" opacity=".10" stroke-width="2"><path d="M1080 120C1300 0 1460 130 1600 30M1020 170C1260 55 1460 210 1600 90M970 220C1230 110 1440 270 1600 150"/><path d="M0 1060C230 920 410 1100 590 980S850 920 1040 1040"/></g>
+<g fill="#B98750" opacity=".08"><circle cx="1380" cy="910" r="118"/><circle cx="1450" cy="970" r="44"/><circle cx="210" cy="200" r="52"/></g>
+</svg>

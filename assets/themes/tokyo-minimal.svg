@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <defs><pattern id="finegrid" width="72" height="72" patternUnits="userSpaceOnUse"><path d="M72 0H0v72" stroke="#435B78" stroke-width=".75" opacity=".11"/><path d="M36 0v72M0 36h72" stroke="#435B78" stroke-width=".45" opacity=".06"/></pattern></defs>
+  <rect width="1600" height="1000" fill="url(#finegrid)"/>
+  <g stroke="#416B7A" stroke-width="2" opacity=".18"><path d="M-80 730c90-110 180-110 270 0s180 110 270 0 180-110 270 0 180 110 270 0 180-110 270 0 180 110 270 0"/><path d="M-80 760c90-110 180-110 270 0s180 110 270 0 180-110 270 0 180 110 270 0 180-110 270 0 180 110 270 0"/><path d="M-80 790c90-110 180-110 270 0s180 110 270 0 180-110 270 0 180 110 270 0 180-110 270 0 180 110 270 0"/><path d="M-80 820c90-110 180-110 270 0s180 110 270 0 180-110 270 0 180 110 270 0 180-110 270 0 180 110 270 0"/></g>
+  <circle cx="1300" cy="210" r="106" fill="#C84D46" opacity=".12"/><circle cx="1300" cy="210" r="138" stroke="#C84D46" stroke-width="1.5" opacity=".16"/>
+  <g stroke="#435B78" stroke-width="1.5" opacity=".16"><path d="M1080 70v240M1110 70v240M1140 70v240M1170 70v240"/><path d="M80 400h300M80 420h220M80 440h260"/></g>
+</svg>

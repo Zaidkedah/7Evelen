@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200" role="img" aria-label="Warm geometric arch and tile pattern">
+<defs>
+ <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F7F2E8"/><stop offset="1" stop-color="#fffdf8"/></linearGradient>
+ <radialGradient id="sun"><stop stop-color="#C99B5E" stop-opacity=".28"/><stop offset="1" stop-color="#C99B5E" stop-opacity="0"/></radialGradient>
+ <pattern id="tiles" width="240" height="240" patternUnits="userSpaceOnUse">
+  <g fill="none" stroke="#5E3928" stroke-width="2">
+   <path d="M120 12 228 120 120 228 12 120Z"/>
+   <path d="M120 46 194 120 120 194 46 120Z" stroke="#8D5736"/>
+   <path d="M0 120Q60 54 120 120T240 120M120 0Q54 60 120 120T120 240" stroke="#64877A"/>
+   <circle cx="120" cy="120" r="18" stroke="#C99B5E"/>
+  </g>
+ </pattern>
+ <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#5E3928" stop-opacity="0"/><stop offset=".76" stop-color="#5E3928" stop-opacity=".13"/><stop offset="1" stop-color="#5E3928" stop-opacity=".02"/></linearGradient>
+</defs>
+<rect width="1600" height="1200" fill="url(#paper)"/>
+<ellipse cx="1420" cy="140" rx="600" ry="440" fill="url(#sun)"/>
+<ellipse cx="130" cy="1100" rx="500" ry="330" fill="url(#sun)"/>
+<path d="M1010 1200V520Q1010 220 1300 220T1590 520V1200" fill="none" stroke="#8D5736" stroke-width="12" opacity=".11"/>
+<path d="M1080 1200V550Q1080 300 1300 300T1520 550V1200" fill="none" stroke="#64877A" stroke-width="4" opacity=".22"/>
+<rect x="880" y="0" width="720" height="1200" fill="url(#tiles)" opacity=".15"/>
+<rect x="0" y="860" width="1600" height="340" fill="url(#fade)" opacity=".36"/>
+<g fill="none" stroke="#8D5736" stroke-width="3" opacity=".1">
+ <path d="M0 170C230 70 390 260 590 160S930 80 1100 190"/>
+ <path d="M40 230C260 130 390 320 610 220S930 145 1080 250"/>
+ <path d="M0 1040C220 900 410 1080 620 960S850 910 1040 1030"/>
+</g>
+<g fill="#64877A" opacity=".12"><circle cx="1370" cy="900" r="110"/><circle cx="1450" cy="980" r="38"/><circle cx="220" cy="210" r="48"/></g>
+</svg>

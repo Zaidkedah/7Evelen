@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <defs><pattern id="lattice" width="90" height="90" patternUnits="userSpaceOnUse"><path d="M0 0h28v28H0zM45 0h45v45H45zM0 45h45v45H0zM28 28h17v17H28z" stroke="#9D7654" stroke-width="1.1" opacity=".18"/><path d="M0 0 45 45M90 0 45 45M0 90 45 45" stroke="#B38A5E" stroke-width=".7" opacity=".12"/></pattern></defs>
+  <rect width="1600" height="1000" fill="#F6F0E6" fill-opacity=".18"/><rect width="1600" height="1000" fill="url(#lattice)" opacity=".62"/>
+  <g stroke="#9A7554" stroke-width="4" opacity=".2"><path d="M0 0h280v22H22v258H0zM1600 0h-280v22h258v258h22zM0 1000h280v-22H22V720H0zM1600 1000h-280v-22h258V720h22z"/></g>
+  <g stroke="#A14438" stroke-width="4" stroke-linecap="round" opacity=".2"><path d="M-30 270C90 190 145 105 170 15"/><path d="M80 196c-35-55-45-96-27-130 49 28 67 71 54 129M125 146c-7-54 9-91 49-110 20 48 7 87-49 110M50 222c-60-15-88-44-90-86 48 4 78 33 90 86M151 95c40-40 79-52 119-36-24 41-63 53-119 36"/></g>
+  <g fill="#A14438" opacity=".26"><circle cx="107" cy="75" r="9"/><circle cx="158" cy="42" r="8"/><circle cx="204" cy="92" r="7"/><circle cx="67" cy="151" r="8"/><circle cx="171" cy="128" r="7"/><circle cx="223" cy="43" r="6"/></g>
+  <g stroke="#B79A60" stroke-width="3" opacity=".22"><path d="M1240 265h150m-75-18v36M1370 670h120m-60-16v32"/><path d="M1290 300c55-28 110-28 165 0M1290 315c55-28 110-28 165 0"/></g>
+</svg>

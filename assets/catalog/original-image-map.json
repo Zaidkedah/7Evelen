@@ -1,0 +1,126 @@
+{
+  "sandwich": {
+    "image": "assets/products/7savers-sandwich.webp",
+    "imageKind": "category"
+  },
+  "onigiri": {
+    "image": "assets/products/7savers-onigiri.webp",
+    "imageKind": "category"
+  },
+  "slurpee": {
+    "image": "assets/products/7savers-slurpee.webp",
+    "imageKind": "category"
+  },
+  "oatside": {
+    "image": "assets/products/7savers-oatside.webp",
+    "imageKind": "category"
+  },
+  "farmfresh": {
+    "image": "assets/products/7savers-farmfresh.webp",
+    "imageKind": "category"
+  },
+  "magnolia": {
+    "image": "assets/products/7savers-magnolia.webp",
+    "imageKind": "category"
+  },
+  "anda": {
+    "image": "assets/products/7savers-anda.webp",
+    "imageKind": "category"
+  },
+  "fuzetea": {
+    "image": "assets/products/7savers-fuzetea.webp",
+    "imageKind": "category"
+  },
+  "milo": {
+    "image": "assets/illustrations/milo.webp",
+    "imageKind": "illustration"
+  },
+  "marigold": {
+    "image": "assets/illustrations/marigold.webp",
+    "imageKind": "illustration"
+  },
+  "livita": {
+    "image": "assets/illustrations/livita.webp",
+    "imageKind": "illustration"
+  },
+  "cocacola": {
+    "image": "assets/illustrations/cocacola.webp",
+    "imageKind": "illustration"
+  },
+  "sprite": {
+    "image": "assets/illustrations/sprite.webp",
+    "imageKind": "illustration"
+  },
+  "nescafe": {
+    "image": "assets/illustrations/nescafe.webp",
+    "imageKind": "illustration"
+  },
+  "minutemaid": {
+    "image": "assets/illustrations/minutemaid.webp",
+    "imageKind": "illustration"
+  },
+  "nuts": {
+    "image": "assets/illustrations/nuts.webp",
+    "imageKind": "illustration"
+  },
+  "noodles": {
+    "image": "assets/illustrations/noodles.webp",
+    "imageKind": "illustration"
+  },
+  "cookies": {
+    "image": "assets/illustrations/cookies.webp",
+    "imageKind": "illustration"
+  },
+  "crackers": {
+    "image": "assets/illustrations/crackers.webp",
+    "imageKind": "illustration"
+  },
+  "yogurt": {
+    "image": "assets/illustrations/yogurt.webp",
+    "imageKind": "illustration"
+  },
+  "fruits": {
+    "image": "assets/illustrations/fruits.webp",
+    "imageKind": "illustration"
+  },
+  "nasi-telur": {
+    "image": "assets/products/7meals-rice.webp",
+    "imageKind": "category"
+  },
+  "nasi-belado": {
+    "image": "assets/products/7meals-rice.webp",
+    "imageKind": "category"
+  },
+  "wrap": {
+    "image": "assets/products/7meals-wrap.webp",
+    "imageKind": "category"
+  },
+  "burger-spicy": {
+    "image": "assets/products/7meals-burger.webp",
+    "imageKind": "category"
+  },
+  "burger-cheese": {
+    "image": "assets/products/7meals-burger.webp",
+    "imageKind": "category"
+  },
+  "burger-buttermilk": {
+    "image": "assets/products/7meals-burger.webp",
+    "imageKind": "category"
+  },
+  "burger-blackpepper": {
+    "image": "assets/products/7meals-burger.webp",
+    "imageKind": "category"
+  },
+  "burger-shrimpfish": {
+    "image": "assets/products/7meals-burger.webp",
+    "imageKind": "category"
+  },
+  "sausage-cheese": {
+    "image": "assets/products/7meals-sausage.webp",
+    "imageKind": "category"
+  },
+  "sausage-chili": {
+    "image": "assets/products/7meals-sausage.webp",
+    "imageKind": "category"
+  }
+}

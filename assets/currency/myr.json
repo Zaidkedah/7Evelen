@@ -1,0 +1,31 @@
+{
+  "schema_version": 2,
+  "base_currency": "MYR",
+  "date": "2026-12-02",
+  "snapshot_type": "bundled-fallback",
+  "provenance_note": "Migrated from the V1.7.0 bundled reference snapshot. The original file did not record a provider attribution or retrieval timestamp; do not describe this snapshot as a newly fetched online rate.",
+  "refresh_policy": "Use the latest valid online snapshot when available; keep this bundled snapshot as an offline fallback.",
+  "myr": {
+    "usd": 0.2402,
+    "cny": 1.6,
+    "twd": 7.922,
+    "jpy": 38.634,
+    "krw": 318.768,
+    "sgd": 0.3109,
+    "idr": 4420.0,
+    "thb": 8.174,
+    "eur": 0.2213,
+    "gbp": 0.1844,
+    "aud": 0.3617,
+    "inr": 22.336,
+    "sar": 0.9034,
+    "bdt": 30.205,
+    "npr": 35.777,
+    "mmk": 504.468,
+    "pkr": 66.402,
+    "php": 15.372,
+    "vnd": 6301.0,
+    "lkr": 80.022,
+    "khr": 983.216
+  }
+}
